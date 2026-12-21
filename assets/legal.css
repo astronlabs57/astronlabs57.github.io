@@ -68,6 +68,8 @@ td{color:var(--muted)}
 .doc a.policy:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
 .policy-icon{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--c1),var(--c))}
 .policy-icon svg{width:22px;height:22px;color:#fff}
+.policy-icon.flag{overflow:hidden;padding:0;background:none;border:1px solid var(--border)}
+.policy-icon.flag svg{width:100%;height:100%;display:block}
 .policy strong{display:block}
 .policy span.sub{font-size:.85rem;color:var(--muted)}
 

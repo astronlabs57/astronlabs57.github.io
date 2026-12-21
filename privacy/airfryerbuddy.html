@@ -26,7 +26,7 @@
             <article class="doc">
                 <span class="kicker">Airfryer Buddy</span>
                 <h1>Privacy Policy</h1>
-                <p class="updated">Last updated: November 23, 2026</p>
+                <p class="updated">Last updated: December 17, 2026</p>
 
                 <p>This Privacy Policy explains how the Android app <strong>Airfryer Buddy</strong> (package <code>com.astronlabs.airfryerbuddy</code>, "the App") handles your data. In short: the App has <strong>no user accounts and no server of its own</strong>. Your recipes, cooking guide adjustments, favorites and settings stay on your device. Data only leaves your device through Google's advertising and consent services, Android's backup, and features you actively use (such as importing a recipe from a website).</p>
 
@@ -77,6 +77,8 @@
                 <p>On supported devices, the App can use Google's on-device AI model Gemini Nano to structure imported recipes. This feature is <strong>off by default</strong> and can be switched on under <strong>Settings &gt; AI Features</strong>. The model (approx. 2 GB) is downloaded by the Android system service <strong>Google AICore</strong> only after you confirm. Recipe processing runs <strong>entirely on your device</strong>. The download itself is a connection to Google subject to the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
                 <h3>Export, import &amp; sharing</h3>
                 <p>You can export your own entries and cooking guide adjustments as a file (shared via the Android share menu) and import them again. These actions only happen when you trigger them, and you decide where the data goes.</p>
+                <h3>Automatic recipe &amp; guide updates</h3>
+                <p>The App may periodically check in the background for updated built-in recipes and cooking guides. When enabled, it uses the <strong>Google Play Integrity API</strong> to verify that the request comes from an unmodified version of the App before downloading the signed update bundle. Play Integrity is provided by Google and subject to the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>; no personal recipe data or user accounts are sent.</p>
 
                 <h2 id="ads">4. Advertising &amp; consent</h2>
                 <p>The App is free and financed by advertising. We use <strong>Google AdMob</strong> (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland) to show banner, interstitial, app open and native ads. To deliver, measure and — where you have consented — personalize ads, Google processes in particular:</p>
@@ -97,9 +99,9 @@
 
                 <h2 id="permissions">7. Permissions</h2>
                 <ul>
-                    <li><strong>Internet / network state</strong> – for ads, recipe import from links and the AI model download.</li>
+                    <li><strong>Internet / network state</strong> – for ads, recipe import from links, recipe/guide updates and the AI model download.</li>
                     <li><strong>Advertising ID</strong> (<code>AD_ID</code> and Android ad services) – used by Google AdMob as described above.</li>
-                    <li><strong>Notifications</strong>, <strong>foreground service</strong> and <strong>vibration</strong> – for the cook timer, so it keeps running in the background and alerts you when your food is ready. The timer state is stored locally only.</li>
+                    <li><strong>Notifications</strong>, <strong>foreground service</strong>, <strong>wake lock</strong> and <strong>vibration</strong> – for the cook timer, so it keeps running accurately in the background and alerts you when your food is ready. The timer state is stored locally only.</li>
                 </ul>
                 <p>The App does <strong>not</strong> request access to your location, contacts, camera, microphone or storage.</p>
 
