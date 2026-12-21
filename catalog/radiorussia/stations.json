@@ -1,0 +1,1634 @@
+{
+  "version": 1,
+  "stations": [
+    {
+      "id": "russkoe-radio",
+      "name": "Русское Радио",
+      "streamUrl": "https://rusradio.hostingradio.ru/rusradio128.mp3",
+      "genre": "Pop",
+      "description": "Всё будет хорошо!",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/8/248.v10.png",
+      "category": "POP"
+    },
+    {
+      "id": "europa-plus",
+      "name": "Europa Plus",
+      "streamUrl": "https://ep256.hostingradio.ru:8052/europaplus256.mp3",
+      "genre": "Pop / Dance",
+      "description": "Популярная музыка и хиты",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/ru/thumb/8/8f/EuropaPlus.png/330px-EuropaPlus.png",
+      "category": "POP"
+    },
+    {
+      "id": "radio-vanya",
+      "name": "Радио Ваня",
+      "streamUrl": "https://icecast-radiovanya.cdnvideo.ru/radiovanya",
+      "genre": "Pop",
+      "description": "Народное радио",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/radio-vanya.png",
+      "category": "POP"
+    },
+    {
+      "id": "russkie-pesni",
+      "name": "Русские Песни",
+      "streamUrl": "http://listen.rusongs.ru/ru-mp3-128",
+      "genre": "Pop",
+      "description": "Лучшие русские песни",
+      "logoUrl": "https://rusongs.ru/images/favicon_rusongs.ico",
+      "category": "POP"
+    },
+    {
+      "id": "radio-shokolad",
+      "name": "Радио Шоколад",
+      "streamUrl": "https://choco.hostingradio.ru:10010/fm",
+      "genre": "Covers / Hits",
+      "description": "Вкусные ремейки хитов",
+      "logoUrl": "https://chocoradio.ru/favicon.ico",
+      "category": "POP"
+    },
+    {
+      "id": "avtoradio",
+      "name": "Авторадио",
+      "streamUrl": "https://hls-01-gpm.hostingradio.ru/avtoradio495/playlist.m3u8",
+      "genre": "Pop / Rock",
+      "description": "Музыка за рулём",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/auto.png",
+      "category": "POP"
+    },
+    {
+      "id": "hitfm",
+      "name": "Hit FM",
+      "streamUrl": "https://hitfm.hostingradio.ru/hitfm96.aacp",
+      "genre": "Pop / Hits",
+      "description": "Лучшие мировые хиты",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/hit-fm.png",
+      "category": "POP"
+    },
+    {
+      "id": "record-russian-mix",
+      "name": "Record Russian Mix",
+      "streamUrl": "https://radiorecord.hostingradio.ru/rus96.aacp",
+      "genre": "Dance / Pop",
+      "description": "Русские танцевальные хиты",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rus_image600_colored_fill.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "dfm-russian-dance",
+      "name": "DFM Russian Dance",
+      "streamUrl": "https://dfm-dfmrusdance.hostingradio.ru/dfmrusdance96.aacp",
+      "genre": "Dance",
+      "description": "Русский дэнс",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%80%D0%B0%D0%B4%D0%B8%D0%BE_DFM_%D1%81_2025_%D0%B3%D0%BE%D0%B4%D0%B0.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "mixadance-fm",
+      "name": "Mixadance FM",
+      "streamUrl": "https://stream.mixadance.fm/mixadance",
+      "genre": "Electronic / House",
+      "description": "Электронная музыка нон-стоп",
+      "logoUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://mixadance.fm&size=128",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-record",
+      "name": "Radio Record",
+      "streamUrl": "https://radiorecord.hostingradio.ru/rr_main96.aacp",
+      "genre": "Dance / Electronic",
+      "description": "Танцевальное радио №1",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/record_image600_colored_fill.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "record-deep",
+      "name": "Record Deep",
+      "streamUrl": "https://radiorecord.hostingradio.ru/deep96.aacp",
+      "genre": "Deep House",
+      "description": "Глубокий хаус 24/7",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/deep_image600_colored_fill.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "retro-fm",
+      "name": "Ретро FM",
+      "streamUrl": "https://retroserver.streamr.ru:8043/retro256.mp3",
+      "genre": "Retro / Pop",
+      "description": "Лучшие песни прошлых лет",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/retro_fm.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "dorognoe-radio",
+      "name": "Дорожное Радио",
+      "streamUrl": "https://dorognoe.hostingradio.ru:8000/radio",
+      "genre": "Pop / Retro",
+      "description": "Лучшая музыка в дорогу",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/dorojnoe.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "diskoteka-90",
+      "name": "Дискотека 90-х",
+      "streamUrl": "https://radiorecord.hostingradio.ru/sd9096.aacp",
+      "genre": "90s / Eurodance",
+      "description": "Лучшее из 90-х",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/sd90_image600_colored_fill.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "dfm-disco-90",
+      "name": "DFM Дискач 90-х",
+      "streamUrl": "https://dfm-disc90.hostingradio.ru/disc9096.aacp",
+      "genre": "90s / Eurodance",
+      "description": "Танцевальные хиты 90-х",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%80%D0%B0%D0%B4%D0%B8%D0%BE_DFM_%D1%81_2025_%D0%B3%D0%BE%D0%B4%D0%B0.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "retro-fm-70e",
+      "name": "Ретро FM 70-е",
+      "streamUrl": "https://retro70.hostingradio.ru:8025/retro70-128.mp3",
+      "genre": "70s / Retro",
+      "description": "Музыка 70-х годов",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/retro_fm.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "sovetskaya-estrada",
+      "name": "Советская Эстрада",
+      "streamUrl": "https://evcast.mediacp.eu:2075/stream",
+      "genre": "Retro / Soviet",
+      "description": "Золотые хиты советской эстрады",
+      "logoUrl": "https://disco-radio.ru/logo-se512.jpg",
+      "category": "RETRO"
+    },
+    {
+      "id": "record-russian-gold",
+      "name": "Record Russian Gold",
+      "streamUrl": "https://radiorecord.hostingradio.ru/russiangold96.aacp",
+      "genre": "Pop / Gold",
+      "description": "Золотые русские хиты",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/russiangold_image600_colored_fill.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "rock-fm",
+      "name": "Rock FM",
+      "streamUrl": "http://nashe1.hostingradio.ru/rock-128.mp3",
+      "genre": "Rock",
+      "description": "Только рок, только хардкор",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/rockfm.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "nashe-radio",
+      "name": "Наше Радио",
+      "streamUrl": "http://nashe.streamr.ru/nashe-128.mp3",
+      "genre": "Rock",
+      "description": "Русский рок",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/nase-radio.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-ultra",
+      "name": "Radio Ultra",
+      "streamUrl": "http://nashe1.hostingradio.ru/ultra-192.mp3",
+      "genre": "Alternative / Rock",
+      "description": "Альтернативный рок",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/radio-ultra.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "russkiy-rok",
+      "name": "Русский Рок",
+      "streamUrl": "http://rock.volna.top/RusRock",
+      "genre": "Rock",
+      "description": "Лучший русский рок",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/rusradio.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-shanson",
+      "name": "Радио Шансон",
+      "streamUrl": "https://chanson.hostingradio.ru:8041/chanson256.mp3",
+      "genre": "Шансон",
+      "description": "Для тех, кто понимает",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/shanson.png",
+      "category": "CHANSON"
+    },
+    {
+      "id": "gop-fm",
+      "name": "ГопFM",
+      "streamUrl": "https://radiorecord.hostingradio.ru/gop96.aacp",
+      "genre": "Шансон / Гоп",
+      "description": "Дворовые и блатные песни",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/gop_image600_colored_fill.png",
+      "category": "CHANSON"
+    },
+    {
+      "id": "vesti-fm",
+      "name": "Вести FM",
+      "streamUrl": "http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_192kbps",
+      "genre": "News / Talk",
+      "description": "Новости и аналитика",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/vestifm.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-mayak",
+      "name": "Радио Маяк",
+      "streamUrl": "http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps",
+      "genre": "Talk / Music",
+      "description": "Информационно-развлекательное радио",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/radiomayak.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "business-fm",
+      "name": "Business FM",
+      "streamUrl": "https://bfm.hostingradio.ru:9075/fm",
+      "genre": "Business / News",
+      "description": "Деловое радио",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/bfm-russia.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "kommersant-fm",
+      "name": "Коммерсантъ FM",
+      "streamUrl": "https://kommersant77.hostingradio.ru:8085/kommersant128.mp3",
+      "genre": "News / Finance",
+      "description": "Новости экономики и финансов",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/komersantfm.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-7",
+      "name": "Радио 7",
+      "streamUrl": "https://radio7server.streamr.ru:8040/radio7256.mp3",
+      "genre": "Soft Pop / Easy Listening",
+      "description": "На семи холмах",
+      "logoUrl": "https://radio7.ru/og.jpeg",
+      "category": "POP"
+    },
+    {
+      "id": "maximum",
+      "name": "Maximum",
+      "streamUrl": "https://maximum.hostingradio.ru/maximum128.mp3",
+      "genre": "Rock / Alternative",
+      "description": "Максимум рока",
+      "logoUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://maximum.ru&size=128",
+      "category": "ROCK"
+    },
+    {
+      "id": "relax-fm",
+      "name": "Relax FM Chillout",
+      "streamUrl": "https://pub0201.101.ru/stream/trust/mp3/128/24?",
+      "genre": "Chillout / Lounge",
+      "description": "Музыка для отдыха",
+      "logoUrl": "https://www.radiobells.com/stations/relaxfmchillout.webp",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "deti-fm",
+      "name": "Дети FM",
+      "streamUrl": "https://hls-01-gpm.hostingradio.ru/detifm495/128/playlist.m3u8",
+      "genre": "Kinder",
+      "description": "Радио для детей",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/detifm.png",
+      "category": "KIDS"
+    },
+    {
+      "id": "detskiy-kanal",
+      "name": "Детский Канал",
+      "streamUrl": "https://rr-detskijkanal.hostingradio.ru/detskijkanal96.aacp",
+      "genre": "Kinder",
+      "description": "Детские песни и сказки",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/skazki_image600_colored_fill.png",
+      "category": "KIDS"
+    },
+    {
+      "id": "skazka-fm",
+      "name": "Сказка FM",
+      "streamUrl": "https://skazka.amgradio.ru/Skazka",
+      "genre": "Kinder",
+      "description": "Сказки и аудиокниги для детей",
+      "logoUrl": "https://volna.top/logoradio/skazka.webp",
+      "category": "KIDS"
+    },
+    {
+      "id": "record-eurodance",
+      "name": "Record Eurodance",
+      "streamUrl": "https://radiorecord.hostingradio.ru/eurodance96.aacp",
+      "genre": "Eurodance",
+      "description": "Eurodance-Klassiker rund um die Uhr",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/eurodance_image600_colored_fill.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "record-megamix",
+      "name": "Record Megamix",
+      "streamUrl": "https://radiorecord.hostingradio.ru/mix96.aacp",
+      "genre": "Dance / Mix",
+      "description": "Non-Stop-Megamixe",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mix_image600_colored_fill.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "record-trancemission",
+      "name": "Record Trancemission",
+      "streamUrl": "https://radiorecord.hostingradio.ru/tm96.aacp",
+      "genre": "Trance",
+      "description": "Progressive & Uplifting Trance",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/tm_image600_colored_fill.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "record-chill-house",
+      "name": "Record Chill House",
+      "streamUrl": "https://radiorecord.hostingradio.ru/chillhouse96.aacp",
+      "genre": "Chill House",
+      "description": "Entspannter Soulful House",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/chillhouse_image600_colored_fill.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "record-phonk",
+      "name": "Record Phonk",
+      "streamUrl": "https://radiorecord.hostingradio.ru/phonk96.aacp",
+      "genre": "Phonk / Rap",
+      "description": "Phonk und Witch House",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/phonk_image600_colored_fill.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "record-rap-classics",
+      "name": "Record Rap Classics",
+      "streamUrl": "https://radiorecord.hostingradio.ru/rapclassics96.aacp",
+      "genre": "Hip-Hop / Rap",
+      "description": "Rap-Klassiker",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rapclassics_image600_colored_fill.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "dfm",
+      "name": "DFM",
+      "streamUrl": "https://dfm.hostingradio.ru/dfm96.aacp",
+      "genre": "Dance / Pop",
+      "description": "Танцевальное радио",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%80%D0%B0%D0%B4%D0%B8%D0%BE_DFM_%D1%81_2025_%D0%B3%D0%BE%D0%B4%D0%B0.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "dfm-vocal-trance",
+      "name": "DFM Vocal Trance",
+      "streamUrl": "https://dfm-trance.hostingradio.ru/trance96.aacp",
+      "genre": "Trance",
+      "description": "Vocal Trance",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%80%D0%B0%D0%B4%D0%B8%D0%BE_DFM_%D1%81_2025_%D0%B3%D0%BE%D0%B4%D0%B0.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "noise-fm",
+      "name": "Noise FM",
+      "streamUrl": "http://play.sas-media.ru/play_256",
+      "genre": "EDM / DnB",
+      "description": "Drum & Bass, Dubstep, Electro",
+      "logoUrl": "https://noisefm.ru/thumbnail.jpg",
+      "category": "DANCE"
+    },
+    {
+      "id": "deep-one",
+      "name": "Deep One",
+      "streamUrl": "https://stream.deep1.ru/deep1mp3",
+      "genre": "Deep House",
+      "description": "Deep House 24/7",
+      "logoUrl": "https://deep1.ru/wp-content/uploads/2020/06/cropped-deepone_mob_512_512-100x100.jpg",
+      "category": "DANCE"
+    },
+    {
+      "id": "best-deep-fm",
+      "name": "Best Deep FM",
+      "streamUrl": "https://myradio24.org/5129",
+      "genre": "Deep House",
+      "description": "Deep & Electronic",
+      "logoUrl": "https://bestdeepfm.ru/favicon.ico",
+      "category": "DANCE"
+    },
+    {
+      "id": "remix-fm",
+      "name": "Remix FM",
+      "streamUrl": "http://air4.amgradio.ru/RemixFM",
+      "genre": "Club / Eurodance",
+      "description": "Club Dance und DJ-Mixe",
+      "logoUrl": "https://amgradio.ru/favicon.svg",
+      "category": "DANCE"
+    },
+    {
+      "id": "marusya-fm",
+      "name": "Маруся FM",
+      "streamUrl": "https://listen.vdfm.ru:8000/marusya",
+      "genre": "Dance / Pop",
+      "description": "Танцевальная музыка",
+      "logoUrl": "https://marus.fm/icons/android-chrome-192x192.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-7-happiness",
+      "name": "Радио 7 — Настроение счастья",
+      "streamUrl": "https://radio7.hostingradio.ru:8040/radio7_happiness64.aacp",
+      "genre": "Pop",
+      "description": "Позитивная поп-музыка",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/100/radio7-na7holmah.png",
+      "category": "POP"
+    },
+    {
+      "id": "dyadya-vanya",
+      "name": "Дядя Ваня на даче",
+      "streamUrl": "https://ic1.radiosignal.one/vanya-mp3",
+      "genre": "Pop / Folk Pop",
+      "description": "Народные хиты",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/radio-vanya.png",
+      "category": "POP"
+    },
+    {
+      "id": "1000-hits",
+      "name": "1000 Hits Radio",
+      "streamUrl": "https://stream.1000hit.ru:8000/stream128",
+      "genre": "Pop / Dance",
+      "description": "Хиты всех времён",
+      "logoUrl": "https://1000hit.ru/wp-content/uploads/elementor/thumbs/1000logo-qpueqzy2e63fp60e4sr3sfn0ao6habtfhem41brnr4.png",
+      "category": "POP"
+    },
+    {
+      "id": "radio-dacha",
+      "name": "Радио Дача",
+      "streamUrl": "https://listen13.vdfm.ru:8000/dacha",
+      "genre": "Pop / Retro",
+      "description": "Музыка для дачи",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Logo_Radio_Dacha.jpg/330px-Logo_Radio_Dacha.jpg",
+      "category": "POP"
+    },
+    {
+      "id": "retro-fm-80",
+      "name": "Ретро FM 80-е",
+      "streamUrl": "https://retro80.hostingradio.ru:8025/retro80-128.mp3",
+      "genre": "80s / Retro",
+      "description": "Хиты 80-х",
+      "logoUrl": "https://www.radiogrom.com/paint_new/logo_big/radio-retro-fm-80e.jpg",
+      "category": "RETRO"
+    },
+    {
+      "id": "retro-fm-90",
+      "name": "Ретро FM 90-е",
+      "streamUrl": "https://retro90.hostingradio.ru:8025/retro90-128.mp3",
+      "genre": "90s / Retro",
+      "description": "Хиты 90-х",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/retro_fm.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "dorognoe-nostalgia",
+      "name": "Ностальгия — Дорожное радио",
+      "streamUrl": "http://stream1.hostingradio.ru:8010/19_mp3_128",
+      "genre": "Retro",
+      "description": "Ностальгические хиты",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/drnostalgy.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "sovetskaya-klassika",
+      "name": "Советская Классика",
+      "streamUrl": "https://rr-sovclass.hostingradio.ru/sovclass96.aacp",
+      "genre": "Soviet / Retro",
+      "description": "Классика советской эстрады",
+      "logoUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://m.the-radio.ru&size=256",
+      "category": "RETRO"
+    },
+    {
+      "id": "via-sssr",
+      "name": "ВИА СССР",
+      "streamUrl": "https://pub0101.101.ru/stream/pro/aac/64/36",
+      "genre": "Soviet / VIA",
+      "description": "Вокально-инструментальные ансамбли",
+      "logoUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.101.ru&size=256",
+      "category": "RETRO"
+    },
+    {
+      "id": "diskoteka-sssr",
+      "name": "Дискотека СССР",
+      "streamUrl": "https://pub0201.101.ru/stream/pro/aac/64/144",
+      "genre": "Soviet / Disco",
+      "description": "Советская дискотека",
+      "logoUrl": "https://i.imgur.com/EQPXIuJ.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "sovetskie-pesni",
+      "name": "Советские Песни",
+      "streamUrl": "https://sovetskie-pesni.ru:8005/stream",
+      "genre": "Soviet",
+      "description": "Песни советских лет",
+      "logoUrl": "https://sovetskie-pesni.ru/images/favicon/apple-icon-57x57.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "retro-hit",
+      "name": "Ретро Хит",
+      "streamUrl": "http://retro.volna.top/Retro",
+      "genre": "Retro / Pop",
+      "description": "Золотые хиты",
+      "logoUrl": "https://volna.top/img/iconmin/icon-192x192.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "zabytaya-kasseta",
+      "name": "Забытая Кассета",
+      "streamUrl": "https://casseta-disco.ru:6275/stream",
+      "genre": "80s / 90s",
+      "description": "Хиты 80-х и 90-х",
+      "logoUrl": "https://onlineradiobox.me/media180/radio-zabitaya-kasseta.webp",
+      "category": "RETRO"
+    },
+    {
+      "id": "disco-80-90",
+      "name": "Дискотека 80-х и 90-х",
+      "streamUrl": "https://listen7.myradio24.com/discovery",
+      "genre": "Disco",
+      "description": "Disco 80-90",
+      "logoUrl": "https://myradio24.com/users/discovery/logo.jpg",
+      "category": "RETRO"
+    },
+    {
+      "id": "sovietwave",
+      "name": "Sovietwave",
+      "streamUrl": "http://station.waveradio.org/soviet.mp3",
+      "genre": "Synthwave / Soviet",
+      "description": "Советская синтвейв-волна",
+      "logoUrl": "https://sovietwave.su/assets/sprites/favicons/apple-touch-icon.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "staryi-mayak",
+      "name": "Старый Маяк",
+      "streamUrl": "https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps",
+      "genre": "Retro",
+      "description": "Ретро-хиты",
+      "logoUrl": "https://i.etsystatic.com/34399975/r/il/46739a/5733038281/il_fullxfull.5733038281_i9e4.jpg",
+      "category": "RETRO"
+    },
+    {
+      "id": "russkii-rok-rusradio",
+      "name": "Русское Радио: Русский Рок",
+      "streamUrl": "https://rmg.hostingradio.ru:80/russkijrok96.aacp",
+      "genre": "Russian Rock",
+      "description": "Русский рок",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/rusradio.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "shanson-radio-128",
+      "name": "Шансон Радио (128k)",
+      "streamUrl": "https://chanson.hostingradio.ru:8041/chanson128.mp3",
+      "genre": "Шансон",
+      "description": "Радио Шансон, 128 kbit/s",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/shanson.png",
+      "category": "CHANSON"
+    },
+    {
+      "id": "radio-rodnykh-dorog",
+      "name": "Радио Родных Дорог",
+      "streamUrl": "https://stream1.radiord.ru:8000/live128.mp3",
+      "genre": "Шансон / Pop",
+      "description": "Музыка родных дорог",
+      "logoUrl": "https://radiord.ru/upload/CAllcorp2/b03/2x7qo5vmayodpzt0o0o47129oclkhloe.png",
+      "category": "CHANSON"
+    },
+    {
+      "id": "radio-azamat",
+      "name": "Radio Azamat",
+      "streamUrl": "https://listen4.myradio24.com/8162",
+      "genre": "Шансон / Pop",
+      "description": "Русский шансон и поп",
+      "logoUrl": "https://vmeste.eu/img/services/96/myradio24.png",
+      "category": "CHANSON"
+    },
+    {
+      "id": "vysotsky",
+      "name": "Высоцкий",
+      "streamUrl": "https://rr-vysockij.hostingradio.ru/vysockij96.aacp",
+      "genre": "Шансон / Bard",
+      "description": "Песни Владимира Высоцкого",
+      "logoUrl": "https://radio-onliner.ru/assets/images/radio/radio-vysockij.png",
+      "category": "CHANSON"
+    },
+    {
+      "id": "radio-rossii",
+      "name": "Радио России",
+      "streamUrl": "http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_128kbps",
+      "genre": "News / Talk",
+      "description": "Общественно-политическое радио",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/radiorussia.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "govorit-moskva",
+      "name": "Говорит Москва",
+      "streamUrl": "https://media.govoritmoskva.ru:8880/ru64.mp3",
+      "genre": "News / Talk",
+      "description": "Новости и ток-шоу",
+      "logoUrl": "https://govoritmoskva.ru/favicon.ico",
+      "category": "NEWS"
+    },
+    {
+      "id": "serebryanyi-dozhd",
+      "name": "Серебряный Дождь",
+      "streamUrl": "http://213.59.4.27:8000/silver128.mp3",
+      "genre": "Talk / Music",
+      "description": "Разговоры и музыка",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Silver_rain_logo.png/330px-Silver_rain_logo.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "relax-fm-smooth-jazz",
+      "name": "Relax FM Smooth Jazz",
+      "streamUrl": "https://pub0201.101.ru/stream/trust/mp3/128/31",
+      "genre": "Smooth Jazz",
+      "description": "Джаз для отдыха",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/relax-fm-smooth-jazz.jpg",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "relax-fm-nature",
+      "name": "Relax FM Nature",
+      "streamUrl": "https://pub0101.101.ru/stream/trust/mp3/128/263",
+      "genre": "Nature / Ambient",
+      "description": "Звуки природы",
+      "logoUrl": "https://relax-fm.ru/design/images/img_for_design/icons/new/apple-touch-icon-precomposed.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "montecarlo-nights",
+      "name": "MonteCarlo Nights",
+      "streamUrl": "https://mc-chilllonge.hostingradio.ru/chilllonge96.aacp",
+      "genre": "Lounge / Nu Jazz",
+      "description": "Chill & Lounge",
+      "logoUrl": "https://station.ru/resize_130x130/uploads/10/2a/7264f6f1da34f2365c2395dc42ab.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-ermitazh",
+      "name": "Радио Эрмитаж",
+      "streamUrl": "http://hermitage.hostingradio.ru/hermitage128.mp3",
+      "genre": "Jazz / Blues",
+      "description": "Джаз и блюз",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/ermitaj.jpg",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "spokoynoe-radio",
+      "name": "Спокойное радио",
+      "streamUrl": "https://listen9.myradio24.com/6262",
+      "genre": "Ambient / Easy Listening",
+      "description": "Спокойная музыка",
+      "logoUrl": "https://i.1.creatium.io/5f/9c/2c/4e16165627237138cbc3273f76782d56f9/196x196/favicon.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "record-ambient",
+      "name": "Record Ambient",
+      "streamUrl": "https://radiorecord.hostingradio.ru/ambient96.aacp",
+      "genre": "Ambient",
+      "description": "Ambient 24/7",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/ambient_image600_colored_fill.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-kniga",
+      "name": "Радио Книга",
+      "streamUrl": "https://bookradio.hostingradio.ru:8069/fm",
+      "genre": "Hörbuch",
+      "description": "Аудиокниги и литература",
+      "logoUrl": "https://radiokniga.com/rk.ico",
+      "category": "SPOKEN"
+    },
+    {
+      "id": "yumor-fm",
+      "name": "Юмор FM",
+      "streamUrl": "https://pub0101.101.ru/stream/air/aac/64/102",
+      "genre": "Humor",
+      "description": "Юмор и шоу",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/%D0%AE%D0%BC%D0%BE%D1%80-FM.jpg/330px-%D0%AE%D0%BC%D0%BE%D1%80-FM.jpg",
+      "category": "SPOKEN"
+    },
+    {
+      "id": "radio-dlya-dvoikh",
+      "name": "Радио для двоих",
+      "streamUrl": "https://icecast-radiofortwo.cdnvideo.ru/radiofortwo",
+      "genre": "Romantic",
+      "description": "Музыка для двоих",
+      "logoUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://radiodlyadvoih.ru&size=256",
+      "category": "POP"
+    },
+    {
+      "id": "russkij-berlin",
+      "name": "Радио Русский Берлин",
+      "streamUrl": "http://rb-stream.de:8000/rrb_128.mp3",
+      "genre": "Pop / Diaspora",
+      "description": "Русское радио в Берлине",
+      "logoUrl": "https://radio-rb.de/wp-content/uploads/2021/03/cropped-favicon-180x180.png",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "russkij-hessen",
+      "name": "Радио Русский Hessen",
+      "streamUrl": "https://listen7.myradio24.com/5491",
+      "genre": "Pop / Diaspora",
+      "description": "Русское радио в Гессене",
+      "logoUrl": "https://radiorh.eu/assets/images/3.png",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "retro-fm-riga",
+      "name": "Ретро FM Рига",
+      "streamUrl": "https://live.retrofm.lv/retrofmlatvia",
+      "genre": "Retro",
+      "description": "Ретро FM Латвия",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/retro_fm.png",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "retro-fm-moldova",
+      "name": "Ретро FM Молдова",
+      "streamUrl": "https://efir.retrofm.md:8000/retro",
+      "genre": "Retro",
+      "description": "Ретро FM Молдова",
+      "logoUrl": "https://static.tildacdn.one/tild6364-6361-4237-a239-306236386565/180.png",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "russkoe-radio-minsk",
+      "name": "Русское Радио Минск",
+      "streamUrl": "https://stream.rusradio.by:8443/live128",
+      "genre": "Pop",
+      "description": "Русское Радио Беларусь",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/rusradio.png",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "legendy-fm",
+      "name": "Легенды FM",
+      "streamUrl": "http://live.legendy.by:8000/legendyfm",
+      "genre": "Retro",
+      "description": "Легенды FM Беларусь",
+      "logoUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://legendy.by&size=256",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "radio-seva",
+      "name": "Радио Сева Новгородцев",
+      "streamUrl": "https://seva.ru/radio/stream",
+      "genre": "Rock / Pop",
+      "description": "Радио Севы Новгородцева (Лондон)",
+      "logoUrl": "https://seva.ru/radio/radio.png",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "retro-belarus",
+      "name": "Ретро Беларусь",
+      "streamUrl": "https://air.sammit.tv:8443/retro",
+      "genre": "Retro",
+      "description": "Ретро хиты Беларусь",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/retro_fm.png",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "vashe-radio-kz",
+      "name": "Ваше Радио",
+      "streamUrl": "https://live.zhanafm.kz:8443/vasheradio",
+      "genre": "Pop",
+      "description": "Ваше Радио Казахстан",
+      "logoUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://vasheradio.kz&size=256",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "record-rap-hits",
+      "name": "Record Rap Hits",
+      "streamUrl": "https://radiorecord.hostingradio.ru/rap96.aacp",
+      "genre": "Rap / Hip-Hop",
+      "description": "Рэп новой волны из России и из-за рубежа",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rap_image600_colored_fill.png?a=d6e8a4c2759719567f676e509c15169b",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "record-mayatnik-fuko",
+      "name": "Маятник Фуко (Record)",
+      "streamUrl": "https://radiorecord.hostingradio.ru/mf96.aacp",
+      "genre": "Russian Rap",
+      "description": "Новая школа русского рэпа (18+)",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/mf_image600_colored_fill.png?a=1868db228e2b8a51ace15c84a06de66a",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "record-black-rap",
+      "name": "Record Black Rap",
+      "streamUrl": "https://radiorecord.hostingradio.ru/yo96.aacp",
+      "genre": "Rap / Hip-Hop",
+      "description": "Рэп на английском",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/yo_image600_colored_fill.png?a=51d4553786ca1e86f0b226d229a43911",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "record-trap",
+      "name": "Record Trap",
+      "streamUrl": "https://radiorecord.hostingradio.ru/trap96.aacp",
+      "genre": "Trap",
+      "description": "Главные трэп-хиты",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/trap_image600_colored_fill.png?a=c0e6f3c89a085ab4d06924a5dab9124c",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "dfm-kalyan-rap",
+      "name": "DFM Кальян Рэп",
+      "streamUrl": "https://dfm-kalianrap.hostingradio.ru/kalianrap96.aacp",
+      "genre": "Russian Rap",
+      "description": "Лирический русский рэп",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%80%D0%B0%D0%B4%D0%B8%D0%BE_DFM_%D1%81_2025_%D0%B3%D0%BE%D0%B4%D0%B0.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "europa-plus-urban",
+      "name": "Europa Plus Urban",
+      "streamUrl": "https://epdop.hostingradio.ru:8033/ep-urban128.mp3",
+      "genre": "R&B / Hip-Hop",
+      "description": "Урбан, R&B и хип-хоп",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/europa-plus.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "studio-21",
+      "name": "Studio 21",
+      "streamUrl": "https://icecast-studio21.cdnvideo.ru/S21cl_1r",
+      "genre": "Hip-Hop / Rap",
+      "description": "Хип-хоп радио из Москвы",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/studio21.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "hip-hop-radio",
+      "name": "Hip Hop Radio",
+      "streamUrl": "https://tntradio.hostingradio.ru:8027/hhr128.mp3",
+      "genre": "Russian Rap",
+      "description": "Русский и зарубежный хип-хоп",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/rap_image600_colored_fill.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "street-beat-fm",
+      "name": "Street Beat FM",
+      "streamUrl": "https://stream.streetbeatfm.ru/online",
+      "genre": "Hip-Hop / Rap",
+      "description": "Уличный хип-хоп и рэп",
+      "logoUrl": "https://streetbeatfm.ru/media/logo_corner.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "new-hip-hop",
+      "name": "New Hip-Hop",
+      "streamUrl": "https://live.lofiradio.ru:8000/hiphop_mp3_320",
+      "genre": "Hip-Hop / Drill",
+      "description": "Новый хип-хоп, рэп и дрилл",
+      "logoUrl": "https://www.radiorecord.ru/upload/stations_images/yo_image600_colored_fill.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "comedy-radio",
+      "name": "Comedy Radio",
+      "streamUrl": "http://23.105.238.4/gpm-comedyradio495.aacp",
+      "genre": "Humor / Talk",
+      "description": "Самое смешное радио России",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/comedyradio.png",
+      "category": "SPOKEN"
+    },
+    {
+      "id": "radio-kp",
+      "name": "Комсомольская Правда",
+      "streamUrl": "http://kpradio.hostingradio.ru:8000/russia.radiokp128.mp3",
+      "genre": "News & Talk",
+      "description": "Главные новости, мнения и аналитика",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/radiokp.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-zvezda",
+      "name": "Радио Звезда",
+      "streamUrl": "https://icecast-zvezda.mediacdn.ru/radio/zvezda/zvezda_128",
+      "genre": "Hörbuch & Geschichte",
+      "description": "Аудиокниги, классика и история",
+      "logoUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://radiozvezda.ru&size=256",
+      "category": "SPOKEN"
+    },
+    {
+      "id": "radio-monte-carlo",
+      "name": "Radio Monte Carlo",
+      "streamUrl": "https://montecarlo.hostingradio.ru/montecarlo128.mp3",
+      "genre": "Lounge & Pop",
+      "description": "Музыка с безупречным вкусом",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/mc.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "instrumental-jazz",
+      "name": "Радио Jazz: Instrumental",
+      "streamUrl": "http://jfm1.hostingradio.ru:14536/ijstream.mp3",
+      "genre": "Jazz",
+      "description": "Инструментальный джаз и классика",
+      "logoUrl": "https://radiojazzfm.ru/favicons/apple-touch-icon.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "baby-fm",
+      "name": "Baby FM",
+      "streamUrl": "http://a5.radioheart.ru:8012/nonstop",
+      "genre": "Kinder",
+      "description": "Песни и музыка для малышей",
+      "logoUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://babyfm.ru&size=256",
+      "category": "KIDS"
+    },
+    {
+      "id": "deep-in-space",
+      "name": "DEEP IN SPACE",
+      "streamUrl": "https://stream.drugradio.ru:8020/stream128",
+      "genre": "Ambient / Chillout",
+      "description": "Космический эмбиент и чилаут",
+      "logoUrl": "https://deepinspace.ru/wp-content/uploads/2024/12/logo500.jpg",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "радио-шансон-radio-shanson",
+      "name": "Радио Шансон - Radio Shanson",
+      "streamUrl": "http://chanson.hostingradio.ru:8041/chanson256.mp3",
+      "genre": "Pop",
+      "description": "Pop broadcaster.",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "дорожное-радио-нн",
+      "name": "Дорожное радио НН",
+      "streamUrl": "https://dorognoe.hostingradio.ru/dorognoe_acc",
+      "genre": "Pop",
+      "description": "Pop broadcaster.",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "наше-радио-тюмень",
+      "name": "НАШЕ Радио Тюмень",
+      "streamUrl": "http://nashe1.hostingradio.ru/nashe-256",
+      "genre": "Alternative Rock",
+      "description": "Alternative Rock broadcaster.",
+      "logoUrl": "https://www.nashe.ru/favicons/apple-touch-icon.png",
+      "category": "POP"
+    },
+    {
+      "id": "europa-plus-128-kbps",
+      "name": "Europa Plus (128 kbps)",
+      "streamUrl": "http://ep128.streamr.ru/",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "русская-волна",
+      "name": "Русская Волна",
+      "streamUrl": "https://ru2.volna.top/RuWave48",
+      "genre": "Pop",
+      "description": "Pop broadcaster.",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/8/73538.v14.png",
+      "category": "POP"
+    },
+    {
+      "id": "старое-радио-old-radio",
+      "name": "Старое радио - Old Radio",
+      "streamUrl": "http://195.91.237.50:8000/ices128",
+      "genre": "Radiodrama",
+      "description": "Radiodrama broadcaster.",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "радио-юность",
+      "name": "Радио Юность",
+      "streamUrl": "http://icecast-vgtrk.cdnvideo.ru/unost_mp3_192kbps",
+      "genre": "70S",
+      "description": "70S broadcaster.",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "ретро-fm-вечеринка",
+      "name": "Ретро FM — Вечеринка",
+      "streamUrl": "https://hls-01-retro-vecherinka.emgsound.ru/20/playlist.m3u8",
+      "genre": "Disco",
+      "description": "Disco broadcaster.",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "старое-радио-музыка",
+      "name": "Старое радио - Музыка",
+      "streamUrl": "http://195.91.237.50:8000/music128",
+      "genre": "Retro",
+      "description": "Retro broadcaster.",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "радио-ретроклуб",
+      "name": "Радио Ретроклуб",
+      "streamUrl": "http://retroclub.hostingradio.ru/retroclub128.aacp",
+      "genre": "Retro",
+      "description": "Retro broadcaster.",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "discovertranceradio-mp3-hq-ste",
+      "name": "DiscoverTranceRadio (MP3 HQ stereo 192kBit/s)",
+      "streamUrl": "http://79.120.39.202:9031/;",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-dfm-ufa-915-fm",
+      "name": "Radio DFM Ufa 91.5 FM",
+      "streamUrl": "http://92.50.177.134:8000/dfm_ufa",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "https://top-radio.ru/assets/image/radio/180/dfm.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "пи-fm",
+      "name": "Пи FM",
+      "streamUrl": "http://cdn.pifm.ru/mp3",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-record-summer-dance",
+      "name": "Radio Record - Summer Dance",
+      "streamUrl": "https://radiorecord.hostingradio.ru/summerparty96.aacp",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "https://i.imgur.com/n5PBous.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "abba-radio",
+      "name": "ABBA Radio",
+      "streamUrl": "https://pub0102.101.ru:8443/stream/personal/aacp/64/1785788",
+      "genre": "1970S",
+      "description": "1970S broadcaster.",
+      "logoUrl": "https://cdn2.101.ru/proxy/vardata/modules/channel/dynamics/personal/178/1785788.jpg?w=300&h=300&pos=center&t=1681310271",
+      "category": "DANCE"
+    },
+    {
+      "id": "radcap-instrumental-hip-hop",
+      "name": "RadCap - Instrumental Hip Hop",
+      "streamUrl": "http://79.120.77.11:8002/instrumentalhiphop",
+      "genre": "Hip Hop",
+      "description": "Hip Hop broadcaster.",
+      "logoUrl": "",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "radio-caprice-old-school-hip-h",
+      "name": "Radio Caprice - Old School Hip-Hop / Rap",
+      "streamUrl": "http://213.141.131.10:8002/oldschoolhiphop",
+      "genre": "Hip-Hop",
+      "description": "Hip-Hop broadcaster.",
+      "logoUrl": "",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "radio-record-phonk",
+      "name": "Radio Record Phonk",
+      "streamUrl": "http://radiorecord.hostingradio.ru/phonk96.aacp",
+      "genre": "Phonk",
+      "description": "Phonk broadcaster.",
+      "logoUrl": "",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "crn-old-school-hip-hoprap",
+      "name": "CRN - Old School Hip-Hop/Rap",
+      "streamUrl": "http://213.141.131.10:8000/oldschoolhiphop",
+      "genre": "Old School Hip-Hop",
+      "description": "Old School Hip-Hop broadcaster.",
+      "logoUrl": "",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "radio-caprice-underground-rap",
+      "name": "Radio Caprice - Underground Rap",
+      "streamUrl": "http://79.111.14.76:8000/undergroundrap",
+      "genre": "Rap",
+      "description": "Rap broadcaster.",
+      "logoUrl": "",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "anonfm",
+      "name": "Anon.FM",
+      "streamUrl": "https://icecast.anon.fm/radio",
+      "genre": "Anime",
+      "description": "Anime broadcaster.",
+      "logoUrl": "https://icecast.anon.fm/favicon.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-caprice-hard-rock",
+      "name": "Radio Caprice - Hard Rock",
+      "streamUrl": "http://79.120.77.11:8000/hardrock",
+      "genre": "Ac/Dc",
+      "description": "Ac/Dc broadcaster.",
+      "logoUrl": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/b8qjdagwc9d8.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "ретро-fm-санкт-петербург-128-k",
+      "name": "Ретро FM Санкт-Петербург (128 kbps, mp3)",
+      "streamUrl": "http://emgspb.hostingradio.ru/retrofmspb128.mp3",
+      "genre": "Disco",
+      "description": "Disco broadcaster.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-caprice-melodic-heavy-me",
+      "name": "Radio Caprice - Melodic Heavy Metal",
+      "streamUrl": "http://79.111.119.111:8000/melodicheavy",
+      "genre": "Heavy Metal",
+      "description": "Heavy Metal broadcaster.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-caprice-neo-progressive",
+      "name": "Radio Caprice - Neo-progressive Rock",
+      "streamUrl": "http://79.111.119.111:8002/neoprogrock",
+      "genre": "Neo-Progressive Rock",
+      "description": "Neo-Progressive Rock broadcaster.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "шансон-радио",
+      "name": "Шансон Радио",
+      "streamUrl": "http://chanson.hostingradio.ru:8041/chanson128.mp3",
+      "genre": "Chanson",
+      "description": "Chanson broadcaster.",
+      "logoUrl": "",
+      "category": "CHANSON"
+    },
+    {
+      "id": "дорожное-радио-санкт-петербург",
+      "name": "Дорожное радио Санкт-Петербург 87.5 FM",
+      "streamUrl": "http://emgregion.hostingradio.ru:8064/spb.dorognoe.mp3",
+      "genre": "Chanson",
+      "description": "Chanson broadcaster.",
+      "logoUrl": "",
+      "category": "CHANSON"
+    },
+    {
+      "id": "radio-caprice-frenchnouvelle-c",
+      "name": "Radio Caprice - French/Nouvelle Chanson",
+      "streamUrl": "http://79.111.14.76:8000/frenchchanson",
+      "genre": "Chanson",
+      "description": "Chanson broadcaster.",
+      "logoUrl": "",
+      "category": "CHANSON"
+    },
+    {
+      "id": "радио-шансон-самара-963-fm",
+      "name": "Радио Шансон Самара 96.3 FM",
+      "streamUrl": "http://online-2.gkvr.ru:8000/chanson_sam_96.aac",
+      "genre": "Chanson",
+      "description": "Chanson broadcaster.",
+      "logoUrl": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241004_230332261.jpg?alt=media&token=08111f00-fd15-47b6-a135-01df563749aa",
+      "category": "CHANSON"
+    },
+    {
+      "id": "радио-шансон-нижний-новгород-1",
+      "name": "Радио Шансон Нижний Новгород 106.9 FM",
+      "streamUrl": "http://online2.gkvr.ru:8000/chanson_nno_64.aac",
+      "genre": "Chanson",
+      "description": "Chanson broadcaster.",
+      "logoUrl": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250111_213117323.jpg?alt=media&token=a8cb6bc5-2c70-441d-9d44-11bc4d6dfc58",
+      "category": "CHANSON"
+    },
+    {
+      "id": "комерсант-kommersant-fm-936-mo",
+      "name": "комерсант (Kommersant FM) 93.6 Moscow",
+      "streamUrl": "http://kommersant77.hostingradio.ru:8016/kommersant64.mp3",
+      "genre": "News",
+      "description": "News broadcaster.",
+      "logoUrl": "https://im.kommersant.ru/contentflex/images/favicons2020/apple-touch-icon-120.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "вести-fm-aac",
+      "name": "Вести FM (AAC)",
+      "streamUrl": "https://icecast-vgtrk.cdnvideo.ru/vestifm_aac_32kbps",
+      "genre": "News",
+      "description": "News broadcaster.",
+      "logoUrl": "",
+      "category": "NEWS"
+    },
+    {
+      "id": "радиостация-маяк-москва-128kbs",
+      "name": "Радиостация Маяк Москва 128kbs",
+      "streamUrl": "http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps",
+      "genre": "Music",
+      "description": "Music broadcaster.",
+      "logoUrl": "",
+      "category": "NEWS"
+    },
+    {
+      "id": "известия-тв-звук",
+      "name": "Известия ТВ (звук)",
+      "streamUrl": "https://hls-igi.cdnvideo.ru/igi/radio1/tracks-a1/mono.m3u8",
+      "genre": "News",
+      "description": "News broadcaster.",
+      "logoUrl": "https://cdn.iz.ru/profiles/portal/themes/purple/images/favicons/apple-icon.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "радио-россии-radio-russia",
+      "name": "Радио России (Radio Russia)",
+      "streamUrl": "http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_64kbps",
+      "genre": "Music",
+      "description": "Music broadcaster.",
+      "logoUrl": "",
+      "category": "NEWS"
+    },
+    {
+      "id": "instrumental-jazz-2",
+      "name": "Instrumental Jazz",
+      "streamUrl": "https://jfm1.hostingradio.ru:14536/ijstream.mp3",
+      "genre": "Instrumental",
+      "description": "Instrumental broadcaster.",
+      "logoUrl": "https://radiojazzfm.ru/favicons/apple-touch-icon.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-caprice-erotic",
+      "name": "Radio Caprice - Erotic",
+      "streamUrl": "http://79.120.39.202:8000/erotic",
+      "genre": "Chill",
+      "description": "Chill broadcaster.",
+      "logoUrl": "",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "радио-джаз-891fm",
+      "name": "Радио Джаз 89,1FM",
+      "streamUrl": "http://jazz.streamr.ru/jazz-128.mp3",
+      "genre": "Jazz",
+      "description": "Jazz broadcaster.",
+      "logoUrl": "https://radiojazzfm.ru/favicons/apple-touch-icon.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "радио-культура-radio-kultura",
+      "name": "Радио Культура / Radio Kultura",
+      "streamUrl": "http://icecast.vgtrk.cdnvideo.ru/kulturafm_mp3_192kbps",
+      "genre": "Folk",
+      "description": "Folk broadcaster.",
+      "logoUrl": "",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-caprice-guitar-jazz",
+      "name": "Radio Caprice - Guitar Jazz",
+      "streamUrl": "http://79.120.77.11:8002/guitarjazz",
+      "genre": "Guitar Jazz",
+      "description": "Guitar Jazz broadcaster.",
+      "logoUrl": "",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "детское-радио-ярославль-1070-f",
+      "name": "Детское радио Ярославль 107.0 FM",
+      "streamUrl": "http://s0.radioheart.ru:8000/detifm76",
+      "genre": "Child",
+      "description": "Child broadcaster.",
+      "logoUrl": "",
+      "category": "KIDS"
+    },
+    {
+      "id": "детское-радио-сыктывкар-920-fm",
+      "name": "Детское радио Сыктывкар 92.0 FM",
+      "streamUrl": "https://cast.severmedia.ru:5443/DET_11_01",
+      "genre": "Child",
+      "description": "Child broadcaster.",
+      "logoUrl": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241022_205614445.jpg?alt=media&token=363bd323-56de-4c78-bb8c-07104e5e5d88",
+      "category": "KIDS"
+    },
+    {
+      "id": "мойгидтв-аудиоэкскурсии-moygid",
+      "name": "МОЙГИДтв — аудиоэкскурсии (moygid.online)",
+      "streamUrl": "https://moygid.online/radio.mp3",
+      "genre": "Audio Guide",
+      "description": "Audio Guide broadcaster.",
+      "logoUrl": "https://moygid.online/icon-512.png",
+      "category": "KIDS"
+    },
+    {
+      "id": "детское-радио-детиfm-detskoye",
+      "name": "Детское радио (ДетиFM) - Detskoye Radio",
+      "streamUrl": "https://pub0101.101.ru/stream/air/aac/64/199",
+      "genre": "Kids",
+      "description": "Kids broadcaster.",
+      "logoUrl": "",
+      "category": "KIDS"
+    },
+    {
+      "id": "звезда-956-fm",
+      "name": "Звезда 95.6 FM",
+      "streamUrl": "https://radio.mediacdn.ru/radio/zvezda/zvezda_96",
+      "genre": "32 Kbps",
+      "description": "32 Kbps broadcaster.",
+      "logoUrl": "https://radiozvezda.ru/_next/static/media/apple-touch-icon-120x120-precomposed.e280aea4.png",
+      "category": "SPOKEN"
+    },
+    {
+      "id": "радио-фантастики",
+      "name": "Радио Фантастики",
+      "streamUrl": "https://listen9.myradio24.com/55699",
+      "genre": "Audiobook",
+      "description": "Audiobook broadcaster.",
+      "logoUrl": "https://fantasyradio.ru/favicon.ico",
+      "category": "SPOKEN"
+    },
+    {
+      "id": "юмор-фм-вологда-1065-fm",
+      "name": "Юмор ФМ Вологда 106.5 FM",
+      "streamUrl": "http://online-2.gkvr.ru:8000/yumorfm11_vld_64.aac",
+      "genre": "Humour",
+      "description": "Humour broadcaster.",
+      "logoUrl": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240625_153231290.jpg?alt=media&token=4c26e983-bc17-4bd3-b16d-25becfdf6d52",
+      "category": "SPOKEN"
+    },
+    {
+      "id": "юморфм-стендапы",
+      "name": "ЮморФМ: Стендапы",
+      "streamUrl": "https://pub0201.101.ru/stream/pro/aac/64/245?",
+      "genre": "Humour",
+      "description": "Humour broadcaster.",
+      "logoUrl": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240815_070149502.jpg?alt=media&token=96bca2e4-c858-4283-b39b-316dd6c597a4",
+      "category": "SPOKEN"
+    },
+    {
+      "id": "юмор-фм-туапсе-936-fm",
+      "name": "Юмор ФМ Туапсе 93.6 FM",
+      "streamUrl": "http://185.185.69.62:8000/humor",
+      "genre": "Humour Fm",
+      "description": "Humour Fm broadcaster.",
+      "logoUrl": "",
+      "category": "SPOKEN"
+    },
+    {
+      "id": "канал-русский-хит-radio-rusrek",
+      "name": "Канал \"Русский ХИТ\" Radio Rusrek Радио Русская Реклама",
+      "streamUrl": "https://securestreams5.autopo.st:1844/stream",
+      "genre": "Russian",
+      "description": "Russian broadcaster.",
+      "logoUrl": "https://radio.rusrek.com/images/phocaopengraph/logo-2019-06.jpg",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "wsnr-620-davidzon-radio-jersey",
+      "name": "WSNR 620 \"Davidzon Radio\" Jersey City, NJ",
+      "streamUrl": "http://radioserver.abinet.com:8800/dr.aac",
+      "genre": "Jersey City",
+      "description": "Jersey City broadcaster.",
+      "logoUrl": "",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "канал-музыка-без-слов-radio-ru",
+      "name": "Канал \"Музыка без слов\" Radio Rusrek Радио Русская Реклама",
+      "streamUrl": "http://russianbards.com/stream",
+      "genre": "Instrumental",
+      "description": "Instrumental broadcaster.",
+      "logoUrl": "https://radio.rusrek.com/templates/rusrek/favicon.ico",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "brooklyn-fm",
+      "name": "Brooklyn FM",
+      "streamUrl": "http://stream.bfmradio.us:8020/;",
+      "genre": "Brooklyn",
+      "description": "Brooklyn broadcaster.",
+      "logoUrl": "",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "radio-rusrek-радио-русская-рек",
+      "name": "Radio Rusrek Радио Русская Реклама 96.3 FM-HD3 New York",
+      "streamUrl": "http://s1.premium-streaming.com:9002/stream",
+      "genre": "Rusrek",
+      "description": "Rusrek broadcaster.",
+      "logoUrl": "https://play-lh.googleusercontent.com/1cH88jLFD307RXVsGNE9hrWoKY_WgvQ9RBmlyvImob3YekFB_gN9fcUt8M1fRUgtQQ",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "pop-162",
+      "name": "Радио Пилот Екатеринбург",
+      "streamUrl": "https://online.pilotfm.ru/pilot",
+      "genre": "Pop",
+      "description": "Pop radio station (RU).",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "101ru-abba",
+      "name": "101.ru ABBA",
+      "streamUrl": "http://pub0101.101.ru:8000/stream/pro/aac/64/104?",
+      "genre": "Pop",
+      "description": "Pop radio station (RU).",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "retro-164",
+      "name": "Вечная молодость",
+      "streamUrl": "http://misato.ru-hoster.com:8037/stream",
+      "genre": "Pop",
+      "description": "Pop radio station (RU).",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "fm",
+      "name": "нафталин fm",
+      "streamUrl": "https://radiorecord.hostingradio.ru/naft96.aacp",
+      "genre": "Retro",
+      "description": "Retro radio station (RU).",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "tht-music-radio",
+      "name": "THT Music Radio",
+      "streamUrl": "http://tntradio.hostingradio.ru:8027/tntradio128.mp3",
+      "genre": "Dance",
+      "description": "Dance radio station (RU).",
+      "logoUrl": "https://tntmusic.ru/static/favicon/favicon-32x32.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-caprice-russian-club-d",
+      "name": "Radio Caprice - Russian Club Dance Music [3]",
+      "streamUrl": "http://79.120.77.11:8004/clubru",
+      "genre": "Club",
+      "description": "Club radio station (RU).",
+      "logoUrl": "",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-record-future-bass",
+      "name": "Radio Record Future Bass",
+      "streamUrl": "https://radiorecord.hostingradio.ru/fbass96.aacp",
+      "genre": "Edm",
+      "description": "Edm radio station (RU).",
+      "logoUrl": "",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "crn-hardcore-raphorrorcore",
+      "name": "CRN - Hardcore Rap/Horrorcore",
+      "streamUrl": "http://79.120.39.202:8000/hardcorerap",
+      "genre": "Hardcore Rap",
+      "description": "Hardcore Rap radio station (RU).",
+      "logoUrl": "",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "radio-caprice-rock-ballads",
+      "name": "Radio Caprice - Rock Ballads",
+      "streamUrl": "http://79.120.77.11:9059/;stream.aac",
+      "genre": "Rock Ballads",
+      "description": "Rock Ballads radio station (RU).",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-caprice-progressive-ro",
+      "name": "Radio Caprice - Progressive Rock",
+      "streamUrl": "http://79.111.119.111:9121/",
+      "genre": "Prog Rock",
+      "description": "Prog Rock radio station (RU).",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "1075-fm",
+      "name": "Радио Шансон Тула 107.5 FM",
+      "streamUrl": "http://87.244.47.90:8000/Chanson",
+      "genre": "Chanson",
+      "description": "Chanson radio station (RU).",
+      "logoUrl": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241214_232719745.jpg?alt=media&token=75efdd6b-ef5c-4547-ad12-f0a14c94d358",
+      "category": "CHANSON"
+    },
+    {
+      "id": "897-fm",
+      "name": "Радио Шансон Казань 89.7 FM",
+      "streamUrl": "http://online2.gkvr.ru:8000/chanson_kaz_64.aac",
+      "genre": "Chanson",
+      "description": "Chanson radio station (RU).",
+      "logoUrl": "",
+      "category": "CHANSON"
+    },
+    {
+      "id": "aac",
+      "name": "Радио России (AAC)",
+      "streamUrl": "http://icecast.vgtrk.cdnvideo.ru/rrzonam_aac_64kbps",
+      "genre": "Music",
+      "description": "Music radio station (RU).",
+      "logoUrl": "",
+      "category": "NEWS"
+    },
+    {
+      "id": "news-175",
+      "name": "Юлдаш радиоһы",
+      "streamUrl": "http://radio.mediacdn.ru/uldash.mp3",
+      "genre": "Bashkir",
+      "description": "Bashkir radio station (RU).",
+      "logoUrl": "",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-caprice-bossa-nova",
+      "name": "Radio Caprice - Bossa Nova",
+      "streamUrl": "http://79.111.14.76:8002/bossanova",
+      "genre": "Bossa Nova",
+      "description": "Bossa Nova radio station (RU).",
+      "logoUrl": "",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-caprice-piano-jazz-str",
+      "name": "Radio Caprice - Piano Jazz / Stride / Ragtime",
+      "streamUrl": "http://79.111.119.111:8002/pianojazz",
+      "genre": "Jazz",
+      "description": "Jazz radio station (RU).",
+      "logoUrl": "",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "18",
+      "name": "Роман Трахтенберг 18+",
+      "streamUrl": "https://stream.pcradio.ru/Roman_Trakhtenberg-hi",
+      "genre": "Humor",
+      "description": "Humor radio station (RU).",
+      "logoUrl": "",
+      "category": "SPOKEN"
+    },
+    {
+      "id": "spoken-179",
+      "name": "Модель для сборки",
+      "streamUrl": "http://mds-station.com:8000/mds?",
+      "genre": "Audiobooks",
+      "description": "Audiobooks radio station (RU).",
+      "logoUrl": "https://cdn-profiles.tunein.com/s144846/images/logog.jpg",
+      "category": "SPOKEN"
+    },
+    {
+      "id": "kukuruz",
+      "name": "Kukuruz",
+      "streamUrl": "http://stream.laut.fm/kukuruz",
+      "genre": "Balkan",
+      "description": "Balkan radio station (DE).",
+      "logoUrl": "",
+      "category": "DIASPORA"
+    },
+    {
+      "id": "russian-bards",
+      "name": "Russian Bards",
+      "streamUrl": "https://russianbards.com/stream",
+      "genre": "????????? ?????",
+      "description": "????????? ????? radio station (US).",
+      "logoUrl": "https://russianbards.com/wp-content/uploads/2026/07/guitar-512-1.png",
+      "category": "DIASPORA"
+    }
+  ]
+}

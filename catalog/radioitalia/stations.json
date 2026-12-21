@@ -1,0 +1,1598 @@
+{
+  "version": 1,
+  "stations": [
+    {
+      "id": "rtl-102-5",
+      "name": "RTL 102.5",
+      "streamUrl": "https://streamingv2.shoutcast.com/rtl-1025",
+      "genre": "Pop / Hits",
+      "description": "Very Normal People",
+      "logoUrl": "https://static.mytuner.mobi/media/radios-150px/713/radio-rtl-1025.249f1237.png",
+      "category": "POP"
+    },
+    {
+      "id": "rai-radio-2",
+      "name": "Rai Radio 2",
+      "streamUrl": "https://icestreaming.rai.it/2.mp3",
+      "genre": "Pop / Intrattenimento",
+      "description": "Musica e intrattenimento Rai",
+      "logoUrl": "https://www.raiplaysound.it/dl/components/img/sound/loghi/logo-rairadio2-transparent.png",
+      "category": "POP"
+    },
+    {
+      "id": "radio-deejay",
+      "name": "Radio Deejay",
+      "streamUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/master_ma.m3u8",
+      "genre": "Pop / Hits",
+      "description": "One Nation, One Station",
+      "logoUrl": "https://static.mytuner.mobi/media/radios-150px/299/radio-deejay.ca197396.jpg",
+      "category": "POP"
+    },
+    {
+      "id": "rds",
+      "name": "RDS 100% Grandi Successi",
+      "streamUrl": "https://icstream.rds.radio/rds",
+      "genre": "Pop / Hits",
+      "description": "Radio Dimensione Suono",
+      "logoUrl": "https://media.rds.it/web/web-site-brandnew/RDS.jpg",
+      "category": "POP"
+    },
+    {
+      "id": "radio-105",
+      "name": "Radio 105",
+      "streamUrl": "https://icecast.unitedradio.it/Radio105.mp3",
+      "genre": "Pop / Hits",
+      "description": "Hit e intrattenimento da Milano",
+      "logoUrl": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cuMTA1Lm5ldC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wMy9sb2dvX2NvbG9yZWQucG5n/-/490/0?r=7a2735470f07c50e2cbe26fd2470a4e8",
+      "category": "POP"
+    },
+    {
+      "id": "radio-kiss-kiss",
+      "name": "Radio Kiss Kiss",
+      "streamUrl": "https://ice07.fluidstream.net/KissKiss.aac",
+      "genre": "Pop / Hits",
+      "description": "La radio di Napoli per tutta Italia",
+      "logoUrl": "https://kisskiss.it/wp-content/uploads/2026/01/logo_radio.png",
+      "category": "POP"
+    },
+    {
+      "id": "r101",
+      "name": "R101",
+      "streamUrl": "https://icecast.unitedradio.it/r101",
+      "genre": "Pop / Adult",
+      "description": "Hit di ieri e di oggi",
+      "logoUrl": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cucjEwMS5pdC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8xMi9mYXZpY29uXzcucG5n/-/490/0?r=bfc46bc4af11aab21255ce6bde962fa6",
+      "category": "POP"
+    },
+    {
+      "id": "radio-monte-carlo",
+      "name": "Radio Monte Carlo",
+      "streamUrl": "https://icecast.unitedradio.it/RMC.mp3",
+      "genre": "Pop / Adult",
+      "description": "Musica di classe",
+      "logoUrl": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cucmFkaW9tb250ZWNhcmxvLm5ldC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wNS9jcm9wcGVkLWZhdmljb25fMS0xLnBuZw/-/490/0?r=073a79d0fa661589553336655a8ac844",
+      "category": "POP"
+    },
+    {
+      "id": "radio-capital",
+      "name": "Radio Capital",
+      "streamUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/master_ma.m3u8",
+      "genre": "Classic Hits / Talk",
+      "description": "Classic hits e informazione",
+      "logoUrl": "https://www.capital.it/wp-content/themes/network-capital/favicon.ico",
+      "category": "POP"
+    },
+    {
+      "id": "radio-zeta",
+      "name": "Radio Zeta",
+      "streamUrl": "https://streamingv2.shoutcast.com/radio-zeta",
+      "genre": "Pop / Giovani",
+      "description": "L'Italia che piace",
+      "logoUrl": "https://radiozeta.rtl.it/favicon-96x96.png",
+      "category": "POP"
+    },
+    {
+      "id": "radio-company",
+      "name": "Radio Company",
+      "streamUrl": "https://sphera.fluidstream.eu/company.aac",
+      "genre": "Pop / Hits",
+      "description": "Hit e news dal Veneto",
+      "logoUrl": "https://www.radiocompany.com/wp-content/uploads/2025/07/radio-company-icona-300x300.png",
+      "category": "POP"
+    },
+    {
+      "id": "rtl-102-5-best",
+      "name": "RTL 102.5 Best",
+      "streamUrl": "https://streamingv2.shoutcast.com/rtl-1025-best",
+      "genre": "Pop / Successi",
+      "description": "I successi di sempre",
+      "logoUrl": "https://static.mytuner.mobi/media/radios-150px/713/radio-rtl-1025.249f1237.png",
+      "category": "POP"
+    },
+    {
+      "id": "kiss-kiss-hits",
+      "name": "Kiss Kiss Hits",
+      "streamUrl": "https://ice08.fluidstream.net/kk_hits.aac",
+      "genre": "Pop / Hits",
+      "description": "Le hit del momento",
+      "logoUrl": "https://kisskiss.it/wp-content/uploads/2026/01/logo_radio.png",
+      "category": "POP"
+    },
+    {
+      "id": "rds-next",
+      "name": "RDS Next",
+      "streamUrl": "https://stream.rds.radio/audio/rdsnext.stream_aac/playlist.m3u8",
+      "genre": "Pop / Top 40",
+      "description": "Le nuove hit",
+      "logoUrl": "https://www.rds.it/next-web-radio/wp-content/uploads/fbrfg/apple-touch-icon.png",
+      "category": "POP"
+    },
+    {
+      "id": "radio-italia",
+      "name": "Radio Italia",
+      "streamUrl": "https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/stream01/streamPlaylist.m3u8",
+      "genre": "Musica italiana",
+      "description": "Solo musica italiana",
+      "logoUrl": "https://www.radioitalia.it/images/logo-radioitalia.png",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "radio-subasio",
+      "name": "Radio Subasio",
+      "streamUrl": "https://icy.unitedradio.it/Subasio.mp3",
+      "genre": "Musica italiana",
+      "description": "La radio di Assisi",
+      "logoUrl": "https://www.radiosubasio.it/wp-content/themes/radiosubasiov2/assets/images/logo-radio-subasio.png",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "radio-latte-miele",
+      "name": "Radio Latte Miele",
+      "streamUrl": "https://sr15.inmystream.it/stream/lattemiele",
+      "genre": "Musica italiana",
+      "description": "Dolce musica italiana",
+      "logoUrl": "https://www.lattemiele.com/wp-content/uploads/2020/07/cropped-logo-autore-lm-192x192.png",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "rai-radio-tutta-italiana",
+      "name": "Rai Radio Tutta Italiana",
+      "streamUrl": "https://icestreaming.rai.it/4.mp3",
+      "genre": "Musica italiana",
+      "description": "Canzone italiana dalla Rai",
+      "logoUrl": "https://www.raiplaysound.it/cropgd/184x184/dl/img/2021/07/16/1626451934893_radio-tuttaitaliana_600x6001.png",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "deejay-suona-italia",
+      "name": "Deejay Suona Italia",
+      "streamUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejaysuonaitalia/playlist.m3u8",
+      "genre": "Musica italiana",
+      "description": "Webradio di Radio Deejay",
+      "logoUrl": "https://cdn.gelestatic.it/deejay/sites/2/2015/05/webradio_deejay_suona_italia-320x320.png",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "capital-w-litalia",
+      "name": "Capital W l'Italia",
+      "streamUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/capitalwitalia/playlist.m3u8",
+      "genre": "Musica italiana",
+      "description": "Webradio di Radio Capital",
+      "logoUrl": "https://cdn.gelestatic.it/capital/sites/2/2016/11/webradio-vivalitalia-320x320.jpg",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "r101-made-in-italy",
+      "name": "R101 Made in Italy",
+      "streamUrl": "https://icy.unitedradio.it/R101MadeInItaly.aac",
+      "genre": "Musica italiana",
+      "description": "Webradio di R101",
+      "logoUrl": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cucjEwMS5pdC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8xMi9mYXZpY29uXzcucG5n/-/490/0?r=bfc46bc4af11aab21255ce6bde962fa6",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "radio-cuore",
+      "name": "Radio Cuore",
+      "streamUrl": "https://stream10.xdevel.com/audio32s975552-1839/stream/icecast.audio",
+      "genre": "Musica italiana",
+      "description": "Solo musica italiana",
+      "logoUrl": "https://www.radiocuore.it/theme/images/icon/apple-icon-180x180.png",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "lolliradio-italia",
+      "name": "Lolliradio Italia",
+      "streamUrl": "https://stream.lolliradio.net/lolli_italia.mp3",
+      "genre": "Musica italiana",
+      "description": "Solo musica italiana",
+      "logoUrl": "https://lolliradio.net/wp-content/uploads/2025/11/Logo-Lolli-20-anni_3000x3000-px-370x370.png",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "kiss-kiss-sanremo",
+      "name": "Kiss Kiss Sanremo Story",
+      "streamUrl": "https://ice08.fluidstream.net/kk_sanremo.mp3",
+      "genre": "Musica italiana",
+      "description": "Le canzoni del Festival",
+      "logoUrl": "https://kisskiss.it/wp-content/uploads/2026/01/logo_radio.png",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "company-stile-italiano",
+      "name": "Radio Company Stile Italiano",
+      "streamUrl": "https://sphera.fluidstream.eu/companyitalia.mp3",
+      "genre": "Musica italiana",
+      "description": "Webradio di Radio Company",
+      "logoUrl": "https://www.radiocompany.com/wp-content/uploads/2025/07/radio-company-icona-300x300.png",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "radio-margherita",
+      "name": "Radio Margherita",
+      "streamUrl": "https://streaming.radiomargherita.com/stream/radiomargherita",
+      "genre": "Musica italiana",
+      "description": "Musica solo italiana da Palermo",
+      "logoUrl": "https://www.radiomargherita.com/wp-content/uploads/2016/05/logo_h99.png",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "canzoni-napoletane",
+      "name": "Canzoni Napoletane",
+      "streamUrl": "https://streaming.radiomargherita.com/stream/canzoninapoletane",
+      "genre": "Canzone napoletana",
+      "description": "Classici della canzone napoletana",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/0/77510.v5.png",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "radio-italia-anni-60",
+      "name": "Radio Italia Anni 60",
+      "streamUrl": "https://str01.fluidstream.net/anni60.mp3",
+      "genre": "Anni 60",
+      "description": "La musica degli anni 60",
+      "logoUrl": "https://www.ria60.it/wp-content/uploads/2024/06/cropped-Logo-RIA60-1-1-180x180.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "italia-70",
+      "name": "Italia 70",
+      "streamUrl": "https://icy.unitedradio.it/um020.mp3",
+      "genre": "Anni 70",
+      "description": "Successi italiani anni 70",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/5/103965.v3.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "italia-80",
+      "name": "Italia 80",
+      "streamUrl": "https://icy.unitedradio.it/um016.mp3",
+      "genre": "Anni 80",
+      "description": "Successi italiani anni 80",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/5/103965.v3.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "deejay-80",
+      "name": "Deejay 80",
+      "streamUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejay80/playlist.m3u8",
+      "genre": "Anni 80",
+      "description": "Webradio di Radio Deejay",
+      "logoUrl": "https://static.mytuner.mobi/media/radios-150px/299/radio-deejay.ca197396.jpg",
+      "category": "RETRO"
+    },
+    {
+      "id": "capital-music",
+      "name": "Capital Music",
+      "streamUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/capitalmusic/playlist.m3u8",
+      "genre": "Anni 70-90",
+      "description": "Webradio di Radio Capital",
+      "logoUrl": "https://cdn.gelestatic.it/capital/sites/2/2016/11/webradio-music-320x320.jpg",
+      "category": "RETRO"
+    },
+    {
+      "id": "kiss-kiss-history",
+      "name": "Kiss Kiss History Hits",
+      "streamUrl": "https://ice08.fluidstream.net/kk_history.aac",
+      "genre": "Classic Hits",
+      "description": "I grandi successi",
+      "logoUrl": "https://kisskiss.it/wp-content/uploads/2026/01/logo_radio.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "r101-enjoy",
+      "name": "R101 Enjoy the Music",
+      "streamUrl": "https://icy.unitedradio.it/101Legend.aac",
+      "genre": "Anni 80-00",
+      "description": "Webradio di R101",
+      "logoUrl": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cucjEwMS5pdC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8xMi9mYXZpY29uXzcucG5n/-/490/0?r=bfc46bc4af11aab21255ce6bde962fa6",
+      "category": "RETRO"
+    },
+    {
+      "id": "radio-70-80-90",
+      "name": "Radio 70 80 90",
+      "streamUrl": "https://rblive.it:8170/radio.mp3",
+      "genre": "Anni 70-90",
+      "description": "Hit dagli anni 70 ai 90",
+      "logoUrl": "https://www.radio708090.it/wp-content/uploads/2021/10/708090-160-150x150.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "globo-vintage",
+      "name": "Globo Vintage",
+      "streamUrl": "https://m100.newradio.it/m100-64",
+      "genre": "Anni 70-90",
+      "description": "Classic hits da Roma",
+      "logoUrl": "https://static.wixstatic.com/media/cb9577_389d27d8f1214dfba6d28a9381d7ccdc%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/cb9577_389d27d8f1214dfba6d28a9381d7ccdc%7emv2.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "rai-radio-techete",
+      "name": "Rai Radio Techetè",
+      "streamUrl": "https://icestreaming.rai.it/9.mp3",
+      "genre": "Archivio Rai",
+      "description": "Il meglio degli archivi Rai",
+      "logoUrl": "https://www.raiplaysound.it/dl/components/img/sound/loghi/logo-rairadiotechete-transparent.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "m2o",
+      "name": "m2o",
+      "streamUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/master_ma.m3u8",
+      "genre": "Dance / Elettronica",
+      "description": "Musica allo stato puro",
+      "logoUrl": "https://cdn.gelestatic.it/m2o/sites/2/2022/01/cropped-M2O-LOGO-JPG-180x180.jpg",
+      "category": "DANCE"
+    },
+    {
+      "id": "m2o-dance",
+      "name": "m2o Dance",
+      "streamUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2odance/radiom2odance/master_ma.m3u8",
+      "genre": "Dance",
+      "description": "Webradio di m2o",
+      "logoUrl": "https://cdn.gelestatic.it/m2o/sites/2/2022/03/M2O-DANCE-320x320.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "rtl-102-5-disco",
+      "name": "RTL 102.5 Disco",
+      "streamUrl": "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/Sz3kCA55PrRh/playlist_audio.m3u8",
+      "genre": "Dance / House",
+      "description": "Webradio di RTL 102.5",
+      "logoUrl": "https://static.mytuner.mobi/media/radios-150px/713/radio-rtl-1025.249f1237.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-105-dance-90",
+      "name": "105 Dance 90",
+      "streamUrl": "https://icy.unitedradio.it/105Dance90.mp3",
+      "genre": "Dance anni 90",
+      "description": "Eurodance anni 90",
+      "logoUrl": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cuMTA1Lm5ldC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wMy9sb2dvX2NvbG9yZWQucG5n/-/490/0?r=7a2735470f07c50e2cbe26fd2470a4e8",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-105-miami",
+      "name": "105 Miami",
+      "streamUrl": "https://icy.unitedradio.it/105Miami.mp3",
+      "genre": "Dance / House",
+      "description": "Webradio di Radio 105",
+      "logoUrl": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cuMTA1Lm5ldC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wMy9sb2dvX2NvbG9yZWQucG5n/-/490/0?r=7a2735470f07c50e2cbe26fd2470a4e8",
+      "category": "DANCE"
+    },
+    {
+      "id": "discoradio",
+      "name": "Discoradio",
+      "streamUrl": "https://icstream.rds.radio/disco",
+      "genre": "Dance / Pop",
+      "description": "Il ritmo della tua città",
+      "logoUrl": "https://www.discoradio.it/wp-content/uploads/2018/10/cropped-logoDR@2x-180x180.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "capital-funky-town",
+      "name": "Capital Funky Town",
+      "streamUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapitalfunkytown/radiocapitalfunkytown/master_ma.m3u8",
+      "genre": "Funk / Disco",
+      "description": "Webradio di Radio Capital",
+      "logoUrl": "https://cdn.gelestatic.it/capital/sites/2/2016/11/webradio-funkytown2-320x320.jpg",
+      "category": "DANCE"
+    },
+    {
+      "id": "rtl-102-5-bro-sis",
+      "name": "RTL 102.5 Bro&Sis",
+      "streamUrl": "https://streamingv2.shoutcast.com/rtl-1025-broandsis",
+      "genre": "Hip-Hop / R&B",
+      "description": "Webradio di RTL 102.5",
+      "logoUrl": "https://static.mytuner.mobi/media/radios-150px/713/radio-rtl-1025.249f1237.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "virgin-radio",
+      "name": "Virgin Radio Italia",
+      "streamUrl": "https://icecast.unitedradio.it/Virgin.mp3",
+      "genre": "Rock",
+      "description": "Style Rock",
+      "logoUrl": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cudmlyZ2lucmFkaW8uaXQvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTIvY3JvcHBlZC1jcm9wcGVkLWZhdmljb25fMi5wbmc/-/490/0?r=92873db5b51c58c53e485f9ef80fd289",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-freccia",
+      "name": "Radio Freccia",
+      "streamUrl": "https://streamingv2.shoutcast.com/radiofreccia",
+      "genre": "Rock",
+      "description": "La radio rock di RTL 102.5",
+      "logoUrl": "https://cloud.radiofreccia.it/assets/www.radiofreccia.it/1.0.43/img/logo/android-icon-192x192.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "virgin-classic-rock",
+      "name": "Virgin Classic Rock",
+      "streamUrl": "https://icy.unitedradio.it/VirginRockClassics.mp3",
+      "genre": "Classic Rock",
+      "description": "Webradio di Virgin Radio",
+      "logoUrl": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cudmlyZ2lucmFkaW8uaXQvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTEvV2VicmFkaW8tVmlyZ2luLTIwMjAtQ2xhc3NpY1JvY2stMTU4ODA2Mjg4NDQwNHBuZy12aXJnaW5fcmFkaW9fY2xhc3NpY19yb2NrLnBuZw/-/0/0?r=36ee12a896d44f5b06621d7b44323ae1",
+      "category": "ROCK"
+    },
+    {
+      "id": "virgin-rock-70",
+      "name": "Virgin Rock 70",
+      "streamUrl": "https://icy.unitedradio.it/VirginRock70.mp3",
+      "genre": "Rock anni 70",
+      "description": "Webradio di Virgin Radio",
+      "logoUrl": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cudmlyZ2lucmFkaW8uaXQvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTIvY3JvcHBlZC1jcm9wcGVkLWZhdmljb25fMi5wbmc/-/490/0?r=92873db5b51c58c53e485f9ef80fd289",
+      "category": "ROCK"
+    },
+    {
+      "id": "virgin-hard-rock",
+      "name": "Virgin Hard Rock",
+      "streamUrl": "https://icy.unitedradio.it/VirginHardRock.mp3",
+      "genre": "Hard Rock",
+      "description": "Webradio di Virgin Radio",
+      "logoUrl": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cudmlyZ2lucmFkaW8uaXQvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTIvY3JvcHBlZC1jcm9wcGVkLWZhdmljb25fMi5wbmc/-/490/0?r=92873db5b51c58c53e485f9ef80fd289",
+      "category": "ROCK"
+    },
+    {
+      "id": "virgin-rock-alternative",
+      "name": "Virgin Rock Alternative",
+      "streamUrl": "https://icy.unitedradio.it/VirginRockAlternative.mp3",
+      "genre": "Alternative",
+      "description": "Webradio di Virgin Radio",
+      "logoUrl": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cudmlyZ2lucmFkaW8uaXQvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTIvY3JvcHBlZC1jcm9wcGVkLWZhdmljb25fMi5wbmc/-/490/0?r=92873db5b51c58c53e485f9ef80fd289",
+      "category": "ROCK"
+    },
+    {
+      "id": "capital-classic-rock",
+      "name": "Capital Classic Rock",
+      "streamUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/capitalclassicrock/playlist.m3u8",
+      "genre": "Classic Rock",
+      "description": "Webradio di Radio Capital",
+      "logoUrl": "https://cdn.gelestatic.it/capital/sites/2/2016/11/webradio-classicrock-320x320.jpg",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-rock",
+      "name": "Radio Rock 106.6",
+      "streamUrl": "https://rrock.fluidstream.eu/radiorock.aac",
+      "genre": "Rock",
+      "description": "La radio rock di Roma",
+      "logoUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.radiorock.it&size=256",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-70-80-90-rock",
+      "name": "Radio 70 80 90 Rock",
+      "streamUrl": "https://rblive.it:8090/radio.mp3",
+      "genre": "Rock",
+      "description": "Rock dagli anni 70 ai 90",
+      "logoUrl": "https://www.radio708090.it/wp-content/uploads/2021/10/708090-ROCK-160-1.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-sherwood",
+      "name": "Radio Sherwood",
+      "streamUrl": "https://radiosherwood.ice.infomaniak.ch/radiosherwood-96.mp3",
+      "genre": "Indie / Alternative",
+      "description": "Radio indipendente da Padova",
+      "logoUrl": "https://www.sherwood.it/favicon.ico",
+      "category": "ROCK"
+    },
+    {
+      "id": "rai-radio-1",
+      "name": "Rai Radio 1",
+      "streamUrl": "https://icestreaming.rai.it/1.mp3",
+      "genre": "News / Talk",
+      "description": "Informazione e sport Rai",
+      "logoUrl": "https://www.raiplaysound.it/dl/components/img/sound/loghi/logo-rairadio1-transparent.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-24",
+      "name": "Radio 24",
+      "streamUrl": "https://ilsole24ore-radio.akamaized.net/hls/live/2035301/radio24/playlist.m3u8",
+      "genre": "News / Economia",
+      "description": "La radio del Sole 24 Ore",
+      "logoUrl": "https://static.mytuner.mobi/media/radios-150px/712/radio-24-diretta.b8fb69ee.jpg",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-radicale",
+      "name": "Radio Radicale",
+      "streamUrl": "https://live.radioradicale.it/live.mp3",
+      "genre": "Politica / Talk",
+      "description": "Parlamento e politica in diretta",
+      "logoUrl": "https://www.radioradicale.it/sites/www.radioradicale.it/files/favicon_0.ico",
+      "category": "NEWS"
+    },
+    {
+      "id": "rtl-102-5-news",
+      "name": "RTL 102.5 News",
+      "streamUrl": "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/aJMOUBAFc2Bc/playlist_audio.m3u8",
+      "genre": "News",
+      "description": "Notizie 24 ore su 24",
+      "logoUrl": "https://static.mytuner.mobi/media/radios-150px/713/radio-rtl-1025.249f1237.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "giornale-radio",
+      "name": "Giornale Radio",
+      "streamUrl": "https://gr.fluidstream.eu/gr1.mp3",
+      "genre": "News",
+      "description": "Notizie e approfondimenti",
+      "logoUrl": "https://giornaleradio.fm/wp-content/uploads/2023/03/cropped-giornale-radio-logo-2-180x180.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-popolare",
+      "name": "Radio Popolare",
+      "streamUrl": "https://livex.radiopopolare.it/radiopop",
+      "genre": "News / Talk",
+      "description": "Radio indipendente da Milano",
+      "logoUrl": "https://www.radiopopolare.it/icon.png?icon.43d1dm2_g8c_n.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "rai-isoradio",
+      "name": "Rai Isoradio",
+      "streamUrl": "https://icestreaming.rai.it/6.mp3",
+      "genre": "Traffico / Info",
+      "description": "Informazioni sulla viabilità",
+      "logoUrl": "https://www.raiplaysound.it/dl/components/img/sound/loghi/logo-raiisoradio-transparent.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-sportiva",
+      "name": "Radio Sportiva",
+      "streamUrl": "https://sportiva.inmystream.it/stream/sportiva",
+      "genre": "Sport",
+      "description": "La radio dello sport",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/5/2835.v4.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "rai-radio-1-sport",
+      "name": "Rai Radio 1 Sport",
+      "streamUrl": "https://icestreaming.rai.it/13.mp3",
+      "genre": "Sport",
+      "description": "Lo sport di Rai Radio 1",
+      "logoUrl": "https://www.raiplaysound.it/dl/components/img/sound/loghi/logo-rairadio1sport-transparent.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "radio-bianconera",
+      "name": "Radio Bianconera",
+      "streamUrl": "https://stream.tmwradio.com/bianconera.aac",
+      "genre": "Sport / Calcio",
+      "description": "La radio dei tifosi juventini",
+      "logoUrl": "https://players.fluidstream.it/RadioBiancoNera/icon.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "radio-romanista",
+      "name": "Radio Romanista",
+      "streamUrl": "https://romanista.newradio.it/stream",
+      "genre": "Sport / Calcio",
+      "description": "La radio dei tifosi romanisti",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/116993.v3.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "tmw-radio",
+      "name": "TMW Radio",
+      "streamUrl": "https://stream.tmwradio.com/tmw.aac",
+      "genre": "Sport / Calcio",
+      "description": "Calciomercato e calcio",
+      "logoUrl": "https://www.tmwradio.com/template/tmwradio.com/img/1280x720.jpg",
+      "category": "SPORT"
+    },
+    {
+      "id": "rai-radio-3",
+      "name": "Rai Radio 3",
+      "streamUrl": "https://icestreaming.rai.it/3.mp3",
+      "genre": "Cultura / Classica",
+      "description": "Cultura e musica classica Rai",
+      "logoUrl": "https://www.raiplaysound.it/dl/components/img/sound/loghi/logo-rairadio3-transparent.png",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "rai-radio-classica",
+      "name": "Rai Radio Classica",
+      "streamUrl": "https://icestreaming.rai.it/5.mp3",
+      "genre": "Classica",
+      "description": "Musica classica 24 ore su 24",
+      "logoUrl": "https://www.raiplaysound.it/dl/components/img/sound/loghi/logo-rairadio3classica-transparent.png",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "venice-classic-radio",
+      "name": "Venice Classic Radio",
+      "streamUrl": "https://uk2.streamingpulse.com/ssl/vcr1",
+      "genre": "Classica",
+      "description": "Musica classica da Venezia",
+      "logoUrl": "https://veniceclassicradio.eu/wp-content/uploads/2019/03/cropped-favicon-192x192.png",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "radio-classica",
+      "name": "Radio Classica",
+      "streamUrl": "https://stream10.xdevel.com/audio0s978096-2470/stream/icecast.audio",
+      "genre": "Classica",
+      "description": "Musica classica e approfondimenti",
+      "logoUrl": "https://www.radioclassica.fm/img/logo_classica.png",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "musica-jazz-radio",
+      "name": "Musica Jazz Radio",
+      "streamUrl": "https://ice03.fluidstream.net/mjr.aac",
+      "genre": "Jazz / Blues",
+      "description": "Jazz da Milano",
+      "logoUrl": "https://musicajazz.it/wp-content/uploads/logo-120.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "easy-network-jazz-soul",
+      "name": "Easy Network Jazz & Soul",
+      "streamUrl": "https://sphera.fluidstream.eu/easy_jazz.mp3",
+      "genre": "Jazz / Soul",
+      "description": "Jazz e soul da Padova",
+      "logoUrl": "https://www.easynetwork.fm/wp-content/uploads/2025/07/cropped-radio-easy-network-icona-180x180.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "rds-relax",
+      "name": "RDS Relax",
+      "streamUrl": "https://icstream.rds.radio/rdsrelax",
+      "genre": "Relax",
+      "description": "Musica per rilassarsi",
+      "logoUrl": "https://rdsrelax.it/images/logo.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "capital-soft",
+      "name": "Capital Soft",
+      "streamUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/capitalsoft/playlist.m3u8",
+      "genre": "Soft / Love Songs",
+      "description": "Webradio di Radio Capital",
+      "logoUrl": "https://cdn.gelestatic.it/capital/sites/2/2016/11/webradio-soft-320x320.jpg",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "dimensione-suono-soft",
+      "name": "Dimensione Suono Soft",
+      "streamUrl": "https://stream.dimensionesuonosoft.radio/audio/dssc.stream_aac64/playlist.m3u8",
+      "genre": "Soft Pop",
+      "description": "Musica soft",
+      "logoUrl": "https://www.dimensionesuonosoft.it/apple-touch-icon-152x152.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "lifegate-radio",
+      "name": "LifeGate Radio",
+      "streamUrl": "https://router.xdevel.com/audio0s975809-345/stream/icecast.audio",
+      "genre": "Chill / Lounge",
+      "description": "Musica e sostenibilità",
+      "logoUrl": "https://www.fm-world.it/wp-content/uploads/2019/04/liferadio.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-norba",
+      "name": "Radio Norba",
+      "streamUrl": "http://onair20.xdevel.com:8348/;",
+      "genre": "Regionale / Pop",
+      "description": "La radio del Sud",
+      "logoUrl": "https://radionorba.it/wp-content/uploads/2021/05/cropped-logo-radionorba-180x180.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-bruno",
+      "name": "Radio Bruno",
+      "streamUrl": "https://router.xdevel.com/audio4s975355-254/stream/icecast.audio",
+      "genre": "Regionale / Pop",
+      "description": "Emilia-Romagna e Toscana",
+      "logoUrl": "https://www.radiobruno.it/wp-content/uploads/2023/10/logo-148-90-black1.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-marte",
+      "name": "Radio Marte",
+      "streamUrl": "https://stream1.xdevel.com/audio0s975753-313/stream/icecast.audio",
+      "genre": "Regionale / Pop",
+      "description": "La radio di Napoli",
+      "logoUrl": "https://www.radiomarte.it/wp-content/uploads/2025/01/Favicon.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-piterpan",
+      "name": "Radio Piterpan",
+      "streamUrl": "https://wma01.fluidstream.net/piterpan",
+      "genre": "Regionale / Pop",
+      "description": "Hit dal Veneto",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/7/2837.v10.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-birikina",
+      "name": "Radio Birikina",
+      "streamUrl": "https://wma01.fluidstream.net/birikina",
+      "genre": "Regionale / Italiana",
+      "description": "Musica italiana dal Veneto",
+      "logoUrl": "https://www.birikina.it/wp-content/uploads/2020/02/ico-fb-1.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-bella-monella",
+      "name": "Radio Bellla & Monella",
+      "streamUrl": "https://ice02.fluidstream.net/bella.mp3",
+      "genre": "Regionale / Classic Hits",
+      "description": "Classic hits dal Veneto",
+      "logoUrl": "https://www.belllaemonella.it/wp-content/uploads/2025/07/bm-nero-512-300x300.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "antenna-1-roma",
+      "name": "Antenna 1 Roma",
+      "streamUrl": "https://a1-it.newradio.it/stream",
+      "genre": "Regionale / Adult",
+      "description": "107.1 FM da Roma",
+      "logoUrl": "https://static-media.streema.com/media/cache/8b/5e/8b5ec10decf33621fcb663bc67d8bf83.jpg",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-globo",
+      "name": "Radio Globo",
+      "streamUrl": "https://globo.newradio.it/globorm128",
+      "genre": "Regionale / Hits",
+      "description": "Solo le migliori hit da Roma",
+      "logoUrl": "https://radioglobo.it/wp-content/uploads/2020/06/radio_globo_logo_footer_new.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "dimensione-suono-roma",
+      "name": "Dimensione Suono Roma",
+      "streamUrl": "https://stream.dimensionesuonoroma.radio/audio/dsr.stream_aac64/playlist.m3u8",
+      "genre": "Regionale / Pop",
+      "description": "La radio di Roma",
+      "logoUrl": "https://www.dimensionesuonoroma.it/wp-content/themes/rds-dsr/icons/favicon-196x196.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-san-marino",
+      "name": "Radio San Marino",
+      "streamUrl": "https://d18ufyp3q60j7u.cloudfront.net/radio-ch01/radio-ch01/playlist.m3u8",
+      "genre": "Regionale / Pop",
+      "description": "La radio della Repubblica di San Marino",
+      "logoUrl": "https://www.sanmarinortv.sm/assets/frontend/img/logo-57.png?v63",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "controradio",
+      "name": "Controradio",
+      "streamUrl": "https://s4.yesstreaming.net:17199/stream",
+      "genre": "Regionale / Rock",
+      "description": "Radio indipendente da Firenze",
+      "logoUrl": "https://www.controradio.it/wp-content/uploads/2020/11/cropped-Logo-2019_512.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-armisa",
+      "name": "Radio Armisa",
+      "streamUrl": "https://onair.armisa.it/listen/armisa/radio.mp3",
+      "genre": "Regionale / Liscio",
+      "description": "Liscio, balera e musica italiana",
+      "logoUrl": "https://armisa.it/assets/favicon/android-chrome-512x512.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-studio-delta",
+      "name": "Radio Studio Delta",
+      "streamUrl": "https://rsd.streamingmedia.it/play.mp3",
+      "genre": "Regionale / Pop",
+      "description": "La radio della Romagna",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/fblogo/1/15521.v3.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-105-rap-italia",
+      "name": "Radio 105 Rap Italia",
+      "streamUrl": "https://icy.unitedradio.it/105RapItalia.mp3",
+      "genre": "Rap italiano",
+      "description": "Il meglio del rap italiano",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/8/47868.v6.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "radio-105-hiphop-rnb",
+      "name": "Radio 105 Hip Hop & RnB",
+      "streamUrl": "https://icy.unitedradio.it/105HipHopRnB.mp3",
+      "genre": "Hip-Hop / R&B",
+      "description": "Hip hop e R&B di Radio 105",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/9/13589.v4.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "radio-105-trap",
+      "name": "Radio 105 Trap",
+      "streamUrl": "https://icy.unitedradio.it/105Trap.mp3",
+      "genre": "Trap",
+      "description": "Trap italiana e internazionale",
+      "logoUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.105.net&size=256",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "r101-urban-night",
+      "name": "R101 Urban Night",
+      "streamUrl": "https://icy.unitedradio.it/101UrbanNight.aac",
+      "genre": "Urban / R&B",
+      "description": "Urban e R&B di R101",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/5/47885.v8.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "deejay-one-two-one-two",
+      "name": "Deejay One Two One Two",
+      "streamUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejayonetwoonetwo/playlist.m3u8",
+      "genre": "Hip-Hop / Rap",
+      "description": "La webradio hip hop di Radio Deejay",
+      "logoUrl": "https://cdn.gelestatic.it/deejay/sites/2/2015/05/webradio_one_two-320x320.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "radio-wow-black",
+      "name": "Radio WOW Black",
+      "streamUrl": "https://sphera.fluidstream.eu/rwow_black.mp3",
+      "genre": "Hip-Hop / R&B",
+      "description": "Hip hop e black music",
+      "logoUrl": "https://www.radiowow.com/wp-content/uploads/2025/03/radio-wow-logo-200x200.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "urban-radio",
+      "name": "Urban Radio",
+      "streamUrl": "https://nr3.newradio.it:18100/stream",
+      "genre": "Hip-Hop / Urban",
+      "description": "Il meglio dell'hip hop e R&B",
+      "logoUrl": "https://urbanradio.it/wp-content/uploads/2022/05/cropped-favicon-180x180.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "rmc-rnb",
+      "name": "Radio Monte Carlo R&B",
+      "streamUrl": "https://icy.unitedradio.it/rmcweb003",
+      "genre": "R&B",
+      "description": "R&B di Radio Monte Carlo",
+      "logoUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.radiomontecarlo.net&size=256",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "united-music-hip-hop",
+      "name": "United Music Hip-Hop",
+      "streamUrl": "https://icy.unitedradio.it/um049.mp3",
+      "genre": "Hip-Hop Classics",
+      "description": "Classici dell'hip hop",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/5/103965.v3.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "united-music-world-trap",
+      "name": "United Music World Trap",
+      "streamUrl": "https://icy.unitedradio.it/um083.mp3",
+      "genre": "Trap",
+      "description": "Trap internazionale",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/4/103964.v3.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "radio-105-network",
+      "name": "Radio 105 Network",
+      "streamUrl": "http://icecast.unitedradio.it/Radio105.mp3",
+      "genre": "Hits",
+      "description": "Hits broadcaster.",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/it/0/01/105.png",
+      "category": "POP"
+    },
+    {
+      "id": "radio-kiss-kiss-napoli",
+      "name": "Radio Kiss Kiss Napoli",
+      "streamUrl": "http://wma08.fluidstream.net:3612/;listen.pls",
+      "genre": "Pop",
+      "description": "Pop broadcaster.",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "radio-kiss-kiss-italia",
+      "name": "Radio Kiss Kiss Italia",
+      "streamUrl": "http://wma06.fluidstream.net:3614/;listen.pls",
+      "genre": "Pop",
+      "description": "Pop broadcaster.",
+      "logoUrl": "https://kisskissitalia.it/wp-content/uploads/2021/07/cropped-favicon-kisskissitalia-180x180.png",
+      "category": "POP"
+    },
+    {
+      "id": "r101-fm",
+      "name": "R101 FM",
+      "streamUrl": "http://icecast.unitedradio.it/r101",
+      "genre": "Adult Contemporary",
+      "description": "Adult Contemporary broadcaster.",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "virgin-radio-rock-party",
+      "name": "Virgin Radio Rock Party",
+      "streamUrl": "http://icy.unitedradio.it/VirginRockParty.mp3",
+      "genre": "Mediaset",
+      "description": "Mediaset broadcaster.",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "lattemiele",
+      "name": "Lattemiele",
+      "streamUrl": "https://sr15.inmystream.it:8000/stream",
+      "genre": "Musica Italiana",
+      "description": "Musica Italiana broadcaster.",
+      "logoUrl": "https://www.lattemiele.com/wp-content/uploads/2020/07/cropped-logo-autore-lm-32x32.png",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "united-music-italia-2000",
+      "name": "United Music Italia 2000",
+      "streamUrl": "https://icy.unitedradio.it/um013.mp3",
+      "genre": "Music Non Stop",
+      "description": "Music Non Stop broadcaster.",
+      "logoUrl": "https://www.unitedmusic.com/favicon_6.ico?v=1722509814047",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "italiaradio-mrgfm",
+      "name": "ItaliaRadio (MRG.fm)",
+      "streamUrl": "https://icecast.ithost.it/retesport.ogg",
+      "genre": "Classic Italian Pop",
+      "description": "Classic Italian Pop broadcaster.",
+      "logoUrl": "https://mrg.fm/img/italiaradio125.jpg",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "radio-prl",
+      "name": "Radio PRL",
+      "streamUrl": "http://distorzi.radioca.st:8144/stream",
+      "genre": "Hits",
+      "description": "Hits broadcaster.",
+      "logoUrl": "",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "radio-norba-music",
+      "name": "Radio Norba Music",
+      "streamUrl": "http://onair15.xdevel.com:7086/;",
+      "genre": "Classic Hits",
+      "description": "Classic Hits broadcaster.",
+      "logoUrl": "",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "radio-ibiza",
+      "name": "Radio Ibiza",
+      "streamUrl": "http://wma08.fluidstream.net:5010/;stream.aac",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "https://radioibiza.it/wp-content/uploads/2021/07/cropped-favicon-ibiza-180x180.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "italia-dance-music",
+      "name": "Italia Dance Music",
+      "streamUrl": "http://sr2.inmystream.info:8032/stream",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-105-miami-2",
+      "name": "Radio 105 - Miami",
+      "streamUrl": "http://icy.unitedradio.it/105Miami.mp3",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-dance-music",
+      "name": "Radio Dance Music",
+      "streamUrl": "http://stream.radiomusic.net:8130/stream",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "",
+      "category": "DANCE"
+    },
+    {
+      "id": "one-dance",
+      "name": "One Dance",
+      "streamUrl": "https://ice04.fluidstream.net/rn1_2.aac",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-raheem",
+      "name": "Radio Raheem",
+      "streamUrl": "https://radioraheem.out.airtime.pro/radioraheem_a",
+      "genre": "Ambient",
+      "description": "Ambient broadcaster.",
+      "logoUrl": "https://www.radioraheem.it/wp-content/themes/gds-vue/meta/favicon.ico",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "radio-elleuno",
+      "name": "Radio Elleuno",
+      "streamUrl": "https://stream.radioelleuno.it/radio/8030/web.mp3",
+      "genre": "Hip Hop",
+      "description": "Hip Hop broadcaster.",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpBpizz33pckV-KyH2goy-cnkzpmFUq2nN2lP0_P6rRw&s=10",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "radio-105-rap-italia-2",
+      "name": "Radio 105 - Rap Italia",
+      "streamUrl": "http://icy.unitedradio.it/105RapItalia.mp3",
+      "genre": "Hiphop",
+      "description": "Hiphop broadcaster.",
+      "logoUrl": "",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "radio-105-trap-2",
+      "name": "Radio 105 - Trap",
+      "streamUrl": "http://icecast.unitedradio.it/105Trap.mp3",
+      "genre": "Drum And Bass",
+      "description": "Drum And Bass broadcaster.",
+      "logoUrl": "",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "radio-wow",
+      "name": "Radio WoW",
+      "streamUrl": "http://sphera.fluidstream.eu/fluid_wow.mp3?FLID=6",
+      "genre": "00S",
+      "description": "00S broadcaster.",
+      "logoUrl": "https://radiowow.com/wp-content/uploads/2024/09/cropped-radio-wow-180x180.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "virgin-radio-classic-rock",
+      "name": "Virgin Radio Classic Rock",
+      "streamUrl": "http://icy.unitedradio.it/VirginRockClassics.mp3",
+      "genre": "Classic Rock",
+      "description": "Classic Rock broadcaster.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "virgin-radio-rock-70",
+      "name": "Virgin Radio Rock '70",
+      "streamUrl": "http://icy.unitedradio.it/VirginRock70.mp3",
+      "genre": "70S",
+      "description": "70S broadcaster.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "virgin-radio-rock-80",
+      "name": "Virgin Radio Rock '80",
+      "streamUrl": "http://icy.unitedradio.it/VirginRock80.mp3",
+      "genre": "80S",
+      "description": "80S broadcaster.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "music-star-roger-waters-pink-f",
+      "name": "MUSIC STAR Roger Waters - Pink Floyd",
+      "streamUrl": "http://icy.unitedradio.it/VirginRogerWaters.mp3",
+      "genre": "Classic Rock",
+      "description": "Classic Rock broadcaster.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "virgin-radio-rock-90",
+      "name": "Virgin Radio Rock '90",
+      "streamUrl": "http://icy.unitedradio.it/Virgin_03.mp3",
+      "genre": "90S",
+      "description": "90S broadcaster.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-80",
+      "name": "Radio 80",
+      "streamUrl": "http://str01.fluidstream.net:7020/;stream.mp3",
+      "genre": "80S",
+      "description": "80S broadcaster.",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/it/1/1b/Radio80.jpg",
+      "category": "RETRO"
+    },
+    {
+      "id": "rmc-80",
+      "name": "RMC 80",
+      "streamUrl": "http://edge.radiomontecarlo.net/rmcweb008",
+      "genre": "80S",
+      "description": "80S broadcaster.",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "radio-italia-anni-60-trentino",
+      "name": "Radio Italia Anni 60 - Trentino Alto Adige",
+      "streamUrl": "http://ice10.fluidstream.net/anni60tn.aac",
+      "genre": "60S",
+      "description": "60S broadcaster.",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "radio-80-forever-young",
+      "name": "Radio 80 - Forever Young",
+      "streamUrl": "http://nr11.newradio.it:9208/stream",
+      "genre": "70S",
+      "description": "70S broadcaster.",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "ritmo-80",
+      "name": "Ritmo 80",
+      "streamUrl": "http://ice02.fluidstream.net/ritmo80.aac",
+      "genre": "80S",
+      "description": "80S broadcaster.",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "radio-24-il-sole-24-ore",
+      "name": "Radio 24 il sole 24 ore",
+      "streamUrl": "http://shoutcast2.radio24.it:8000/;",
+      "genre": "News Talk",
+      "description": "News Talk broadcaster.",
+      "logoUrl": "https://www.radio24.ilsole24ore.com/whitelabel/group-2420101401040528/img/apple-touch-icon.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-popolare-milano",
+      "name": "Radio Popolare Milano",
+      "streamUrl": "http://livex.radiopopolare.it/radiopop2",
+      "genre": "Milano",
+      "description": "Milano broadcaster.",
+      "logoUrl": "",
+      "category": "NEWS"
+    },
+    {
+      "id": "neu-radio",
+      "name": "NEU RADIO",
+      "streamUrl": "https://nr9.newradio.it/proxy/ebaruffa?mp=/stream",
+      "genre": "Afrobeats",
+      "description": "Afrobeats broadcaster.",
+      "logoUrl": "",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-nostalgia-liguria",
+      "name": "Radio Nostalgia Liguria",
+      "streamUrl": "http://wma08.fluidstream.net:8000/listen.pls",
+      "genre": "Adult Contemporary",
+      "description": "Adult Contemporary broadcaster.",
+      "logoUrl": "",
+      "category": "NEWS"
+    },
+    {
+      "id": "50s-60s-retro-hits",
+      "name": "50s 60s RETRO HITS",
+      "streamUrl": "http://shoutcast2.radio24.it:8000/stream.nsv",
+      "genre": "50S",
+      "description": "50S broadcaster.",
+      "logoUrl": "https://static.wixstatic.com/media/f361b3_ea9b293c1b80488d97f24981e7c6c1d3~mv2.jpg",
+      "category": "NEWS"
+    },
+    {
+      "id": "tele-radio-stereo",
+      "name": "Tele Radio Stereo",
+      "streamUrl": "http://trsw.inmystream.info:8068/;stream.mp3",
+      "genre": "Roma",
+      "description": "Roma broadcaster.",
+      "logoUrl": "",
+      "category": "SPORT"
+    },
+    {
+      "id": "centro-suono-sport",
+      "name": "Centro Suono Sport",
+      "streamUrl": "http://www.radiocentrosuono.it:8000/rcs",
+      "genre": "Roma",
+      "description": "Roma broadcaster.",
+      "logoUrl": "",
+      "category": "SPORT"
+    },
+    {
+      "id": "radio-crc",
+      "name": "Radio CRC",
+      "streamUrl": "https://stream9.xdevel.com/audio2s975936-745/stream/icecast.audio",
+      "genre": "Local News",
+      "description": "Local News broadcaster.",
+      "logoUrl": "https://crcnews.it/favicon.ico",
+      "category": "SPORT"
+    },
+    {
+      "id": "rmc-sport-network",
+      "name": "RMC Sport Network",
+      "streamUrl": "http://stream17.tmwradio.com/tmw.mp3",
+      "genre": "Firenze",
+      "description": "Firenze broadcaster.",
+      "logoUrl": "https://www.tmwradio.com/template/tmwradio.com/default/favicon/favicon144.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "lady-radio",
+      "name": "Lady Radio",
+      "streamUrl": "http://onair15.xdevel.com:9126/;stream.mp3",
+      "genre": "Firenze",
+      "description": "Firenze broadcaster.",
+      "logoUrl": "",
+      "category": "SPORT"
+    },
+    {
+      "id": "rai-radio-classica-filodiffusi",
+      "name": "Rai Radio Classica Filodiffusione",
+      "streamUrl": "http://icestreaming.rai.it/5.mp3",
+      "genre": "Classical",
+      "description": "Classical broadcaster.",
+      "logoUrl": "",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "venice-classic-radio-live",
+      "name": "Venice Classic Radio *LIVE",
+      "streamUrl": "http://116.202.241.212:8020/",
+      "genre": "Classical",
+      "description": "Classical broadcaster.",
+      "logoUrl": "",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "radio-mozart-italia",
+      "name": "Radio Mozart Italia",
+      "streamUrl": "http://onair15.xdevel.com:7064/1/;",
+      "genre": "Classical",
+      "description": "Classical broadcaster.",
+      "logoUrl": "",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "italy-classical-radio",
+      "name": "Italy Classical Radio",
+      "streamUrl": "http://philae.shoutca.st:8204/;",
+      "genre": "Classical",
+      "description": "Classical broadcaster.",
+      "logoUrl": "https://www.italyclassicalradio.it/player/template/img/logo.jpg",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "venice-classic-live",
+      "name": "Venice Classic LIVE",
+      "streamUrl": "http://5.196.98.235/stream1",
+      "genre": "Classical",
+      "description": "Classical broadcaster.",
+      "logoUrl": "",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "rmc-nights-story",
+      "name": "RMC Nights Story",
+      "streamUrl": "http://edge.radiomontecarlo.net/rmcweb012",
+      "genre": "Fusion",
+      "description": "Fusion broadcaster.",
+      "logoUrl": "",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "rmc-marine",
+      "name": "RMC Marine",
+      "streamUrl": "http://edge.radiomontecarlo.net/rmcweb010",
+      "genre": "Chillout",
+      "description": "Chillout broadcaster.",
+      "logoUrl": "",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "rmc-jazz",
+      "name": "RMC Jazz",
+      "streamUrl": "http://edge.radiomontecarlo.net/rmcweb019",
+      "genre": "Jazz",
+      "description": "Jazz broadcaster.",
+      "logoUrl": "",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "art-of-music",
+      "name": "Art Of Music",
+      "streamUrl": "http://sr6.inmystream.info:8024/stream",
+      "genre": "Disco",
+      "description": "Disco broadcaster.",
+      "logoUrl": "https://artofmusic.fm/resources/apple-touch-icon.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-dimensione-relax",
+      "name": "RADIO DIMENSIONE RELAX",
+      "streamUrl": "https://az1.mediacp.eu/listen/radiodimensionerelax/radio.mp3",
+      "genre": "Ambient",
+      "description": "Ambient broadcaster.",
+      "logoUrl": "https://favicon-generator.org/favicon-generator/htdocs/favicons/2025-01-13/a46c8e118c24923aa862f46d62f93152.ico.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-cuore-palermo",
+      "name": "Radio Cuore Palermo",
+      "streamUrl": "https://stream-287.surfernetwork.com/bpsrkyx86p8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJicHNya3l4ODZwOHV2IiwiaG9zdCI6InN0cmVhbS0yODcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJsMHRydUhmX1JZT1ZMeTQxczRRSnBBIiwiaWF0IjoxNzgyMjA3OTIwLCJleHAiOjE3ODIyMDc5ODB9.NFiyY9vBRiZ--kPT4KdkfYYJRLkG5p6hKcEhaM0TTXE",
+      "genre": "Hits",
+      "description": "Hits broadcaster.",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUNck0qCUWRgX6NjY9HtAlGOOODLDRFUMlxpP2TxjqFQ&s=10",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-marsala-centrale-rmc",
+      "name": "Radio Marsala Centrale RMC",
+      "streamUrl": "https://stream3.xdevel.com/audio1s975454-173/stream/icecast.audio",
+      "genre": "Hits",
+      "description": "Hits broadcaster.",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTizLIBgf5WqhMqqS6VCb2B3vorf5_eGlXWwBVYymGLHw&s=10",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "rss-radio-santo-stefano",
+      "name": "RSS Radio Santo Stefano",
+      "streamUrl": "https://nr8.newradio.it:19556/;",
+      "genre": "Indie",
+      "description": "Indie broadcaster.",
+      "logoUrl": "https://www.radiosantostefano.it/wp-content/uploads/2019/03/logo_rss.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-lattemiele-sicilia-ovest",
+      "name": "Radio Lattemiele (Sicilia Ovest)",
+      "streamUrl": "http://streaminglattemiele.lemcloud.net:12200/lemsicilia2.mp3",
+      "genre": "Hits",
+      "description": "Hits broadcaster.",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYfpC51bFqCjmKeEIPQh-wVj5sD8rmznk1dd_FAEPR-Q&s=10",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-lattemiele-sicilia-est",
+      "name": "Radio LatteMiele (Sicilia Est)",
+      "streamUrl": "http://sr7.inmystream.it:9109/stream.mp3",
+      "genre": "Hits",
+      "description": "Hits broadcaster.",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYfpC51bFqCjmKeEIPQh-wVj5sD8rmznk1dd_FAEPR-Q&s=10",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "rmc-italia",
+      "name": "RMC Italia",
+      "streamUrl": "http://edge.radiomontecarlo.net/rmcweb005",
+      "genre": "Italian",
+      "description": "Italian radio station (IT).",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "music-star-vasco",
+      "name": "MUSIC STAR Vasco",
+      "streamUrl": "http://icy.unitedradio.it/Vasco.mp3",
+      "genre": "Mediaset",
+      "description": "Mediaset radio station (IT).",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "radio-italianissima",
+      "name": "Radio Italianissima",
+      "streamUrl": "http://onair15.xdevel.com:9100/",
+      "genre": "Italian Pop",
+      "description": "Italian Pop radio station (IT).",
+      "logoUrl": "",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "radio-sorrriso",
+      "name": "Radio Sorrriso",
+      "streamUrl": "http://wma01.fluidstream.net/sorriso",
+      "genre": "Folk Music",
+      "description": "Folk Music radio station (IT).",
+      "logoUrl": "https://www.sorrriso.it/wp-content/uploads/2020/02/apple-icon-120x120-2.png?x69212",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "radio-studio-pi-hq",
+      "name": "Radio Studio Più - HQ",
+      "streamUrl": "http://77.241.4.100:8020/;",
+      "genre": "Dance",
+      "description": "Dance radio station (IT).",
+      "logoUrl": "https://studiopiu.net/offline/img/icona.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-stereocitt-hq",
+      "name": "Radio Stereocittà - HQ",
+      "streamUrl": "http://79.8.227.117:8008/1",
+      "genre": "Dance",
+      "description": "Dance radio station (IT).",
+      "logoUrl": "",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-megamix",
+      "name": "Radio Megamix",
+      "streamUrl": "https://icecast.megamix80.com/stream5",
+      "genre": "2000S",
+      "description": "2000S radio station (IT).",
+      "logoUrl": "https://www.megamix80.com/L-RADIOMEGAMIX.1024.webp",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "antenna-network",
+      "name": "Antenna Network",
+      "streamUrl": "http://stream.laut.fm/antenna-network",
+      "genre": "Classic Hits",
+      "description": "Classic Hits radio station (IT).",
+      "logoUrl": "https://www.antennanetwork.net/e73cce9f688f2b6a3aa5f708750d9a27.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "virgin-radio-rockstar-rollin",
+      "name": "Virgin Radio Rockstar: Rolling Stones",
+      "streamUrl": "https://icy.unitedradio.it/VirginSpecialEvent.mp3",
+      "genre": "Blues Rock",
+      "description": "Blues Rock radio station (IT).",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "virgin-radio-rock-hits",
+      "name": "Virgin Radio Rock Hits",
+      "streamUrl": "http://icy.unitedradio.it/VirginRockHits.mp3",
+      "genre": "Hits",
+      "description": "Hits radio station (IT).",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "70-80-disco-funk-modernsoul",
+      "name": "70 80 Disco Funk ModernSoul e Boogie",
+      "streamUrl": "https://discofunk.streamingmedia.it/play",
+      "genre": "1970S",
+      "description": "1970S radio station (IT).",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "radio-70-80-90-marche",
+      "name": "Radio 70 80 90 Marche",
+      "streamUrl": "https://rblive.it:8020/radio.mp3",
+      "genre": "70S",
+      "description": "70S radio station (IT).",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "radio-ciao",
+      "name": "Radio Ciao",
+      "streamUrl": "http://onair11.xdevel.com:9988/;stream.mp3",
+      "genre": "Atessa",
+      "description": "Atessa radio station (IT).",
+      "logoUrl": "https://www.radiociao.com/wp-content/uploads/2021/09/cropped-favicon-180x180.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-gamma-5",
+      "name": "Radio Gamma 5",
+      "streamUrl": "http://ice05.fluidstream.net/fluid0510.mp3?FLID=6",
+      "genre": "News",
+      "description": "News radio station (IT).",
+      "logoUrl": "",
+      "category": "NEWS"
+    },
+    {
+      "id": "radionorba-music-sport",
+      "name": "Radionorba Music & Sport",
+      "streamUrl": "http://onair7.xdevel.com:8738/;stream.mp3",
+      "genre": "Conversano",
+      "description": "Conversano radio station (IT).",
+      "logoUrl": "https://radionorba.it/wp-content/uploads/2021/05/cropped-logo-radionorba-180x180.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "radio-punto-nuovo",
+      "name": "Radio Punto Nuovo",
+      "streamUrl": "http://onair15.xdevel.com:8062/",
+      "genre": "Cesinali",
+      "description": "Cesinali radio station (IT).",
+      "logoUrl": "",
+      "category": "SPORT"
+    },
+    {
+      "id": "radio-wombat",
+      "name": "Radio Wombat",
+      "streamUrl": "http://s.streampunk.cc/wombat.ogg",
+      "genre": "Afrobeats",
+      "description": "Afrobeats radio station (IT).",
+      "logoUrl": "",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "rai-radio-classica-322-kbs",
+      "name": "Rai Radio Classica (322 kb/s)",
+      "streamUrl": "https://radiotreclassica-live.akamaized.net/hls/live/2032595/radiotreclassica/radiotreclassica/playlist.m3u8",
+      "genre": "Classical",
+      "description": "Classical radio station (IT).",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Rai_Radio_3_-_Logo_2017.svg/2880px-Rai_Radio_3_-_Logo_2017.svg.png",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "sweetnsour-radio",
+      "name": "Sweet'n'Sour Radio",
+      "streamUrl": "http://stream.laut.fm/sweetnsour",
+      "genre": "Funk",
+      "description": "Funk radio station (IT).",
+      "logoUrl": "",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "mc2",
+      "name": "MC2",
+      "streamUrl": "https://stream.rcs.revma.com/fxp289cp81uvv.xspf",
+      "genre": "Chill-Out",
+      "description": "Chill-Out radio station (IT).",
+      "logoUrl": "https://www.rmc2.net/wp-content/uploads/2020/08/01_MC2_1200px.jpg",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "rgs-radio-giornale-di-sicili",
+      "name": "RGS Radio Giornale di Sicilia",
+      "streamUrl": "https://onair15.xdevel.com/proxy/rgs?mp=/;",
+      "genre": "Hits",
+      "description": "Hits radio station (IT).",
+      "logoUrl": "https://static.gds.it/__assets/img/share/rgs.svg",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "sound-italia",
+      "name": "Sound Italia",
+      "streamUrl": "https://stream10.xdevel.com/audio3s975559-2094/stream/icecast.audio",
+      "genre": "Ferrara",
+      "description": "Ferrara radio station (IT).",
+      "logoUrl": "https://www.radiosounditalia.it/img/xlogo-rsitalia.png.pagespeed.ic.CsgsKuVkIw.webp",
+      "category": "REGIONAL"
+    }
+  ]
+}

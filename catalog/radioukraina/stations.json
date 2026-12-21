@@ -1,0 +1,1139 @@
+{
+  "version": 1,
+  "stations": [
+    {
+      "id": "hitfm",
+      "name": "Хіт FM",
+      "streamUrl": "https://online.hitfm.ua/HitFM_HD",
+      "genre": "Pop / Charts",
+      "description": "Сучасні хіти",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/3.v42.png",
+      "category": "POP"
+    },
+    {
+      "id": "hitfm-top",
+      "name": "Хіт FM Top",
+      "streamUrl": "https://online.hitfm.ua/HitFM_Top",
+      "genre": "Pop / Top 40",
+      "description": "Найкращі хіти",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/3.v42.png",
+      "category": "POP"
+    },
+    {
+      "id": "hitfm-best",
+      "name": "Хіт FM Найбільші хіти",
+      "streamUrl": "https://online.hitfm.ua/HitFM_Best",
+      "genre": "Pop / 90s–00s",
+      "description": "Найбільші хіти всіх часів",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/8/28608.v21.png",
+      "category": "POP"
+    },
+    {
+      "id": "luxfm",
+      "name": "Люкс FM",
+      "streamUrl": "https://lux.radio.tvstitch.com/kyiv/lux_adv_sd",
+      "genre": "Pop",
+      "description": "Люкс ФМ — твоє радіо",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/161.v21.png",
+      "category": "POP"
+    },
+    {
+      "id": "luxfm-suchasni",
+      "name": "Люкс FM Сучасні хіти",
+      "streamUrl": "https://lux.radio.tvstitch.com/suchasni-hiti-sd",
+      "genre": "Pop / Charts",
+      "description": "Тільки свіжі хіти",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/161.v21.png",
+      "category": "POP"
+    },
+    {
+      "id": "melodia-fm",
+      "name": "Мелодія FM",
+      "streamUrl": "https://online.melodiafm.ua/MelodiaFM",
+      "genre": "Pop / Easy Listening",
+      "description": "Красива музика",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/26.v40.png",
+      "category": "POP"
+    },
+    {
+      "id": "melodia-romantic",
+      "name": "Мелодія FM Romantic",
+      "streamUrl": "https://online.melodiafm.ua/MelodiaFM_Romantic_Live",
+      "genre": "Pop / Love Songs",
+      "description": "Романтичні пісні",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/0/85510.v12.png",
+      "category": "POP"
+    },
+    {
+      "id": "avtoradio-ua",
+      "name": "Авторадіо",
+      "streamUrl": "https://cast.mediaonline.net.ua/avtoradio",
+      "genre": "Pop",
+      "description": "Музика за кермом",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/5/15.v17.png",
+      "category": "POP"
+    },
+    {
+      "id": "powerfm",
+      "name": "Power FM",
+      "streamUrl": "https://cast.brg.ua/powerfm_main_public_mp3_hq",
+      "genre": "Pop / Top 40",
+      "description": "Енергія хітів",
+      "logoUrl": "https://powerfm.ua/wp-content/uploads/2024/04/cropped-PowerFM-104.0-box-solid-hor-black-red-padded-2000x2000-1-230x230.png",
+      "category": "POP"
+    },
+    {
+      "id": "krayina-fm",
+      "name": "Країна FM",
+      "streamUrl": "http://live.radioec.com.ua:8000/kiev",
+      "genre": "Pop / Українська",
+      "description": "100% української музики та позитиву",
+      "logoUrl": "https://krayina.fm/logo.png",
+      "category": "POP"
+    },
+    {
+      "id": "kyivstar-tophits",
+      "name": "Київстар Top Hits",
+      "streamUrl": "https://radio.kyivstar.ua/stream/tophits/master.m3u8",
+      "genre": "Pop / Charts",
+      "description": "Топові хіти у HD-якості",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/135923.v2.png",
+      "category": "POP"
+    },
+    {
+      "id": "kyivstar-worldcharts",
+      "name": "Київстар World Charts",
+      "streamUrl": "https://radio.kyivstar.ua/stream/worldchart/master.m3u8",
+      "genre": "Pop / International",
+      "description": "Світові чарти",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/135923.v2.png",
+      "category": "POP"
+    },
+    {
+      "id": "kyivstar-urban",
+      "name": "Київстар Urban",
+      "streamUrl": "https://radio.kyivstar.ua/stream/rap/master.m3u8",
+      "genre": "Hip-Hop / R&B",
+      "description": "Хіп-хоп та R&B",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/135923.v2.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "hitfm-ukr",
+      "name": "Хіт FM Українські хіти",
+      "streamUrl": "https://online.hitfm.ua/HitFM_Ukr",
+      "genre": "Pop / Українська",
+      "description": "Українські хіти",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/7/28607.v20.png",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "kissfm-ukr",
+      "name": "Kiss FM Ukrainian",
+      "streamUrl": "https://online.kissfm.ua/KissFM_Ukr",
+      "genre": "Dance / Українська",
+      "description": "Українська танцювальна музика",
+      "logoUrl": "https://kissfm.ua/static/img/kissicon-app.webp",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "nashe-radio-ua",
+      "name": "Наше Радіо",
+      "streamUrl": "https://online.nasheradio.ua/NasheRadio_HD",
+      "genre": "Pop / Rock",
+      "description": "Наша музика",
+      "logoUrl": "https://play.tavr.media/static/image/nashe/NasheRadio_NewLogo_228x228.png",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "galychyna",
+      "name": "Галичина FM",
+      "streamUrl": "https://stream320.galychyna.fm/WebSite",
+      "genre": "Pop / Rock",
+      "description": "Радіо Галичини",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/8/58.v10.png",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "promin",
+      "name": "Радіо Промінь",
+      "streamUrl": "https://radio.ukr.radio/ur2-mp3",
+      "genre": "Pop / Українська",
+      "description": "Музичне радіо Суспільного",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/5/125.v14.png",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "luxfm-ukr",
+      "name": "Люкс FM Українські хіти",
+      "streamUrl": "https://lux.radio.tvstitch.com/ukrayinski-hiti-sd",
+      "genre": "Pop / Українська",
+      "description": "Лише українська музика",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/161.v21.png",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "kyivstar-made-in-ukraine",
+      "name": "Київстар Made in Ukraine",
+      "streamUrl": "https://radio.kyivstar.ua/stream/ukraine/master.m3u8",
+      "genre": "Pop / Українська",
+      "description": "Українська музика у HD-якості",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/135926.v3.png",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "roks-ukrainian",
+      "name": "Radio ROKS Український рок",
+      "streamUrl": "https://online.radioroks.ua/RadioROKS_Ukr_HD",
+      "genre": "Rock / Українська",
+      "description": "Український рок",
+      "logoUrl": "https://www.radioroks.ua/static/img/radioroks-app.webp",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "my-ukraina",
+      "name": "Радіо Ми Україна",
+      "streamUrl": "https://cast.mediaonline.net.ua/wau320",
+      "genre": "Pop / Українська",
+      "description": "Радіо єдності",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/143346.v1.png",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "radio-indie-ua",
+      "name": "Радіо Інді.UA",
+      "streamUrl": "https://online.radioplayer.ua/RadioIndieUA",
+      "genre": "Indie / Українська",
+      "description": "Українська інді-сцена",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/%D0%A0%D0%B0%D0%B4%D1%96%D0%BE_%D0%86%D0%BD%D0%B4%D1%96.UA.png",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "nakypilo",
+      "name": "Радіо Накипіло",
+      "streamUrl": "https://radiostream.nakypilo.ua/full",
+      "genre": "Indie / Українська",
+      "description": "Незалежне радіо з Харкова",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/8/125808.v4.png",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "kissfm",
+      "name": "Kiss FM",
+      "streamUrl": "https://online.kissfm.ua/KissFM_HD",
+      "genre": "Dance / Electronic",
+      "description": "Dance музика нон-стоп",
+      "logoUrl": "https://kissfm.ua/static/img/kissicon-app.webp",
+      "category": "DANCE"
+    },
+    {
+      "id": "kissfm-deep",
+      "name": "Kiss FM Deep",
+      "streamUrl": "https://online.kissfm.ua/KissFM_Deep",
+      "genre": "Deep House",
+      "description": "Глибокий хаус 24/7",
+      "logoUrl": "https://kissfm.ua/static/img/kissicon-app.webp",
+      "category": "DANCE"
+    },
+    {
+      "id": "kissfm-digital",
+      "name": "Kiss FM Digital",
+      "streamUrl": "https://online.kissfm.ua/KissFM_Digital_HD",
+      "genre": "EDM / Electronic",
+      "description": "Цифрова електронна музика",
+      "logoUrl": "https://kissfm.ua/static/img/kissicon-app.webp",
+      "category": "DANCE"
+    },
+    {
+      "id": "nrj-ukraine",
+      "name": "NRJ Ukraine",
+      "streamUrl": "https://cast.mediaonline.net.ua/nrj320",
+      "genre": "Dance / Pop",
+      "description": "Hit Music Only",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/7/113517.v4.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "djfm",
+      "name": "DJ FM",
+      "streamUrl": "https://cast.brg.ua/djfmdance_main_public_mp3_hq",
+      "genre": "Dance / Club",
+      "description": "Клубна музика",
+      "logoUrl": "https://djfm.ua/wp-content/uploads/2023/11/cropped-Logo-DJFM-96-8-YELLOW-WHITE-953x407-WEB-230x230.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "mfm-station",
+      "name": "MFM Station",
+      "streamUrl": "https://radio.mfm.ua/online128",
+      "genre": "Dance / Pop",
+      "description": "Танцювальне радіо",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/8/8.v4.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "kyivstar-electro",
+      "name": "Київстар Electro",
+      "streamUrl": "https://radio.kyivstar.ua/stream/elektro/master.m3u8",
+      "genre": "Electronic",
+      "description": "Електронна музика у HD-якості",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/135923.v2.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "zfm-plus",
+      "name": "ZFM+",
+      "streamUrl": "https://radio.zfm.com.ua:8443/zfm",
+      "genre": "Dance / EDM",
+      "description": "Танцювальне радіо Заходу",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/0/12240.v3.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "radioroks",
+      "name": "Radio ROKS",
+      "streamUrl": "https://online.radioroks.ua/RadioROKS_HD",
+      "genre": "Rock",
+      "description": "Рок-музика №1 в Україні",
+      "logoUrl": "https://www.radioroks.ua/static/img/radioroks-app.webp",
+      "category": "ROCK"
+    },
+    {
+      "id": "roks-classic",
+      "name": "Radio ROKS Classic Rock",
+      "streamUrl": "https://online.radioroks.ua/RadioROKS_ClassicRock_HD",
+      "genre": "Classic Rock",
+      "description": "Класичний рок",
+      "logoUrl": "https://www.radioroks.ua/static/img/radioroks-app.webp",
+      "category": "ROCK"
+    },
+    {
+      "id": "roks-ballads",
+      "name": "Radio ROKS Ballads",
+      "streamUrl": "https://online.radioroks.ua/RadioROKS_Ballads",
+      "genre": "Rock Ballads",
+      "description": "Рок-балади",
+      "logoUrl": "https://www.radioroks.ua/static/img/radioroks-app.webp",
+      "category": "ROCK"
+    },
+    {
+      "id": "roks-hardnheavy",
+      "name": "Radio ROKS Hard'n'Heavy",
+      "streamUrl": "https://online.radioroks.ua/RadioROKS_HardnHeavy_HD",
+      "genre": "Hard Rock / Metal",
+      "description": "Важкий рок",
+      "logoUrl": "https://www.radioroks.ua/static/img/radioroks-app.webp",
+      "category": "ROCK"
+    },
+    {
+      "id": "roks-newrock",
+      "name": "Radio ROKS Новий рок",
+      "streamUrl": "https://online.radioroks.ua/RadioROKS_NewRock_HD",
+      "genre": "Alternative / Modern Rock",
+      "description": "Сучасний рок",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/uk/b/be/Logo_radio_roks.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-maximum-ua",
+      "name": "Радіо Максимум",
+      "streamUrl": "https://lux.radio.tvstitch.com/kyiv/max_adv_sd",
+      "genre": "Rock / Alternative",
+      "description": "Максимум музики",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/66.v11.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "rockradio-ua",
+      "name": "РокРадіо UA",
+      "streamUrl": "https://rockradioua.online:8433/rock_256",
+      "genre": "Rock / Українська",
+      "description": "Український рок 24/7",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/37171.v22.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "rockradio-metal",
+      "name": "РокРадіо Metal",
+      "streamUrl": "https://rockradioua.online:8433/metal_256",
+      "genre": "Metal",
+      "description": "Метал без компромісів",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/5/80865.v18.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pihota-fm",
+      "name": "Радіо Піхота",
+      "streamUrl": "https://online.pihota.fm/listen/radio/128",
+      "genre": "Rock / Punk",
+      "description": "Рок для своїх",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/7/126897.v2.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "kyivstar-rock",
+      "name": "Київстар Rock",
+      "streamUrl": "https://radio.kyivstar.ua/stream/rock/master.m3u8",
+      "genre": "Rock",
+      "description": "Рок у HD-якості",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/135923.v2.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "bluesrock",
+      "name": "Blues & Rock Radio",
+      "streamUrl": "https://stream.laut.fm/bluesrock",
+      "genre": "Blues / Rock",
+      "description": "Блюз і рок",
+      "logoUrl": "https://i.ibb.co/7pjwNCm/Blues-Rock.jpg",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-raid",
+      "name": "Радіо «Рейд»",
+      "streamUrl": "https://a9.asurahosting.com/listen/radio_raid/radio.mp3",
+      "genre": "Rock / Alternative",
+      "description": "Альтернативний рок",
+      "logoUrl": "https://a9.asurahosting.com/static/uploads/radio_raid/album_art.1731582318.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "luxfm-zoloti",
+      "name": "Люкс FM Золоті хіти",
+      "streamUrl": "https://lux.radio.tvstitch.com/zoloti-hiti-sd",
+      "genre": "Retro / Oldies",
+      "description": "Золоті хіти минулих десятиліть",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/161.v21.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "kyivstar-golden",
+      "name": "Київстар Golden Hits",
+      "streamUrl": "https://radio.kyivstar.ua/stream/gold/master.m3u8",
+      "genre": "Retro / Oldies",
+      "description": "Золоті хіти у HD-якості",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/135923.v2.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "radiotochka",
+      "name": "Радіоточка",
+      "streamUrl": "https://radio.ukr.radio/ur5-mp3",
+      "genre": "Retro",
+      "description": "Ретро-радіо Суспільного",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/129503.v3.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "radio-gold-ua",
+      "name": "Radio Gold",
+      "streamUrl": "https://online.radioplayer.ua/RadioGold",
+      "genre": "Retro / 70s–90s",
+      "description": "Золота класика поп-музики",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/0/92020.v10.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "melodia-disco",
+      "name": "Мелодія FM Disco",
+      "streamUrl": "https://online.melodiafm.ua/MelodiaFM_Disco",
+      "genre": "Disco",
+      "description": "Диско-хіти",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/9/85509.v13.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "nostalgie-ua",
+      "name": "Радіо Nostalgie",
+      "streamUrl": "https://lux.radio.tvstitch.com/kyiv/nst_adv_sd",
+      "genre": "Retro / Oldies",
+      "description": "Музика, що повертає спогади",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/2/64952.v15.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "gulyai-radio",
+      "name": "Гуляй Радіо",
+      "streamUrl": "https://online.radioplayer.ua/GuliayRadio",
+      "genre": "Disco / Retro",
+      "description": "Хіти для гарного настрою",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/83156.v16.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "radio-nv",
+      "name": "Радіо НВ",
+      "streamUrl": "https://online-radio.nv.ua/radionv.mp3",
+      "genre": "News / Talk",
+      "description": "Новини та аналітика",
+      "logoUrl": "https://cdn.prod.website-files.com/634e6b815e0ed13851527184/645a3eb6520b6781aeabf1f1_256.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-news",
+      "name": "Єдині новини",
+      "streamUrl": "https://online-news.radioplayer.ua/RadioNews",
+      "genre": "News",
+      "description": "Єдині новини 24/7",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/81596.v3.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "ukrainske-radio",
+      "name": "Українське радіо",
+      "streamUrl": "https://radio.ukr.radio/ur1-mp3",
+      "genre": "News / Talk",
+      "description": "Перший канал Суспільного радіо",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/4/124.v20.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "hromadske-radio",
+      "name": "Громадське радіо",
+      "streamUrl": "https://hromadske.radio/radio_https_upstream",
+      "genre": "News / Talk",
+      "description": "Незалежне громадське радіо",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/67861.v2.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-kyiv-98",
+      "name": "Радіо Київ 98 FM",
+      "streamUrl": "https://cdn.vsnw.net:8943/kyiv_fm_128k",
+      "genre": "News / Talk",
+      "description": "Радіо столиці",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/4/64954.v16.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pryamyi-fm",
+      "name": "Прямий FM",
+      "streamUrl": "https://cast.mediaonline.net.ua/prmfm320",
+      "genre": "News / Talk",
+      "description": "Новини та ефіри Прямого",
+      "logoUrl": "https://prm.fm/aboutC.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "army-fm",
+      "name": "Армія FM",
+      "streamUrl": "https://icecast.armyfm.com.ua:8443/ArmyFM",
+      "genre": "News / Music",
+      "description": "Радіо Збройних сил України",
+      "logoUrl": "https://www.armyfm.com.ua/templates/army/images/army_fm_new_logo.webp",
+      "category": "NEWS"
+    },
+    {
+      "id": "polskie-radio-ua",
+      "name": "Польське радіо для України",
+      "streamUrl": "https://stream85.polskieradio.pl/radio_ukraina/ukraina.stream/playlist.m3u8",
+      "genre": "News",
+      "description": "Новини українською з Варшави",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/73896.v1.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-kultura",
+      "name": "Радіо Культура",
+      "streamUrl": "https://radio.ukr.radio/ur3-mp3",
+      "genre": "Culture / Talk",
+      "description": "Культурне радіо Суспільного",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/126.v20.png",
+      "category": "CULTURE"
+    },
+    {
+      "id": "classic-radio",
+      "name": "Classic Radio",
+      "streamUrl": "https://online.classicradio.ua/ClassicRadio",
+      "genre": "Classical",
+      "description": "Класична музика",
+      "logoUrl": "https://www.classicradio.ua/static/img/Classic_sitelogo_300x210.png",
+      "category": "CULTURE"
+    },
+    {
+      "id": "garmonia-mira",
+      "name": "Гармонія світу",
+      "streamUrl": "https://garmonia-stream.fakel.com.ua/1",
+      "genre": "Classical / Smooth",
+      "description": "Класика та спокійна музика",
+      "logoUrl": "https://garmoniamira.com/wa-data/public/site/themes/garmonia/img/mylogo.png",
+      "category": "CULTURE"
+    },
+    {
+      "id": "lounge-fm",
+      "name": "Lounge FM",
+      "streamUrl": "https://cast.mediaonline.net.ua/loungefm320",
+      "genre": "Chillout / Lounge",
+      "description": "Музика для відпочинку",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/5/150735.v1.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "lounge-acoustic",
+      "name": "Lounge FM Acoustic",
+      "streamUrl": "https://cast.mediaonline.net.ua/acoustic320",
+      "genre": "Acoustic / Lounge",
+      "description": "Акустична музика",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/73946.v8.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "lounge-terrace",
+      "name": "Lounge FM Terrace",
+      "streamUrl": "https://cast.mediaonline.net.ua/terrace320",
+      "genre": "Lounge / Relax",
+      "description": "Музика для тераси",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/5/73945.v9.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-jazz",
+      "name": "Radio Jazz",
+      "streamUrl": "https://online.radiojazz.ua/RadioJazz_Cover_HD",
+      "genre": "Jazz",
+      "description": "Джаз 24/7",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/0/10680.v5.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-jazz-gold",
+      "name": "Radio Jazz Gold",
+      "streamUrl": "https://online.radiojazz.ua/RadioJazz_Gold",
+      "genre": "Classic Jazz",
+      "description": "Класичний джаз",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/7/140817.v5.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-relax",
+      "name": "Radio Relax",
+      "streamUrl": "https://online.radiorelax.ua/RadioRelax",
+      "genre": "Easy Listening",
+      "description": "Розслаблююча музика",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/8/17968.v8.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-relax-instrumental",
+      "name": "Radio Relax Instrumental",
+      "streamUrl": "https://online.radiorelax.ua/RadioRelax_Instrumental_HD",
+      "genre": "Instrumental",
+      "description": "Інструментальна музика",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/2/125052.v2.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "luxfm-chill",
+      "name": "Люкс FM Chill & Relax",
+      "streamUrl": "https://lux.radio.tvstitch.com/chill-sd",
+      "genre": "Chillout",
+      "description": "Чілаут та релакс",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/161.v21.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "kyivstar-chill",
+      "name": "Київстар Chill & Lounge",
+      "streamUrl": "https://radio.kyivstar.ua/stream/chill/master.m3u8",
+      "genre": "Chillout / Lounge",
+      "description": "Лаунж у HD-якості",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/135923.v2.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "ur-kazky",
+      "name": "Українське радіо: Казки",
+      "streamUrl": "https://radio.ukr.radio/urkazka-mp3",
+      "genre": "Kids / Audio Books",
+      "description": "Казки українською для дітей",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/110256.v3.png",
+      "category": "KIDS"
+    },
+    {
+      "id": "radio-art-kids",
+      "name": "Radio Art Kids",
+      "streamUrl": "https://air.radioart.com/fMusic_for_kids.mp3",
+      "genre": "Kids",
+      "description": "Музика для дітей",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/9/84309.v2.png",
+      "category": "KIDS"
+    },
+    {
+      "id": "radio-art-disney",
+      "name": "Radio Art Disney",
+      "streamUrl": "https://air.radioart.com/fDisney.mp3",
+      "genre": "Kids / Disney",
+      "description": "Улюблені пісні з мультфільмів",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/2/28012.v9.png",
+      "category": "KIDS"
+    },
+    {
+      "id": "radio-black",
+      "name": "Radio Black",
+      "streamUrl": "https://tavr.tvstitch.com/RadioBlack",
+      "genre": "Hip-Hop / R&B",
+      "description": "Урбан, хіп-хоп та R&B",
+      "logoUrl": "https://static.radioplayer.ua/radioplayer/logo/online/logo_radioblack.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "radio-bayraktar",
+      "name": "Радіо Байрактар",
+      "streamUrl": "https://online.radiobayraktar.ua/RadioBayraktar_HD",
+      "genre": "Ukrainian Pop",
+      "description": "Музика української перемоги",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/7/113507.v14.png",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "хіт-фм-українські-хіти",
+      "name": "Хіт ФМ Українські хіти",
+      "streamUrl": "http://online.hitfm.ua/HitFM_Ukr",
+      "genre": "Pop",
+      "description": "Pop broadcaster.",
+      "logoUrl": "https://www.hitfm.ua/static/img/fav-icon/apple-icon-120x120.png",
+      "category": "POP"
+    },
+    {
+      "id": "radio-roks-new-rock",
+      "name": "Radio ROKS New Rock",
+      "streamUrl": "http://online.radioroks.ua/RadioROKS_NewRock_HD",
+      "genre": "Alternative Rock",
+      "description": "Alternative Rock broadcaster.",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "hit-fm-modern-hits",
+      "name": "Hit FM (Modern hits)",
+      "streamUrl": "http://online.hitfm.ua/HitFM_Top",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "люкс-1047",
+      "name": "Люкс 104.7",
+      "streamUrl": "http://icecast.luxnet.ua/luxlviv",
+      "genre": "Pop",
+      "description": "Pop broadcaster.",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "хіт-фм-найбільші-хіти",
+      "name": "Хіт ФМ Найбільші хіти",
+      "streamUrl": "http://online.hitfm.ua/HitFM_Best_Live",
+      "genre": "90'S",
+      "description": "90'S broadcaster.",
+      "logoUrl": "https://www.hitfm.ua/static/img/fav-icon/apple-icon-120x120.png",
+      "category": "POP"
+    },
+    {
+      "id": "radio-roks-ukrainian",
+      "name": "Radio ROKS Ukrainian",
+      "streamUrl": "http://online.radioroks.ua/RadioROKS_Ukr_HD",
+      "genre": "Rock",
+      "description": "Rock broadcaster.",
+      "logoUrl": "",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "radio-rocks",
+      "name": "Radio Rocks",
+      "streamUrl": "http://195.95.206.13:8000/RadioROKS",
+      "genre": "Ukrainian",
+      "description": "Ukrainian broadcaster.",
+      "logoUrl": "",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "українське-радіо-казки-aac",
+      "name": "Українське радіо: Казки AAC",
+      "streamUrl": "http://radio.ukr.radio:8000/urkazka-aacplus",
+      "genre": "Tales",
+      "description": "Tales broadcaster.",
+      "logoUrl": "",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "українські-хіти",
+      "name": "Українські хіти",
+      "streamUrl": "https://radio.dobreff.com/ukraine.mp3",
+      "genre": "Ukrainian",
+      "description": "Ukrainian broadcaster.",
+      "logoUrl": "https://dobreff.com/images/radio/favicon.svg",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "mj-play-fm",
+      "name": "Mj Play FM",
+      "streamUrl": "https://mjplay.empirecraft.lv/stream",
+      "genre": "Country",
+      "description": "Country broadcaster.",
+      "logoUrl": "https://mjplay.empirecraft.lv/favicon.png",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "kiss-fm-digital-sd",
+      "name": "Kiss FM Digital SD",
+      "streamUrl": "https://online.kissfm.ua/KissFM_Digital",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "",
+      "category": "DANCE"
+    },
+    {
+      "id": "smart-zeros",
+      "name": "Smart Zeros",
+      "streamUrl": "https://s61.radiolize.com//radio//8000//radio.mp3",
+      "genre": "00S",
+      "description": "00S broadcaster.",
+      "logoUrl": "https://drive.google.com/file/d/1vp8G-7y84Wj6J4T_G5Kvh52sDZJspA8G/view?usp=sharing",
+      "category": "DANCE"
+    },
+    {
+      "id": "ax-radio",
+      "name": "Ax Radio!",
+      "streamUrl": "https://m.axradio.net/stream.mp3",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "https://play.axradio.net/img/favicon.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "abn-radio",
+      "name": "ABN Radio",
+      "streamUrl": "https://radio.andrew-lviv.net/abn128",
+      "genre": "320 Kbit/S",
+      "description": "320 Kbit/S broadcaster.",
+      "logoUrl": "https://radio.andrew-lviv.net/favicon.ico",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-ppeople-fm-house-music",
+      "name": "Radio Ppeople FM – House Music",
+      "streamUrl": "http://ppeople.fm:8000/main",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "https://www.ppeople.fm/favicon.ico",
+      "category": "DANCE"
+    },
+    {
+      "id": "1037-da-beat",
+      "name": "103.7 Da Beat",
+      "streamUrl": "http://s1.voscast.com:8580/;",
+      "genre": "Hip-Hop",
+      "description": "Hip-Hop broadcaster.",
+      "logoUrl": "",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "s1lhoutte-phonk-fm",
+      "name": "S1lhoutte Phonk FM",
+      "streamUrl": "http://stream.zeno.fm/71ntub27u18uv",
+      "genre": "Phonk",
+      "description": "Phonk broadcaster.",
+      "logoUrl": "",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "радіопіхота",
+      "name": "РАДІОПІХОТА",
+      "streamUrl": "https://online.pihota.fm/listen/radio/aac64",
+      "genre": "Metal",
+      "description": "Metal broadcaster.",
+      "logoUrl": "https://pihota.fm/imgs/default-cover.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "rock-ballads",
+      "name": "Rock Ballads",
+      "streamUrl": "http://online.radioroks.ua/RadioROKS_Ballads",
+      "genre": "Rock",
+      "description": "Rock broadcaster.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "rzk",
+      "name": "RZK",
+      "streamUrl": "http://stream.mjoy.ua:8000/rzk-aac",
+      "genre": "Alternative",
+      "description": "Alternative broadcaster.",
+      "logoUrl": "https://mjoy.ua/radio/rzk/favicons/apple-touch-icon-120x120.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "true-black-metal-radio",
+      "name": "True Black Metal Radio",
+      "streamUrl": "https://trueblackmetalradio.com:8000/radio",
+      "genre": "Rock",
+      "description": "Rock broadcaster.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-sunfm",
+      "name": "Radio SunFM",
+      "streamUrl": "http://ec5.yesstreaming.net:3650/stream",
+      "genre": "Rock",
+      "description": "Rock broadcaster.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "radivo",
+      "name": "RadiVo",
+      "streamUrl": "https://radivo.thx8te.kh.ua/listen/radivo/radio.mp3",
+      "genre": "Mix",
+      "description": "Mix broadcaster.",
+      "logoUrl": "https://radivo.thx8te.kh.ua/static/uploads/radivo/album_art.1770827559.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "radiumfm-kyiv",
+      "name": "RadiumFM Kyiv",
+      "streamUrl": "https://stream.radiumfm.com/kyiv",
+      "genre": "Ai Generated",
+      "description": "Ai Generated broadcaster.",
+      "logoUrl": "https://radiumfm.com/icon-512.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "radio-shanson",
+      "name": "Radio Shanson",
+      "streamUrl": "https://cast.brg.ua/newshanson_main_public_mp3_hq",
+      "genre": "Music",
+      "description": "Music broadcaster.",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "радио-нв",
+      "name": "Радио НВ",
+      "streamUrl": "http://91.218.212.84:8000/radionv.mp3",
+      "genre": "News",
+      "description": "News broadcaster.",
+      "logoUrl": "https://d3e54v103j8qbb.cloudfront.net/static/designer_favicon.5ea478d03e.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-24",
+      "name": "Radio 24",
+      "streamUrl": "http://lux.radio.tvstitch.com/kyiv/max_adv_sd",
+      "genre": "Music",
+      "description": "Music broadcaster.",
+      "logoUrl": "https://radio24.ua/assets/images/favicons2/apple-touch-icon.png?v=2482",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-svoboda-радіо-свобода",
+      "name": "Radio Svoboda (Радіо Свобода)",
+      "streamUrl": "https://n04.radiojar.com/hcrb063nn3quv?rj-ttl=5&rj-tok=AAABijO2KqMAvyNNc6ijVnKFQA",
+      "genre": "News",
+      "description": "News broadcaster.",
+      "logoUrl": "https://images.app.goo.gl/os5abDD5JYqyk9n46",
+      "category": "NEWS"
+    },
+    {
+      "id": "радіо-шлягер-fm",
+      "name": "Радіо Шлягер FM",
+      "streamUrl": "https://cast.brg.ua/shanson_main_public_mp3_hq",
+      "genre": "Information",
+      "description": "Information broadcaster.",
+      "logoUrl": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250111_141908308.jpg?alt=media&token=5b476f2f-6a30-4b8b-8d70-96c135e82ca8",
+      "category": "NEWS"
+    },
+    {
+      "id": "радіо-птрк",
+      "name": "Радіо ПТРК",
+      "streamUrl": "https://service.ptrk.tv:8443/PTRK",
+      "genre": "Information",
+      "description": "Information broadcaster.",
+      "logoUrl": "",
+      "category": "NEWS"
+    },
+    {
+      "id": "lux-fm",
+      "name": "Lux FM",
+      "streamUrl": "https://streamvideo.luxnet.ua/lux/smil:lux.stream.smil/playlist.m3u8",
+      "genre": "Classical",
+      "description": "Classical broadcaster.",
+      "logoUrl": "https://lux.fm/images/logo-lux.svg",
+      "category": "CULTURE"
+    },
+    {
+      "id": "радіо-культура-radio-culture",
+      "name": "Радіо Культура / Radio Culture",
+      "streamUrl": "http://radio.ukr.radio:8000/ur3-mp3",
+      "genre": "Kultur",
+      "description": "Kultur broadcaster.",
+      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Radio_Kultura_%282022%29.svg/330px-Radio_Kultura_%282022%29.svg.png",
+      "category": "CULTURE"
+    },
+    {
+      "id": "radio-jazz-fm-ukraine",
+      "name": "Radio Jazz FM Ukraine",
+      "streamUrl": "http://online.radiojazz.ua/RadioJazz",
+      "genre": "Jazz",
+      "description": "Jazz broadcaster.",
+      "logoUrl": "",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-jazz-fm",
+      "name": "Radio Jazz FM",
+      "streamUrl": "http://online.radiojazz.ua/RadioJazz_Christmas",
+      "genre": "Jazz",
+      "description": "Jazz broadcaster.",
+      "logoUrl": "",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "jazz-radio",
+      "name": "Jazz Radio",
+      "streamUrl": "https://online.radiojazz.ua/RadioJazz",
+      "genre": "Jazz",
+      "description": "Jazz broadcaster.",
+      "logoUrl": "",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "drdio-radio",
+      "name": "Dr.DIO Radio",
+      "streamUrl": "https://drdio.studio/stream/live.mp3",
+      "genre": "Ambient",
+      "description": "Ambient broadcaster.",
+      "logoUrl": "https://drdio.studio/static/channel_avatar.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "lounge-music",
+      "name": "Lounge Music",
+      "streamUrl": "https://radio.dobreff.com/lounge.mp3",
+      "genre": "Lounge",
+      "description": "Lounge broadcaster.",
+      "logoUrl": "https://dobreff.com/images/radio/favicon.svg",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "zakarpattya-fm-1019",
+      "name": "Zakarpattya FM 101.9",
+      "streamUrl": "http://195.234.148.51:8000/stream",
+      "genre": "Pop",
+      "description": "Pop radio station (UA).",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "int",
+      "name": "Мелодія Int",
+      "streamUrl": "http://online.melodiafm.ua/MelodiaFM_Int_Live",
+      "genre": "Pop",
+      "description": "Pop radio station (UA).",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "radio-rehab",
+      "name": "Radio Rehab",
+      "streamUrl": "https://radiorehab.duckdns.org/radio.mp3",
+      "genre": "2000S",
+      "description": "2000S radio station (UA).",
+      "logoUrl": "https://radiorehab.duckdns.org/radio-rehab-logo.png",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "radio-fragly",
+      "name": "Radio Fragly",
+      "streamUrl": "https://c40.radioboss.fm:8092/stream",
+      "genre": "60S",
+      "description": "60S radio station (UA).",
+      "logoUrl": "https://c40.radioboss.fm/stationlogo/92.jpg?1710",
+      "category": "UKRAINIAN"
+    },
+    {
+      "id": "happy-radio",
+      "name": "Happy Radio",
+      "streamUrl": "https://stream.zeno.fm/nkeaps48xg0uv",
+      "genre": "Dance",
+      "description": "Dance radio station (UA).",
+      "logoUrl": "https://static.wixstatic.com/media/8e4524_f8bc45b222d446e498c4a687ea828a49~mv2.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "hotswinki",
+      "name": "Hotswinki",
+      "streamUrl": "https://stream.laut.fm/hotswinki",
+      "genre": "Dance",
+      "description": "Dance radio station (UA).",
+      "logoUrl": "",
+      "category": "DANCE"
+    },
+    {
+      "id": "safjem-beats",
+      "name": "SaFJEM Beats",
+      "streamUrl": "https://myradio24.org/beats",
+      "genre": "Beats",
+      "description": "Beats radio station (UA).",
+      "logoUrl": "https://safjem.com/images/safjem-beats.jpg",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "rock-121",
+      "name": "Сфера-ФМ (Рівне)",
+      "streamUrl": "https://cdn-br2.live-tv.cloud/sferarvFM/64k/icecast.audio",
+      "genre": "Information",
+      "description": "Information radio station (UA).",
+      "logoUrl": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241021_191337666.jpg?alt=media&token=ac61d26b-80e0-4044-ade5-8e7f86bb69ed",
+      "category": "ROCK"
+    },
+    {
+      "id": "1037",
+      "name": "Радіо такт Вінниця 103,7",
+      "streamUrl": "http://193.107.104.79:8007/taktonair.mp3",
+      "genre": "Rock",
+      "description": "Rock radio station (UA).",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "news-123",
+      "name": "Радіо Мегаполіс (Кам'янське)",
+      "streamUrl": "https://cast.megapolis.fm/listen/kamyanske/radio.mp3",
+      "genre": "Information",
+      "description": "Information radio station (UA).",
+      "logoUrl": "",
+      "category": "NEWS"
+    },
+    {
+      "id": "news-124",
+      "name": "Слобожанське ФМ",
+      "streamUrl": "https://globalic.stream:1810/stream",
+      "genre": "Information",
+      "description": "Information radio station (UA).",
+      "logoUrl": "https://www.sfm.in.ua/wp-content/uploads/cropped-favicon-180x180.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "seven-rays-7rays",
+      "name": "Seven Rays - 7rays",
+      "streamUrl": "http://7rays.stream.laut.fm/7rays",
+      "genre": "Ambient",
+      "description": "Ambient radio station (UA).",
+      "logoUrl": "",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "7-rays-radio",
+      "name": "7 Rays Radio",
+      "streamUrl": "https://7rays.stream.laut.fm/7rays",
+      "genre": "Ambient",
+      "description": "Ambient radio station (UA).",
+      "logoUrl": "https://7promeniv.com.ua/images/Seven_Rays_Mix/7RaysRadioLogoNew.jpg",
+      "category": "JAZZ_CHILL"
+    }
+  ]
+}

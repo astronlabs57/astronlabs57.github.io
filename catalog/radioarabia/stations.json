@@ -1,0 +1,2944 @@
+{
+  "stations": [
+    {
+      "id": "eg-74b8d251",
+      "name": "إذاعة القرآن الكريم من القاهرة",
+      "streamUrl": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
+      "logo": "logos/eg-74b8d251.png",
+      "category": "QURAN",
+      "country": "EG",
+      "city": "Al Qāhirah",
+      "bitrate": 0
+    },
+    {
+      "id": "eg-radio-9090-90-9",
+      "name": "Radio 9090 90.9",
+      "streamUrl": "http://9090streaming.mobtada.com/9090FMEGYPT",
+      "logo": "logos/eg-radio-9090-90-9.png",
+      "category": "OTHER",
+      "country": "EG",
+      "city": "Al Qāhirah",
+      "bitrate": 64
+    },
+    {
+      "id": "eg-5f0aed61",
+      "name": "إذاعة مشاري العفاسي",
+      "streamUrl": "https://qurango.net/radio/mishary_alafasi",
+      "logo": "logos/eg-5f0aed61.png",
+      "category": "OTHER",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-tes3enat-fm",
+      "name": "Tes3enat FM",
+      "streamUrl": "http://178.33.135.244:20095/;?DIST=TuneIn&TGT=TuneIn&maxServers=2&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzNjA1OTE3OCwiaXNzIjoidGlzcnYifQ.Me0snc2PBcQhvlzte9L7zQxa-IHgNinhu3XdNJ6_Xa8",
+      "logo": "logos/eg-tes3enat-fm.png",
+      "category": "CLASSICS",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-41aa4173",
+      "name": "إذاعة مصطفى إسماعيل",
+      "streamUrl": "https://qurango.net/radio/mustafa_ismail",
+      "logo": "logos/eg-41aa4173.png",
+      "category": "OTHER",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-amr-diab-radio",
+      "name": "Amr Diab Radio",
+      "streamUrl": "https://stream-40.zeno.fm/xa4yhh4k838uv?zs=gojgaFRaRrK1wgGIwdv6xA",
+      "logo": "logos/eg-amr-diab-radio.png",
+      "category": "POP",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-d883e702",
+      "name": "إذاعة ياسر الدوسري",
+      "streamUrl": "https://qurango.net/radio/yasser_aldosari",
+      "logo": "logos/eg-d883e702.png",
+      "category": "OTHER",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-ce6d4d53",
+      "name": "القران الكريم من القاهره",
+      "streamUrl": "http://n0c.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&amp;rj-tok=AAABdI5Qnd0AEmvTTG5DVtU31A&amp;autoplay=1%22%20type=%22audio/mpeg",
+      "logo": "logos/eg-ce6d4d53.png",
+      "category": "QURAN",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 0
+    },
+    {
+      "id": "eg-radio",
+      "name": "Radio القارئ علي حجاج السويسي",
+      "streamUrl": "http://live.mp3quran.net:9842/",
+      "logo": "logos/eg-radio.png",
+      "category": "QURAN",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-abdulrasheed-soufi",
+      "name": "Abdulrasheed Soufi",
+      "streamUrl": "https://qurango.net/radio/abdulrasheed_soufi_assosi.mp3",
+      "logo": "logos/eg-abdulrasheed-soufi.png",
+      "category": "OTHER",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-diab-fm",
+      "name": "Diab FM",
+      "streamUrl": "http://stream-36.zeno.fm/rf64mx02qa0uv?zs=omRb6KEjQ3u0-JsaJKdhQg",
+      "logo": "logos/eg-diab-fm.png",
+      "category": "POP",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-radio-quran",
+      "name": "Radio Quran",
+      "streamUrl": "https://stream.radiojar.com/8s5u5tpdtwzuv",
+      "logo": "logos/eg-radio-quran.png",
+      "category": "QURAN",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 0
+    },
+    {
+      "id": "eg-67a8a141",
+      "name": "إذاعة القرآن الكريم",
+      "streamUrl": "https://n0a.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABhdgGORQA-2acfyF3_4WY2g",
+      "logo": "logos/eg-67a8a141.png",
+      "category": "QURAN",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 0
+    },
+    {
+      "id": "eg-4d47a6ec",
+      "name": "القران الكريم من القاهره1",
+      "streamUrl": "http://n0e.radiojar.com/8s5u5tpdtwzuv?rj=&rj-tok=AAABg5BDP0EA2ElNLJYUJTsVcg&rj-ttl=5",
+      "logo": "logos/eg-4d47a6ec.png",
+      "category": "QURAN",
+      "country": "EG",
+      "city": "Al Qāhirah",
+      "bitrate": 0
+    },
+    {
+      "id": "eg-radio-9090",
+      "name": "Radio 9090",
+      "streamUrl": "https://9090streaming.mobtada.com/9090FMEGYPT",
+      "logo": "logos/eg-radio-9090.png",
+      "category": "OTHER",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 64
+    },
+    {
+      "id": "eg-87-8-mix-fm",
+      "name": "87.8 Mix FM",
+      "streamUrl": "https://stream-29.zeno.fm/na3vpvn10qruv",
+      "logo": "logos/eg-87-8-mix-fm.png",
+      "category": "OTHER",
+      "country": "EG",
+      "city": "Al Qāhirah",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-radio-hits-88-2-cairo",
+      "name": "Radio Hits 88.2 Cairo",
+      "streamUrl": "https://radiohits882.radioca.st/;",
+      "logo": "logos/eg-radio-hits-88-2-cairo.png",
+      "category": "POP",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-90s-fm",
+      "name": "90s FM",
+      "streamUrl": "http://eu1.fastcast4u.com/proxy/prontofm",
+      "logo": "logos/eg-90s-fm.png",
+      "category": "OTHER",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-arab-mix-fm",
+      "name": "Arab Mix FM",
+      "streamUrl": "https://stream.zeno.fm/na3vpvn10qruv",
+      "logo": "logos/eg-arab-mix-fm.png",
+      "category": "CLASSICS",
+      "country": "EG",
+      "city": "Al Qāhirah",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-on-sport-fm",
+      "name": "On Sport FM",
+      "streamUrl": "https://carina.streamerr.co:2020/stream/OnSportFM",
+      "logo": "logos/eg-on-sport-fm.png",
+      "category": "SPORTS",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 96
+    },
+    {
+      "id": "eg-nogoum-fm",
+      "name": "Nogoum FM",
+      "streamUrl": "https://stream-159.zeno.fm/qb1zvsykm98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxYjF6dnN5a205OHV2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ild2WTItbVhJU2Z5VlBEOHc3a2J1X0EiLCJpYXQiOjE3NzA5ODcyOTUsImV4cCI6MTc3MDk4NzM1NX0.ob8jdjoAgAzIcrxMk5b127wgaxpnJHEASSChnE5v5ro",
+      "logo": "logos/eg-nogoum-fm.png",
+      "category": "POP",
+      "country": "EG",
+      "city": "Al Qāhirah",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-arab-mix-256",
+      "name": "Arab Mix 256",
+      "streamUrl": "https://stream.zeno.fm/wvqgc9kb1d0uv",
+      "logo": "logos/eg-arab-mix-256.png",
+      "category": "CLASSICS",
+      "country": "EG",
+      "city": "Al Qāhirah",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-elissa-fm",
+      "name": "Elissa FM",
+      "streamUrl": "https://stream.zeno.fm/v7n499m8ckhvv",
+      "logo": "logos/eg-elissa-fm.png",
+      "category": "OTHER",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 128
+    },
+    {
+      "id": "eg-el-gouna-radio",
+      "name": "El Gouna Radio",
+      "streamUrl": "http://82.201.132.237:8000/;",
+      "logo": "logos/eg-el-gouna-radio.png",
+      "category": "OTHER",
+      "country": "EG",
+      "city": "EG",
+      "bitrate": 128
+    },
+    {
+      "id": "sa-al-arabiya-fm",
+      "name": "Al Arabiya FM",
+      "streamUrl": "https://fm.alarabiya.net/fm/myStream/playlist.m3u8",
+      "logo": "logos/sa-al-arabiya-fm.png",
+      "category": "NEWS",
+      "country": "SA",
+      "city": "SA",
+      "bitrate": 128
+    },
+    {
+      "id": "sa-alifalif-fm",
+      "name": "AlifAlif FM",
+      "streamUrl": "https://alifalifjobs.com/radio/8000/AlifAlifLive.mp3",
+      "logo": "logos/sa-alifalif-fm.png",
+      "category": "OTHER",
+      "country": "SA",
+      "city": "SA",
+      "bitrate": 128
+    },
+    {
+      "id": "sa-fabc16ab",
+      "name": "القارئ علي الحذيفي رواية قالون",
+      "streamUrl": "https://qurango.net/radio/ali_alhuthaifi_qalon",
+      "logo": "logos/sa-fabc16ab.png",
+      "category": "CLASSICS",
+      "country": "SA",
+      "city": "SA",
+      "bitrate": 128
+    },
+    {
+      "id": "sa-saudi-quran1",
+      "name": "Saudi Quran1",
+      "streamUrl": "http://n01.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABjrUiYUAAxwNU2wDdcOap9w",
+      "logo": "logos/sa-saudi-quran1.png",
+      "category": "QURAN",
+      "country": "SA",
+      "city": "Ar Riyāḑ",
+      "bitrate": 0
+    },
+    {
+      "id": "sa-fred-film-radio",
+      "name": "Fred Film Radio(لغة عربية)",
+      "streamUrl": "https://s10.webradio-hosting.com/proxy/fredradioar/stream",
+      "logo": "logos/sa-fred-film-radio.png",
+      "category": "CULTURE",
+      "country": "SA",
+      "city": "SA",
+      "bitrate": 128
+    },
+    {
+      "id": "sa-rotana-fm",
+      "name": "Rotana FM",
+      "streamUrl": "http://philae.shoutca.st:8250/stream",
+      "logo": "logos/sa-rotana-fm.png",
+      "category": "OTHER",
+      "country": "SA",
+      "city": "SA",
+      "bitrate": 128
+    },
+    {
+      "id": "sa-5-replay-news",
+      "name": "إذاعة الأخبار كل 5 دقائق REPLAY NEWS - العربية",
+      "streamUrl": "https://replaynewsar.ice.infomaniak.ch/replaynewsar-128.mp3",
+      "logo": "logos/sa-5-replay-news.png",
+      "category": "NEWS",
+      "country": "SA",
+      "city": "Ar Riyāḑ",
+      "bitrate": 128
+    },
+    {
+      "id": "sa-houb-radio",
+      "name": "HOUB Radio (حُب)",
+      "streamUrl": "http://nap.casthost.net:8028/stream",
+      "logo": "logos/sa-houb-radio.png",
+      "category": "CLASSICS",
+      "country": "SA",
+      "city": "SA",
+      "bitrate": 64
+    },
+    {
+      "id": "sa-sba-riyadh-radio-91-5-fm",
+      "name": "SBA Riyadh Radio 91.5 FM",
+      "streamUrl": "https://stream-154.zeno.fm/pdeizhgrtrstv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwZGVpemhncnRyc3R2IiwiaG9zdCI6InN0cmVhbS0xNTQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Im9vbng2V1J3UXJ5Q0k5TVV0N01heEEiLCJpYXQiOjE3MjgyMjQ1MTYsImV4cCI6MTcyODIyNDU3Nn0.gpUIWkDBFNNFjqCg2R-xQN4LXT4z8_Ivs7d2UkeFE_8",
+      "logo": "logos/sa-sba-riyadh-radio-91-5-fm.png",
+      "category": "OTHER",
+      "country": "SA",
+      "city": "Makkah al Mukarramah",
+      "bitrate": 128
+    },
+    {
+      "id": "sa-2f7263a6",
+      "name": "مقدمة رسالة ابن أبي زيد القيرواني1",
+      "streamUrl": "https://www.al-badr.net/download/esound/choroohat/abuzaid_alkirawani/001.mp3",
+      "logo": "logos/sa-2f7263a6.png",
+      "category": "OTHER",
+      "country": "SA",
+      "city": "SA",
+      "bitrate": 0
+    },
+    {
+      "id": "sa-5f09e581",
+      "name": "إذاعة القرآن الكريم (مكة المكرمة)",
+      "streamUrl": "https://n05.radiojar.com/4wqre23fytzuv?rj-ttl=5&rj-tok=AAABlo7vOaoAkavc0CM0frQ6zQ",
+      "logo": "logos/sa-5f09e581.png",
+      "category": "QURAN",
+      "country": "SA",
+      "city": "SA",
+      "bitrate": 0
+    },
+    {
+      "id": "sa-ufm-95-5",
+      "name": "UFM 95.5",
+      "streamUrl": "https://stream.ufmradio.com:8003/;",
+      "logo": "logos/sa-ufm-95-5.png",
+      "category": "OTHER",
+      "country": "SA",
+      "city": "SA",
+      "bitrate": 64
+    },
+    {
+      "id": "sa-a-f-r-o-505-by-mx2",
+      "name": "A f R o 505 / By _MX2",
+      "streamUrl": "https://stream.zeno.fm/7wozjkc8x0vvv",
+      "logo": "logos/sa-a-f-r-o-505-by-mx2.png",
+      "category": "CLASSICS",
+      "country": "SA",
+      "city": "Ar Riyāḑ",
+      "bitrate": 128
+    },
+    {
+      "id": "sa-ksa-dance-fm-101-5",
+      "name": "KSA Dance FM 101.5",
+      "streamUrl": "http://stream.zeno.fm/cygwwun7a5zuv",
+      "logo": "logos/sa-ksa-dance-fm-101-5.png",
+      "category": "POP",
+      "country": "SA",
+      "city": "Ash Sharqīyah",
+      "bitrate": 128
+    },
+    {
+      "id": "sa-islamic-tagalog-radio",
+      "name": "Islamic Tagalog Radio",
+      "streamUrl": "https://islamicbulletin.site:8030/stream",
+      "logo": "logos/sa-islamic-tagalog-radio.png",
+      "category": "QURAN",
+      "country": "SA",
+      "city": "Makkah al Mukarramah",
+      "bitrate": 320
+    },
+    {
+      "id": "sa-mohamed-tablaoui",
+      "name": "Mohamed Tablaoui",
+      "streamUrl": "http://live.mp3quran.net:9834/",
+      "logo": "logos/sa-mohamed-tablaoui.png",
+      "category": "OTHER",
+      "country": "SA",
+      "city": "SA",
+      "bitrate": 128
+    },
+    {
+      "id": "sa-radio-maria-middle-east",
+      "name": "Radio Maria Middle East",
+      "streamUrl": "http://dreamsiteradiocp2.com/proxy/rmphilippine?mp=/stream?ver=748140",
+      "logo": "logos/sa-radio-maria-middle-east.png",
+      "category": "OTHER",
+      "country": "SA",
+      "city": "Makkah al Mukarramah",
+      "bitrate": 32
+    },
+    {
+      "id": "sa-old-time-radio-ksa-720-am",
+      "name": "Old Time Radio KSA 720 AM",
+      "streamUrl": "https://ais-sa3.cdnstream1.com/2607_128.mp3",
+      "logo": "logos/sa-old-time-radio-ksa-720-am.png",
+      "category": "CLASSICS",
+      "country": "SA",
+      "city": "Makkah al Mukarramah",
+      "bitrate": 128
+    },
+    {
+      "id": "sa-remix-s-dj",
+      "name": "Remix S-DJ",
+      "streamUrl": "https://stream.zeno.fm/pdeizhgrtrstv",
+      "logo": "logos/sa-remix-s-dj.png",
+      "category": "POP",
+      "country": "SA",
+      "city": "Ar Riyāḑ",
+      "bitrate": 128
+    },
+    {
+      "id": "sa-sba-jeddah-radio-96-2-fm",
+      "name": "SBA Jeddah Radio 96.2 FM",
+      "streamUrl": "https://live.kwikmotion.com/sbrksajeddahradiolive/ksajeddahradio/chunks.m3u8",
+      "logo": "logos/sa-sba-jeddah-radio-96-2-fm.png",
+      "category": "OTHER",
+      "country": "SA",
+      "city": "Makkah al Mukarramah",
+      "bitrate": 0
+    },
+    {
+      "id": "sa-salah-boukhater",
+      "name": "Salah Boukhater",
+      "streamUrl": "http://live.mp3quran.net:9878/;stream.mp3",
+      "logo": "logos/sa-salah-boukhater.png",
+      "category": "QURAN",
+      "country": "SA",
+      "city": "SA",
+      "bitrate": 128
+    },
+    {
+      "id": "sa-star-ksa-99-9-fm",
+      "name": "Star KSA 99.9 FM",
+      "streamUrl": "https://eu10.fastcast4u.com:6300/;?type=http&fbclid=IwY2xjawFqDntleHRuA2FlbQIxMQABHTTxwatDLaI3zkRXdSFYydXbOIRIvpABKZ_UJtqR3_vuCOvdsqzoeP80-Q_aem_slP_LtUYWwu6xNl3wmsesA",
+      "logo": "logos/sa-star-ksa-99-9-fm.png",
+      "category": "POP",
+      "country": "SA",
+      "city": "Ar Riyāḑ",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-sky-arabia-news-tv",
+      "name": "Sky Arabia News TV",
+      "streamUrl": "http://stream.skynewsarabia.com/hls/sna_720.m3u8",
+      "logo": "logos/ae-sky-arabia-news-tv.png",
+      "category": "NEWS",
+      "country": "AE",
+      "city": "Abū Z̧aby",
+      "bitrate": 530
+    },
+    {
+      "id": "ae-exclusively-iron-maiden",
+      "name": "Exclusively Iron Maiden",
+      "streamUrl": "https://streaming.exclusive.radio/er/ironmaiden/icecast.audio",
+      "logo": "logos/ae-exclusively-iron-maiden.png",
+      "category": "OTHER",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-exclusively-abba",
+      "name": "Exclusively ABBA",
+      "streamUrl": "https://streaming.exclusive.radio/er/abba/icecast.audio",
+      "logo": "logos/ae-exclusively-abba.png",
+      "category": "POP",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-exclusive-radio-bob-marley",
+      "name": "Exclusive Radio – Bob Marley",
+      "streamUrl": "https://streaming.exclusive.radio/er/bobmarley/icecast.audio",
+      "logo": "logos/ae-exclusive-radio-bob-marley.png",
+      "category": "OTHER",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-exclusive-radio-black-sabbath",
+      "name": "Exclusive Radio – Black Sabbath",
+      "streamUrl": "https://streaming.exclusive.radio/er/blacksabbath/icecast.audio",
+      "logo": "logos/ae-exclusive-radio-black-sabbath.png",
+      "category": "OTHER",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-exclusively-the-beatles",
+      "name": "Exclusively The Beatles",
+      "streamUrl": "http://streaming.exclusive.radio/er/beatles/icecast.audio",
+      "logo": "logos/ae-exclusively-the-beatles.png",
+      "category": "POP",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-exclusively-elvis-presley",
+      "name": "Exclusively Elvis Presley",
+      "streamUrl": "http://streaming.exclusive.radio/er/elvispresley/icecast.audio",
+      "logo": "logos/ae-exclusively-elvis-presley.png",
+      "category": "OTHER",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-exclusively-guns-n-roses",
+      "name": "Exclusively Guns N’ Roses",
+      "streamUrl": "https://streaming.exclusive.radio/er/gunsnroses/icecast.audio",
+      "logo": "logos/ae-exclusively-guns-n-roses.png",
+      "category": "OTHER",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-sky-news-arabia-radio",
+      "name": "sky news arabia radio",
+      "streamUrl": "https://stream.skynewsarabia.com/hls/sna.m3u8",
+      "logo": "logos/ae-sky-news-arabia-radio.png",
+      "category": "NEWS",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 530
+    },
+    {
+      "id": "ae-radio-relax",
+      "name": "Radio Relax",
+      "streamUrl": "https://online.radiorelax.ua/RadioRelax_Int_HD",
+      "logo": "logos/ae-radio-relax.png",
+      "category": "OTHER",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 320
+    },
+    {
+      "id": "ae-rolling-stones",
+      "name": "Rolling Stones",
+      "streamUrl": "https://streaming.exclusive.radio/er/rollingstones/icecast.audio",
+      "logo": "logos/ae-rolling-stones.png",
+      "category": "OTHER",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-suno-fm",
+      "name": "Suno FM",
+      "streamUrl": "http://51.255.235.165:5476/",
+      "logo": "logos/ae-suno-fm.png",
+      "category": "OTHER",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-exclusively-coldplay",
+      "name": "Exclusively Coldplay",
+      "streamUrl": "https://streaming.exclusive.radio/er/coldplay/icecast.audio",
+      "logo": "logos/ae-exclusively-coldplay.png",
+      "category": "CLASSICS",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-exclusively-foo-fighters",
+      "name": "Exclusively Foo Fighters",
+      "streamUrl": "https://streaming.exclusive.radio/er/foofighters/icecast.audio",
+      "logo": "logos/ae-exclusively-foo-fighters.png",
+      "category": "OTHER",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-exclusively-bts",
+      "name": "Exclusively BTS",
+      "streamUrl": "https://streaming.exclusive.radio/er/bts/icecast.audio",
+      "logo": "logos/ae-exclusively-bts.png",
+      "category": "POP",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-big-fm-106-2-uae",
+      "name": "Big FM 106.2 UAE",
+      "streamUrl": "https://funasia.streamguys1.com/live4",
+      "logo": "logos/ae-big-fm-106-2-uae.png",
+      "category": "OTHER",
+      "country": "AE",
+      "city": "Dubayy",
+      "bitrate": 256
+    },
+    {
+      "id": "ae-exclusively-led-zeppelin-only",
+      "name": "Exclusively Led Zeppelin - Only Hits",
+      "streamUrl": "https://streaming.exclusive.radio/er-app/ledzeppelinhits/icecast.audio",
+      "logo": "logos/ae-exclusively-led-zeppelin-only.png",
+      "category": "CLASSICS",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-exclusively-nirvana",
+      "name": "Exclusively Nirvana",
+      "streamUrl": "https://streaming.exclusive.radio/er/nirvana/icecast.audio",
+      "logo": "logos/ae-exclusively-nirvana.png",
+      "category": "OTHER",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-exclusively-pet-shop-boys",
+      "name": "Exclusively Pet Shop Boys",
+      "streamUrl": "https://streaming.exclusive.radio/er/petshopboys/icecast.audio",
+      "logo": "logos/ae-exclusively-pet-shop-boys.png",
+      "category": "OTHER",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-exclusively-bob-marley",
+      "name": "Exclusively Bob Marley",
+      "streamUrl": "http://streaming.exclusive.radio/er/bobmarley/icecast.audio",
+      "logo": "logos/ae-exclusively-bob-marley.png",
+      "category": "POP",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-exclusively-michael-buble",
+      "name": "Exclusively Michael Buble",
+      "streamUrl": "https://streaming.exclusive.radio/er/michaelbuble/icecast.audio",
+      "logo": "logos/ae-exclusively-michael-buble.png",
+      "category": "OTHER",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ae-exclusively-george-michael",
+      "name": "Exclusively George Michael",
+      "streamUrl": "https://streaming.exclusive.radio/er/georgemichael/icecast.audio",
+      "logo": "logos/ae-exclusively-george-michael.png",
+      "category": "POP",
+      "country": "AE",
+      "city": "AE",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-radio-aswat",
+      "name": "Radio Aswat",
+      "streamUrl": "http://broadcast.ice.infomaniak.ch/aswat-high.mp3?.mp3",
+      "logo": "logos/ma-radio-aswat.png",
+      "category": "OTHER",
+      "country": "MA",
+      "city": "Casablanca",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-bldi",
+      "name": "bldi",
+      "streamUrl": "http://beldifm.hf.ma/radio/8000/radio.mp3",
+      "logo": "logos/ma-bldi.png",
+      "category": "CLASSICS",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 64
+    },
+    {
+      "id": "ma-only-rai",
+      "name": "Only rai",
+      "streamUrl": "http://onlyrai.ice.infomaniak.ch/onlyrai-high.mp3",
+      "logo": "logos/ma-only-rai.png",
+      "category": "MUSIC",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 192
+    },
+    {
+      "id": "ma-ma-hit-radio-maroc",
+      "name": "MA:-Hit Radio Maroc",
+      "streamUrl": "https://stream.zeno.fm/une3a02mb",
+      "logo": "logos/ma-ma-hit-radio-maroc.png",
+      "category": "CLASSICS",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-radio-mars",
+      "name": "Radio Mars",
+      "streamUrl": "https://radiomars.ice.infomaniak.ch/radiomars-128.mp3",
+      "logo": "logos/ma-radio-mars.png",
+      "category": "OTHER",
+      "country": "MA",
+      "city": "Casablanca",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-fayroz",
+      "name": "Fayroz",
+      "streamUrl": "https://stream.zeno.fm/zv3e5wykprhvv.mp3",
+      "logo": "logos/ma-fayroz.png",
+      "category": "CLASSICS",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-adwaafm",
+      "name": "Adwaafm",
+      "streamUrl": "http://stream.zeno.fm/5bxh2nh0x1zuv?1681882617017",
+      "logo": "logos/ma-adwaafm.png",
+      "category": "OTHER",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-skyrock-casablanca",
+      "name": "Skyrock Casablanca",
+      "streamUrl": "https://icecast.skyrock.net/s/casa_aac_64k",
+      "logo": "logos/ma-skyrock-casablanca.png",
+      "category": "POP",
+      "country": "MA",
+      "city": "Casablanca",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-yabiladi-chaabi-maroc",
+      "name": "Yabiladi Chaabi Maroc",
+      "streamUrl": "https://radio.yabiladi.com:8102/;stream.mp3",
+      "logo": "logos/ma-yabiladi-chaabi-maroc.png",
+      "category": "MUSIC",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-aswat-fm",
+      "name": "Aswat FM",
+      "streamUrl": "https://broadcast.ice.infomaniak.ch/aswat-high.mp3",
+      "logo": "logos/ma-aswat-fm.png",
+      "category": "CLASSICS",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-mrc-radio-plus",
+      "name": "MRC:-Radio plus",
+      "streamUrl": "https://stream.radio.co/s8cc7a5da4/listen",
+      "logo": "logos/ma-mrc-radio-plus.png",
+      "category": "OTHER",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-mrc-sawt-al-amal",
+      "name": "MRC:-Sawt Al Amal",
+      "streamUrl": "http://stream.zeno.fm/qgw73bqh5qruv",
+      "logo": "logos/ma-mrc-sawt-al-amal.png",
+      "category": "OTHER",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-mrc-radio-adwaa-fm-2",
+      "name": "MRC:-Radio Adwaa FM 2",
+      "streamUrl": "https://stream.zeno.fm/5bxh2nh0x1zuv",
+      "logo": "logos/ma-mrc-radio-adwaa-fm-2.png",
+      "category": "OTHER",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-rap-lbeldi-maroc-hip-hop-music",
+      "name": "Rap Lbeldi Maroc - Hip Hop Music from Morocco FR AR",
+      "streamUrl": "https://stream.zeno.fm/ivdufrl7q0quv",
+      "logo": "logos/ma-rap-lbeldi-maroc-hip-hop-music.png",
+      "category": "MUSIC",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-radio-atbir",
+      "name": "Radio Atbir",
+      "streamUrl": "https://stream-156.zeno.fm/bqdbb6hd0neuv?zs=VGAZo-zKSX-08bLa8RiUVg",
+      "logo": "logos/ma-radio-atbir.png",
+      "category": "OTHER",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-ma-radio-sawt-alamal",
+      "name": "MA:-Radio Sawt Alamal",
+      "streamUrl": "https://stream.zeno.fm/d4u7zbqh5qruv",
+      "logo": "logos/ma-ma-radio-sawt-alamal.png",
+      "category": "OTHER",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-mrc-radio-adwaa-music-3",
+      "name": "MRC:-Radio Adwaa Music 3",
+      "streamUrl": "https://stream.zeno.fm/x4451xh0x1zuv",
+      "logo": "logos/ma-mrc-radio-adwaa-music-3.png",
+      "category": "MUSIC",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-mrc-hip-hop-soul-radio-radio-m",
+      "name": "MRC:-Hip Hop Soul Radio Radio Music",
+      "streamUrl": "https://stream.zeno.fm/k7cdrm450s8uv",
+      "logo": "logos/ma-mrc-hip-hop-soul-radio-radio-m.png",
+      "category": "MUSIC",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 192
+    },
+    {
+      "id": "ma-radio-plus-agadir-fm-92-4",
+      "name": "Radio Plus Agadir FM 92.4",
+      "streamUrl": "https://stream-158.zeno.fm/bqdbb6hd0neuv",
+      "logo": "logos/ma-radio-plus-agadir-fm-92-4.png",
+      "category": "OTHER",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-mrc-radio-adwaa-atfal-4",
+      "name": "MRC:-Radio Adwaa ATFAL 4",
+      "streamUrl": "https://stream.zeno.fm/8wrs2bh0x1zuv",
+      "logo": "logos/ma-mrc-radio-adwaa-atfal-4.png",
+      "category": "KIDS",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "ma-aziz-mustaphi",
+      "name": "Aziz Mustaphi",
+      "streamUrl": "https://d3ctxlq1ktw2nl.cloudfront.net/production/2022-0-3/240607172-44100-2-afb2485b0c30e.mp3",
+      "logo": "logos/ma-aziz-mustaphi.png",
+      "category": "QURAN",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 0
+    },
+    {
+      "id": "ma-radio-yan-plus",
+      "name": "radio yan plus",
+      "streamUrl": "https://stream.zeno.fm/7nqu31p6xg0uv",
+      "logo": "logos/ma-radio-yan-plus.png",
+      "category": "MUSIC",
+      "country": "MA",
+      "city": "MA",
+      "bitrate": 128
+    },
+    {
+      "id": "dz-hits-1-alg-rie",
+      "name": "Hits 1 Algérie",
+      "streamUrl": "https://radio12.pro-fhi.net/listen/whmnrlow/stream",
+      "logo": "logos/dz-hits-1-alg-rie.png",
+      "category": "POP",
+      "country": "DZ",
+      "city": "Alger",
+      "bitrate": 192
+    },
+    {
+      "id": "dz-8ca5acc5",
+      "name": "اذاعة القرآن الكريم",
+      "streamUrl": "http://stream.radiojar.com/0tpy1h0kxtzuv",
+      "logo": "logos/dz-8ca5acc5.png",
+      "category": "QURAN",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 0
+    },
+    {
+      "id": "dz-france-maghreb-2",
+      "name": "France Maghreb 2",
+      "streamUrl": "https://francemaghreb2.ice.infomaniak.ch/francemaghreb2-high.mp3",
+      "logo": "logos/dz-france-maghreb-2.png",
+      "category": "OTHER",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 128
+    },
+    {
+      "id": "dz-109-0-fm-christmas-kids",
+      "name": "109.0 FM Christmas Kids",
+      "streamUrl": "http://stream.dar.fm/97821",
+      "logo": "logos/dz-109-0-fm-christmas-kids.png",
+      "category": "KIDS",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 128
+    },
+    {
+      "id": "dz-beur-fm",
+      "name": "Beur FM",
+      "streamUrl": "https://beurfm.ice.infomaniak.ch/beurfm-high.mp3",
+      "logo": "logos/dz-beur-fm.png",
+      "category": "OTHER",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 128
+    },
+    {
+      "id": "dz-a-ntinea-radio",
+      "name": "A ntinea Radio",
+      "streamUrl": "https://listen.radioking.com/radio/6640/stream/347",
+      "logo": "logos/dz-a-ntinea-radio.png",
+      "category": "OTHER",
+      "country": "DZ",
+      "city": "Tizi Ouzou",
+      "bitrate": 128
+    },
+    {
+      "id": "dz-ygg",
+      "name": "ygg",
+      "streamUrl": "http://online.svitle.org:6728/kids.128.mp3",
+      "logo": "logos/dz-ygg.png",
+      "category": "POP",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 128
+    },
+    {
+      "id": "dz-jil-fm",
+      "name": "Jil FM",
+      "streamUrl": "https://webradio1.tda.dz:8001/Jeunesse_64K.mp3",
+      "logo": "logos/dz-jil-fm.png",
+      "category": "OTHER",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 64
+    },
+    {
+      "id": "dz-el-bahdja",
+      "name": "El Bahdja - الجزائر العاصمة",
+      "streamUrl": "https://webradio3.tda.dz:8001/ElBahdja_64K.mp3",
+      "logo": "logos/dz-el-bahdja.png",
+      "category": "NEWS",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 64
+    },
+    {
+      "id": "dz-alg-rie-internationale",
+      "name": "Algérie Internationale الجزائر الدولية",
+      "streamUrl": "https://webradio3.tda.dz:8001/Internationale_64K.mp3",
+      "logo": "logos/dz-alg-rie-internationale.png",
+      "category": "NEWS",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 64
+    },
+    {
+      "id": "dz-chaine-1",
+      "name": "Chaine 1 القناة الأولى",
+      "streamUrl": "https://webradio1.tda.dz:8001/Chaine1_64K.mp3",
+      "logo": "logos/dz-chaine-1.png",
+      "category": "NEWS",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 64
+    },
+    {
+      "id": "dz-coran",
+      "name": "Coran القرآن الكريم",
+      "streamUrl": "https://webradio1.tda.dz:8001/Coran_64K.mp3",
+      "logo": "logos/dz-coran.png",
+      "category": "QURAN",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 64
+    },
+    {
+      "id": "dz-chaine-3",
+      "name": "Chaine 3 القناة الثالثة",
+      "streamUrl": "https://webradio1.tda.dz:8001/Chaine3_64K.mp3",
+      "logo": "logos/dz-chaine-3.png",
+      "category": "NEWS",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 64
+    },
+    {
+      "id": "dz-tizi-ouzou",
+      "name": "Tizi Ouzou تيزي وزو",
+      "streamUrl": "https://webradio2.tda.dz:8001/TiziOuzou_64K.mp3",
+      "logo": "logos/dz-tizi-ouzou.png",
+      "category": "NEWS",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 64
+    },
+    {
+      "id": "dz-oran",
+      "name": "Oran وهران",
+      "streamUrl": "https://webradio2.tda.dz:8001/Oran_64K.mp3",
+      "logo": "logos/dz-oran.png",
+      "category": "NEWS",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 64
+    },
+    {
+      "id": "dz-zaman-fm",
+      "name": "Zaman FM زمان",
+      "streamUrl": "https://webradio2.tda.dz:8001/Zamen_64K.mp3",
+      "logo": "logos/dz-zaman-fm.png",
+      "category": "NEWS",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 64
+    },
+    {
+      "id": "dz-international-radio",
+      "name": "International radio",
+      "streamUrl": "https://radio.jump.bg/proxy/mariana4/stream",
+      "logo": "logos/dz-international-radio.png",
+      "category": "OTHER",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 128
+    },
+    {
+      "id": "dz-chaine-2",
+      "name": "Chaine 2 القناة الثانية",
+      "streamUrl": "https://webradio2.tda.dz:8001/Chaine2_64K.mp3",
+      "logo": "logos/dz-chaine-2.png",
+      "category": "NEWS",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 64
+    },
+    {
+      "id": "dz-setif",
+      "name": "Setif سطيف",
+      "streamUrl": "https://webradio3.tda.dz:8001/Setif_64K.mp3",
+      "logo": "logos/dz-setif.png",
+      "category": "NEWS",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 64
+    },
+    {
+      "id": "dz-hitradio-rtl-chemnitz",
+      "name": "Hitradio RTL Chemnitz",
+      "streamUrl": "https://web.radio.hitradio-rtl.de/hrrtl-chemnitz/stream/mp3?aggregator=direktlink",
+      "logo": "logos/dz-hitradio-rtl-chemnitz.png",
+      "category": "OTHER",
+      "country": "DZ",
+      "city": "DZ",
+      "bitrate": 128
+    },
+    {
+      "id": "tn-mosaique-fm",
+      "name": "Mosaique FM",
+      "streamUrl": "http://radio.mosaiquefm.net:8000/mosalive",
+      "logo": "logos/tn-mosaique-fm.png",
+      "category": "OTHER",
+      "country": "TN",
+      "city": "Tunis",
+      "bitrate": 90
+    },
+    {
+      "id": "tn-jawhara-fm",
+      "name": "Jawhara FM",
+      "streamUrl": "http://streaming2.toutech.net:8000/jawharafm",
+      "logo": "logos/tn-jawhara-fm.png",
+      "category": "OTHER",
+      "country": "TN",
+      "city": "Sousse",
+      "bitrate": 128
+    },
+    {
+      "id": "tn-knooz-fm",
+      "name": "KnOOz FM",
+      "streamUrl": "http://streaming.knoozfm.net:8000/knoozfm",
+      "logo": "logos/tn-knooz-fm.png",
+      "category": "OTHER",
+      "country": "TN",
+      "city": "TN",
+      "bitrate": 128
+    },
+    {
+      "id": "tn-mosaique-fm-tarab",
+      "name": "Mosaique FM Tarab",
+      "streamUrl": "https://radio.mosaiquefm.net/mosatarab",
+      "logo": "logos/tn-mosaique-fm-tarab.png",
+      "category": "CLASSICS",
+      "country": "TN",
+      "city": "TN",
+      "bitrate": 128
+    },
+    {
+      "id": "tn-diwan-fm",
+      "name": "Diwan FM",
+      "streamUrl": "https://streaming.diwanfm.net/stream",
+      "logo": "logos/tn-diwan-fm.png",
+      "category": "OTHER",
+      "country": "TN",
+      "city": "TN",
+      "bitrate": 128
+    },
+    {
+      "id": "tn-radio-tunisie-nationale",
+      "name": "Radio Tunisie Nationale",
+      "streamUrl": "http://rtstream.tanitweb.com/nationale",
+      "logo": "logos/tn-radio-tunisie-nationale.png",
+      "category": "OTHER",
+      "country": "TN",
+      "city": "Tunis",
+      "bitrate": 128
+    },
+    {
+      "id": "tn-radio-tunisie-jeunes",
+      "name": "Radio Tunisie Jeunes",
+      "streamUrl": "http://rtstream.tanitweb.com/jeunes",
+      "logo": "logos/tn-radio-tunisie-jeunes.png",
+      "category": "POP",
+      "country": "TN",
+      "city": "Tunis",
+      "bitrate": 128
+    },
+    {
+      "id": "tn-radio-tunisie-monastir",
+      "name": "Radio Tunisie Monastir",
+      "streamUrl": "http://rtstream.tanitweb.com/monastir",
+      "logo": "logos/tn-radio-tunisie-monastir.png",
+      "category": "OTHER",
+      "country": "TN",
+      "city": "Monastir",
+      "bitrate": 128
+    },
+    {
+      "id": "tn-mosaique-fm-gold",
+      "name": "Mosaique FM Gold",
+      "streamUrl": "https://radio.mosaiquefm.net/mosagold",
+      "logo": "logos/tn-mosaique-fm-gold.png",
+      "category": "OTHER",
+      "country": "TN",
+      "city": "TN",
+      "bitrate": 128
+    },
+    {
+      "id": "tn-rtci",
+      "name": "RTCI",
+      "streamUrl": "http://rtstream.tanitweb.com/rtci",
+      "logo": "logos/tn-rtci.png",
+      "category": "OTHER",
+      "country": "TN",
+      "city": "Tunis",
+      "bitrate": 128
+    },
+    {
+      "id": "tn-bb31b122",
+      "name": "تراتيل",
+      "streamUrl": "https://qurango.net/radio/tarateel",
+      "logo": "logos/tn-bb31b122.png",
+      "category": "CLASSICS",
+      "country": "TN",
+      "city": "TN",
+      "bitrate": 128
+    },
+    {
+      "id": "tn-mosaique-fm-tounsi",
+      "name": "Mosaique FM Tounsi",
+      "streamUrl": "https://radio.mosaiquefm.net/mosatounsi",
+      "logo": "logos/tn-mosaique-fm-tounsi.png",
+      "category": "OTHER",
+      "country": "TN",
+      "city": "TN",
+      "bitrate": 128
+    },
+    {
+      "id": "tn-oxygene-fm",
+      "name": "oxygene fm",
+      "streamUrl": "http://stream.radios-arra.fr:8000/oxygenefm",
+      "logo": "logos/tn-oxygene-fm.png",
+      "category": "OTHER",
+      "country": "TN",
+      "city": "TN",
+      "bitrate": 192
+    },
+    {
+      "id": "tn-radio-tunisie-tataouine",
+      "name": "Radio Tunisie Tataouine",
+      "streamUrl": "http://rtstream.tanitweb.com/tataouine",
+      "logo": "logos/tn-radio-tunisie-tataouine.png",
+      "category": "OTHER",
+      "country": "TN",
+      "city": "Tataouine",
+      "bitrate": 64
+    },
+    {
+      "id": "tn-radio-coran",
+      "name": "radio coran",
+      "streamUrl": "http://n0b.radiojar.com/0tpy1h0kxtzuv?",
+      "logo": "logos/tn-radio-coran.png",
+      "category": "QURAN",
+      "country": "TN",
+      "city": "TN",
+      "bitrate": 0
+    },
+    {
+      "id": "tn-sabra-fm",
+      "name": "Sabra FM",
+      "streamUrl": "https://manager5.streamradio.fr:1905/stream",
+      "logo": "logos/tn-sabra-fm.png",
+      "category": "OTHER",
+      "country": "TN",
+      "city": "TN",
+      "bitrate": 192
+    },
+    {
+      "id": "tn-mosaique-fm-dj",
+      "name": "Mosaique FM DJ",
+      "streamUrl": "https://radio.mosaiquefm.net/mosadj",
+      "logo": "logos/tn-mosaique-fm-dj.png",
+      "category": "POP",
+      "country": "TN",
+      "city": "TN",
+      "bitrate": 128
+    },
+    {
+      "id": "tn-radio-misk",
+      "name": "Radio Misk",
+      "streamUrl": "https://live.misk.art/stream",
+      "logo": "logos/tn-radio-misk.png",
+      "category": "OTHER",
+      "country": "TN",
+      "city": "TN",
+      "bitrate": 192
+    },
+    {
+      "id": "tn-alhayet-fm",
+      "name": "AlHayet FM",
+      "streamUrl": "https://manager8.streamradio.fr:2885/stream",
+      "logo": "logos/tn-alhayet-fm.png",
+      "category": "OTHER",
+      "country": "TN",
+      "city": "TN",
+      "bitrate": 192
+    },
+    {
+      "id": "tn-zitouna-zitouna-fm",
+      "name": "Zitouna Zitouna FM",
+      "streamUrl": "https://radio.radiotunisienne.tn/radiozaitouna",
+      "logo": "logos/tn-zitouna-zitouna-fm.png",
+      "category": "QURAN",
+      "country": "TN",
+      "city": "TN",
+      "bitrate": 192
+    },
+    {
+      "id": "jo-mazaj-fm",
+      "name": "Mazaj FM",
+      "streamUrl": "https://mazajfm.ice.infomaniak.ch/mazajfm-192.mp3",
+      "logo": "logos/jo-mazaj-fm.png",
+      "category": "OTHER",
+      "country": "JO",
+      "city": "JO",
+      "bitrate": 192
+    },
+    {
+      "id": "jo-hayat-fm",
+      "name": "Hayat FM",
+      "streamUrl": "https://dc1.serverse.com/proxy/kjxwtpdt/stream",
+      "logo": "logos/jo-hayat-fm.png",
+      "category": "QURAN",
+      "country": "JO",
+      "city": "JO",
+      "bitrate": 64
+    },
+    {
+      "id": "jo-noursat-jorden",
+      "name": "noursat jorden",
+      "streamUrl": "http://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8",
+      "logo": "logos/jo-noursat-jorden.png",
+      "category": "CLASSICS",
+      "country": "JO",
+      "city": "JO",
+      "bitrate": 2412
+    },
+    {
+      "id": "jo-alnas-fm",
+      "name": "Alnas FM",
+      "streamUrl": "http://stream.zeno.fm/yawenmfp64zuv",
+      "logo": "logos/jo-alnas-fm.png",
+      "category": "CLASSICS",
+      "country": "JO",
+      "city": "JO",
+      "bitrate": 128
+    },
+    {
+      "id": "jo-jrradio",
+      "name": "JRRadio",
+      "streamUrl": "https://jrtv-live.ercdn.net/jrradio/englishradiovideo.m3u8",
+      "logo": "logos/jo-jrradio.png",
+      "category": "CLASSICS",
+      "country": "JO",
+      "city": "JO",
+      "bitrate": 0
+    },
+    {
+      "id": "jo-main-jo",
+      "name": "Main Jo",
+      "streamUrl": "https://jrtv-live.ercdn.net/jrradio/jordanradiovideo.m3u8",
+      "logo": "logos/jo-main-jo.png",
+      "category": "OTHER",
+      "country": "JO",
+      "city": "JO",
+      "bitrate": 0
+    },
+    {
+      "id": "jo-mood-fm",
+      "name": "Mood FM",
+      "streamUrl": "https://securestreams2.autopo.st:1241/live",
+      "logo": "logos/jo-mood-fm.png",
+      "category": "OTHER",
+      "country": "JO",
+      "city": "JO",
+      "bitrate": 128
+    },
+    {
+      "id": "jo-quran-radio-jo",
+      "name": "Quran Radio (JO)",
+      "streamUrl": "https://jrtv-live.ercdn.net/jrradio/quranradio.m3u8",
+      "logo": "logos/jo-quran-radio-jo.png",
+      "category": "QURAN",
+      "country": "JO",
+      "city": "Al ‘A̅şimah",
+      "bitrate": 0
+    },
+    {
+      "id": "jo-ain-fm",
+      "name": "Ain FM",
+      "streamUrl": "https://radio.ainfm.site/ainfm",
+      "logo": "logos/jo-ain-fm.png",
+      "category": "OTHER",
+      "country": "JO",
+      "city": "Al ‘A̅şimah",
+      "bitrate": 128
+    },
+    {
+      "id": "jo-watar-fm",
+      "name": "Watar FM",
+      "streamUrl": "https://securestreams2.autopo.st:1243/live",
+      "logo": "logos/jo-watar-fm.png",
+      "category": "OTHER",
+      "country": "JO",
+      "city": "Al ‘A̅şimah",
+      "bitrate": 128
+    },
+    {
+      "id": "jo-yarmouk-university-fm",
+      "name": "Yarmouk University FM",
+      "streamUrl": "https://yufm.yu.edu.jo/broadwave.mp3",
+      "logo": "logos/jo-yarmouk-university-fm.png",
+      "category": "OTHER",
+      "country": "JO",
+      "city": "JO",
+      "bitrate": 0
+    },
+    {
+      "id": "jo-nai-fm-101-5",
+      "name": "Nai FM 101.5",
+      "streamUrl": "https://naifm.radioca.st/;",
+      "logo": "logos/jo-nai-fm-101-5.png",
+      "category": "OTHER",
+      "country": "JO",
+      "city": "Al ‘A̅şimah",
+      "bitrate": 192
+    },
+    {
+      "id": "jo-rotana-radio-99-9-fm-jordan",
+      "name": "Rotana Radio 99.9 FM Jordan",
+      "streamUrl": "http://45.63.116.205:8000/stream",
+      "logo": "logos/jo-rotana-radio-99-9-fm-jordan.png",
+      "category": "POP",
+      "country": "JO",
+      "city": "Al ‘A̅şimah",
+      "bitrate": 0
+    },
+    {
+      "id": "jo-fyrozzzz",
+      "name": "Fyrozzzz",
+      "streamUrl": "https://stream.zeno.fm/k1o5gpvancntv",
+      "logo": "logos/jo-fyrozzzz.png",
+      "category": "CLASSICS",
+      "country": "JO",
+      "city": "JO",
+      "bitrate": 128
+    },
+    {
+      "id": "jo-radio-hala",
+      "name": "Radio Hala",
+      "streamUrl": "https://hala-alrayamedia.radioca.st/;",
+      "logo": "logos/jo-radio-hala.png",
+      "category": "NEWS",
+      "country": "JO",
+      "city": "Al ‘A̅şimah",
+      "bitrate": 160
+    },
+    {
+      "id": "jo-yaqeen-fm-103-7",
+      "name": "Yaqeen FM 103.7",
+      "streamUrl": "http://45.63.116.205:8000/stream4",
+      "logo": "logos/jo-yaqeen-fm-103-7.png",
+      "category": "QURAN",
+      "country": "JO",
+      "city": "Al ‘A̅şimah",
+      "bitrate": 0
+    },
+    {
+      "id": "jo-fusha-fm-102-9-jordan-academy",
+      "name": "Fusha FM 102.9 - Jordan Academy of Arabic",
+      "streamUrl": "https://eu9.fastcast4u.com/proxy/arabicla?mp=/1",
+      "logo": "logos/jo-fusha-fm-102-9-jordan-academy.png",
+      "category": "NEWS",
+      "country": "JO",
+      "city": "Al ‘A̅şimah",
+      "bitrate": 32
+    },
+    {
+      "id": "jo-radio-fann-fm-104-2",
+      "name": "Radio Fann FM 104.2",
+      "streamUrl": "http://45.63.116.205:8000/stream2",
+      "logo": "logos/jo-radio-fann-fm-104-2.png",
+      "category": "MUSIC",
+      "country": "JO",
+      "city": "Al ‘A̅şimah",
+      "bitrate": 0
+    },
+    {
+      "id": "lb-voice-of-lebanon-sawtlebnan-ra",
+      "name": "Voice of Lebanon (Sawtlebnan) Radio",
+      "streamUrl": "https://l3.itworkscdn.net/itwaudio/9054/stream",
+      "logo": "logos/lb-voice-of-lebanon-sawtlebnan-ra.png",
+      "category": "NEWS",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 128
+    },
+    {
+      "id": "lb-radio-liban-libre",
+      "name": "Radio Liban Libre",
+      "streamUrl": "https://edge.mixlr.com/channel/qtqeb",
+      "logo": "logos/lb-radio-liban-libre.png",
+      "category": "NEWS",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 0
+    },
+    {
+      "id": "lb-91-7fm-al-nour-radio-91-9-92-2",
+      "name": "91.7FM Al Nour Radio - 91.9 / 92.2 إذاعة النور :: رائدة الصوت والكلمة :: بيروت - لبنان",
+      "streamUrl": "http://audiostreaming.itworkscdn.com:9066/",
+      "logo": "logos/lb-91-7fm-al-nour-radio-91-9-92-2.png",
+      "category": "OTHER",
+      "country": "LB",
+      "city": "Bayrūt",
+      "bitrate": 128
+    },
+    {
+      "id": "lb-lbi-radio",
+      "name": "lbi Radio",
+      "streamUrl": "http://andromeda.shoutca.st:8192/;stream.mp3",
+      "logo": "logos/lb-lbi-radio.png",
+      "category": "POP",
+      "country": "LB",
+      "city": "Bayrūt",
+      "bitrate": 128
+    },
+    {
+      "id": "lb-radio-delta-lebanon",
+      "name": "Radio Delta Lebanon",
+      "streamUrl": "http://radiodelta.fm/live",
+      "logo": "logos/lb-radio-delta-lebanon.png",
+      "category": "OTHER",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 128
+    },
+    {
+      "id": "lb-beirut-nights",
+      "name": "Beirut Nights",
+      "streamUrl": "https://byblosnights.com:8443/relay",
+      "logo": "logos/lb-beirut-nights.png",
+      "category": "POP",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 256
+    },
+    {
+      "id": "lb-fame-fm-lebanon",
+      "name": "Fame FM Lebanon",
+      "streamUrl": "https://l3.itworkscdn.net/itwaudio/9044/stream",
+      "logo": "logos/lb-fame-fm-lebanon.png",
+      "category": "OTHER",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 128
+    },
+    {
+      "id": "lb-beirut-nights-radio-aac",
+      "name": "Beirut Nights Radio (AAC)",
+      "streamUrl": "http://byblosnights.com:6190/",
+      "logo": "logos/lb-beirut-nights-radio-aac.png",
+      "category": "POP",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 256
+    },
+    {
+      "id": "lb-c81f9b9d",
+      "name": "صوت كل لبنان",
+      "streamUrl": "https://audio.osina.cloud:9323/stream",
+      "logo": "logos/lb-c81f9b9d.png",
+      "category": "OTHER",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 128
+    },
+    {
+      "id": "lb-virgin-radio-lebanon-stars",
+      "name": "Virgin Radio Lebanon Stars",
+      "streamUrl": "https://stream.zeno.fm/h66yxnapga0uv",
+      "logo": "logos/lb-virgin-radio-lebanon-stars.png",
+      "category": "OTHER",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 128
+    },
+    {
+      "id": "lb-virgin-radio-lebanon",
+      "name": "Virgin Radio Lebanon",
+      "streamUrl": "https://stream.zeno.fm/dwxw3p9vea0uv",
+      "logo": "logos/lb-virgin-radio-lebanon.png",
+      "category": "OTHER",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 128
+    },
+    {
+      "id": "lb-radio-maria-arabic",
+      "name": "radio maria arabic",
+      "streamUrl": "http://dreamsiteradiocp4.com:8014/stream",
+      "logo": "logos/lb-radio-maria-arabic.png",
+      "category": "OTHER",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 64
+    },
+    {
+      "id": "lb-nidaa-fm",
+      "name": "Nidaa FM",
+      "streamUrl": "http://nidaa.fm:8811/stream.mp3",
+      "logo": "logos/lb-nidaa-fm.png",
+      "category": "CLASSICS",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 192
+    },
+    {
+      "id": "lb-23e95af3",
+      "name": "صوت الغد استراليا",
+      "streamUrl": "http://s4.voscast.com:7648/;stream.mp3",
+      "logo": "logos/lb-23e95af3.png",
+      "category": "OTHER",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 80
+    },
+    {
+      "id": "lb-light-fm-90-5-90-7-beirut",
+      "name": "Light FM 90.5 & 90.7 Beirut",
+      "streamUrl": "http://25703.live.streamtheworld.com/LIGHTFMAAC_SC",
+      "logo": "logos/lb-light-fm-90-5-90-7-beirut.png",
+      "category": "POP",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 48
+    },
+    {
+      "id": "lb-byblos-radio",
+      "name": "Byblos Radio",
+      "streamUrl": "http://byblosnights.com:8000/byblosaac",
+      "logo": "logos/lb-byblos-radio.png",
+      "category": "MUSIC",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 64
+    },
+    {
+      "id": "lb-sawt-el-mada",
+      "name": "Sawt El Mada",
+      "streamUrl": "http://audiostreaming.itworkscdn.com:9018/stream",
+      "logo": "logos/lb-sawt-el-mada.png",
+      "category": "OTHER",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 128
+    },
+    {
+      "id": "lb-adeem",
+      "name": "Adeem",
+      "streamUrl": "https://usa19.fastcast4u.com/adeem",
+      "logo": "logos/lb-adeem.png",
+      "category": "OTHER",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 128
+    },
+    {
+      "id": "lb-9d0a037b",
+      "name": "فيروز",
+      "streamUrl": "https://stream.zeno.fm/9vrahqqfuuhvv",
+      "logo": "logos/lb-9d0a037b.png",
+      "category": "CLASSICS",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 128
+    },
+    {
+      "id": "lb-byblos-radio-aac",
+      "name": "Byblos Radio (AAC)",
+      "streamUrl": "http://byblosnights.com:8360/",
+      "logo": "logos/lb-byblos-radio-aac.png",
+      "category": "POP",
+      "country": "LB",
+      "city": "LB",
+      "bitrate": 256
+    },
+    {
+      "id": "iq-sumerfm-iraq",
+      "name": "SumerFm Iraq",
+      "streamUrl": "https://l3.itworkscdn.net/itwaudio/9012/stream",
+      "logo": "logos/iq-sumerfm-iraq.png",
+      "category": "MUSIC",
+      "country": "IQ",
+      "city": "Baghdād",
+      "bitrate": 128
+    },
+    {
+      "id": "iq-al-bilad-radio-yaqoubi",
+      "name": "Al-bilad Radio/Yaqoubi",
+      "streamUrl": "https://streamer.radio.co/sb38bf6e66/listen",
+      "logo": "logos/iq-al-bilad-radio-yaqoubi.png",
+      "category": "QURAN",
+      "country": "IQ",
+      "city": "Baghdād",
+      "bitrate": 64
+    },
+    {
+      "id": "iq-darusalam-radio",
+      "name": "Darusalam Radio",
+      "streamUrl": "https://streams.radio.co/s0975ec186/listen",
+      "logo": "logos/iq-darusalam-radio.png",
+      "category": "QURAN",
+      "country": "IQ",
+      "city": "Baghdād",
+      "bitrate": 128
+    },
+    {
+      "id": "iq-alseraj-radio-islam",
+      "name": "Alseraj Radio Islam",
+      "streamUrl": "https://eu4.fastcast4u.com/proxy/aabdul00?mp=/1",
+      "logo": "logos/iq-alseraj-radio-islam.png",
+      "category": "QURAN",
+      "country": "IQ",
+      "city": "Karbalā’",
+      "bitrate": 128
+    },
+    {
+      "id": "iq-al-rasheed-fm",
+      "name": "Al rasheed fm",
+      "streamUrl": "https://streaming.shoutcast.com/alrasheed-fm?1719771692024",
+      "logo": "logos/iq-al-rasheed-fm.png",
+      "category": "OTHER",
+      "country": "IQ",
+      "city": "IQ",
+      "bitrate": 320
+    },
+    {
+      "id": "iq-kurdistan-24",
+      "name": "Kurdistan 24",
+      "streamUrl": "https://audio-edge-3mayu.fra.h.radiomast.io/04b1ce4c-24f2-4172-b756-065832ef78bf",
+      "logo": "logos/iq-kurdistan-24.png",
+      "category": "NEWS",
+      "country": "IQ",
+      "city": "IQ",
+      "bitrate": 128
+    },
+    {
+      "id": "iq-ankawa",
+      "name": "Ankawa",
+      "streamUrl": "http://178.32.146.187/proxy/radioankawa?mp=/1/",
+      "logo": "logos/iq-ankawa.png",
+      "category": "OTHER",
+      "country": "IQ",
+      "city": "IQ",
+      "bitrate": 128
+    },
+    {
+      "id": "iq-turkmen-fm",
+      "name": "Turkmen FM تركمان إف إم",
+      "streamUrl": "https://radyo1.radyo-dinle.tc/8284/stream;",
+      "logo": "logos/iq-turkmen-fm.png",
+      "category": "NEWS",
+      "country": "IQ",
+      "city": "IQ",
+      "bitrate": 128
+    },
+    {
+      "id": "iq-radio-shanasheel",
+      "name": "Radio Shanasheel",
+      "streamUrl": "https://stream-152.zeno.fm/a33ka0d94p8uv",
+      "logo": "logos/iq-radio-shanasheel.png",
+      "category": "OTHER",
+      "country": "IQ",
+      "city": "IQ",
+      "bitrate": 128
+    },
+    {
+      "id": "iq-2a2478ff",
+      "name": "FM المستقبل",
+      "streamUrl": "https://edge.mixlr.com/channel/vnvcj",
+      "logo": "logos/iq-2a2478ff.png",
+      "category": "OTHER",
+      "country": "IQ",
+      "city": "IQ",
+      "bitrate": 0
+    },
+    {
+      "id": "iq-shafaq-radio",
+      "name": "Shafaq radio",
+      "streamUrl": "https://radio.shafaq.com/radio",
+      "logo": "logos/iq-shafaq-radio.png",
+      "category": "OTHER",
+      "country": "IQ",
+      "city": "IQ",
+      "bitrate": 128
+    },
+    {
+      "id": "iq-radyo-irvan-perwer",
+      "name": "Radyo Şirvan Perwer",
+      "streamUrl": "https://stream-156.zeno.fm/x0xhw6c6g2zuv?zs=AfL9IRdsQ_qHIebZBo-9GA",
+      "logo": "logos/iq-radyo-irvan-perwer.png",
+      "category": "MUSIC",
+      "country": "IQ",
+      "city": "IQ",
+      "bitrate": 128
+    },
+    {
+      "id": "iq-radio-ashur",
+      "name": "Radio Ashur راديو أشور ܦܪܵܣ ܩܵܠܵܐ ܕܐܵܫܘܿܪ",
+      "streamUrl": "https://eu7.fastcast4u.com/proxy/radioashur?mp=/1",
+      "logo": "logos/iq-radio-ashur.png",
+      "category": "OTHER",
+      "country": "IQ",
+      "city": "IQ",
+      "bitrate": 128
+    },
+    {
+      "id": "iq-speda-radio",
+      "name": "speda radio",
+      "streamUrl": "https://radio.host247.net/spedafm",
+      "logo": "logos/iq-speda-radio.png",
+      "category": "NEWS",
+      "country": "IQ",
+      "city": "IQ",
+      "bitrate": 0
+    },
+    {
+      "id": "iq-kanal-8",
+      "name": "kanal 8",
+      "streamUrl": "https://live.channel8.com/Channel8-Kurdish/tracks-a1/index.fmp4.m3u8",
+      "logo": "logos/iq-kanal-8.png",
+      "category": "OTHER",
+      "country": "IQ",
+      "city": "IQ",
+      "bitrate": 0
+    },
+    {
+      "id": "iq-ahmet-kaya-anne-bul-beni-anne",
+      "name": "Ahmet Kaya - Anne Bul Beni Anne",
+      "streamUrl": "https://stream.zeno.fm/mk6qxx8hpm0uv",
+      "logo": "logos/iq-ahmet-kaya-anne-bul-beni-anne.png",
+      "category": "OTHER",
+      "country": "IQ",
+      "city": "IQ",
+      "bitrate": 128
+    },
+    {
+      "id": "iq-dengi-kurdsat",
+      "name": "Dengi Kurdsat",
+      "streamUrl": "http://uk3.internet-radio.com:8011/listen.pls&title=Dengi%20Kurdsat&website=http://www.shoutcast.com",
+      "logo": "logos/iq-dengi-kurdsat.png",
+      "category": "CULTURE",
+      "country": "IQ",
+      "city": "As Sulaymānīyah",
+      "bitrate": 128
+    },
+    {
+      "id": "iq-hawa-dijlah-radio",
+      "name": "Hawa Dijlah Radio",
+      "streamUrl": "https://listen.radioking.com/radio/96766/stream/136030",
+      "logo": "logos/iq-hawa-dijlah-radio.png",
+      "category": "OTHER",
+      "country": "IQ",
+      "city": "IQ",
+      "bitrate": 192
+    },
+    {
+      "id": "kw-quran-radio-abdulbasit-abdulsa",
+      "name": "Quran Radio راديو القرآن - Abdulbasit Abdulsamad - عبدالباسط عبدالصمد",
+      "streamUrl": "https://radio.mp3islam.com/listen/abdulbasit/radio.mp3",
+      "logo": "logos/kw-quran-radio-abdulbasit-abdulsa.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "Al ‘Āşimah",
+      "bitrate": 64
+    },
+    {
+      "id": "kw-quran-radio-abdulrahman-alsuda",
+      "name": "Quran Radio راديو القرآن - Abdulrahman Alsudais - عبدالرحمن السديس",
+      "streamUrl": "https://radio.mp3islam.com/listen/sudais/radio.mp3",
+      "logo": "logos/kw-quran-radio-abdulrahman-alsuda.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "Al ‘Āşimah",
+      "bitrate": 64
+    },
+    {
+      "id": "kw-quran-radio-saud-al-shuraim",
+      "name": "Quran Radio راديو القرآن - Saud Al-Shuraim سعود الشريم",
+      "streamUrl": "https://radio.mp3islam.com/listen/alshuraim/radio.mp3",
+      "logo": "logos/kw-quran-radio-saud-al-shuraim.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "Al ‘Āşimah",
+      "bitrate": 64
+    },
+    {
+      "id": "kw-quran-radio-muhammad-al-minsha",
+      "name": "Quran Radio راديو القرآن - Muhammad Al-Minshawi محمد صديق المنشاوي",
+      "streamUrl": "https://radio.mp3islam.com/listen/minshawi/radio.mp3",
+      "logo": "logos/kw-quran-radio-muhammad-al-minsha.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "Al ‘Āşimah",
+      "bitrate": 64
+    },
+    {
+      "id": "kw-quran-radio-yasser-aldosari",
+      "name": "Quran Radio راديو القرآن - Yasser AlDosari - ياسر الدوسري",
+      "streamUrl": "https://radio.mp3islam.com/listen/yaser/radio.mp3",
+      "logo": "logos/kw-quran-radio-yasser-aldosari.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "Al ‘Āşimah",
+      "bitrate": 64
+    },
+    {
+      "id": "kw-quran-radio-ali-alhuthaifi",
+      "name": "Quran Radio راديو القرآن - Ali Alhuthaifi - علي الحذيفي",
+      "streamUrl": "https://radio.mp3islam.com/listen/alhuthaifi/radio.mp3",
+      "logo": "logos/kw-quran-radio-ali-alhuthaifi.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "Al ‘Āşimah",
+      "bitrate": 64
+    },
+    {
+      "id": "kw-quran-radio-mishary-alafasy",
+      "name": "Quran Radio راديو القرآن - Mishary Alafasy - مشاري العفاسي",
+      "streamUrl": "https://radio.mp3islam.com/listen/mishary/radio.mp3",
+      "logo": "logos/kw-quran-radio-mishary-alafasy.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "Al ‘Āşimah",
+      "bitrate": 64
+    },
+    {
+      "id": "kw-quran-radio-kuwait",
+      "name": "Quran Radio راديو القرآن - Kuwait الكويت",
+      "streamUrl": "https://radio.mp3islam.com/listen/quran_radio/radio.mp3",
+      "logo": "logos/kw-quran-radio-kuwait.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "Al ‘Āşimah",
+      "bitrate": 64
+    },
+    {
+      "id": "kw-quran-radio-maher-al-mueaqly",
+      "name": "Quran Radio راديو القرآن - Maher Al Mueaqly - ماهر المعيقلي",
+      "streamUrl": "https://radio.mp3islam.com/listen/maher/radio.mp3",
+      "logo": "logos/kw-quran-radio-maher-al-mueaqly.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "Al ‘Āşimah",
+      "bitrate": 64
+    },
+    {
+      "id": "kw-kuwait-general-radio",
+      "name": "Kuwait General Radio",
+      "streamUrl": "https://kwtkrdota.cdn.mangomolo.com/k1rdo/k1rdo.stream_aac/chunklist.m3u8",
+      "logo": "logos/kw-kuwait-general-radio.png",
+      "category": "OTHER",
+      "country": "KW",
+      "city": "KW",
+      "bitrate": 0
+    },
+    {
+      "id": "kw-islamina",
+      "name": "islamina",
+      "streamUrl": "https://islamina.com/radio.mp3",
+      "logo": "logos/kw-islamina.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "KW",
+      "bitrate": 0
+    },
+    {
+      "id": "kw-quran-recitation-by-sheikh-sa",
+      "name": "Quran Recitation by Sheikh Sa`d Al-Ghamidi",
+      "streamUrl": "https://serverkw.quran-uni.com:8026/;",
+      "logo": "logos/kw-quran-recitation-by-sheikh-sa.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "KW",
+      "bitrate": 128
+    },
+    {
+      "id": "kw-translation-of-the-quran-in-ta",
+      "name": "Translation of the Quran in Tamazight",
+      "streamUrl": "https://serverkw.quran-uni.com:8032/;",
+      "logo": "logos/kw-translation-of-the-quran-in-ta.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "KW",
+      "bitrate": 128
+    },
+    {
+      "id": "kw-quran-recitation-by-sheikh-abd",
+      "name": "Quran Recitation by Sheikh Abdul Basit Abdul Samad",
+      "streamUrl": "https://serverkw.quran-uni.com:8004/;",
+      "logo": "logos/kw-quran-recitation-by-sheikh-abd.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "KW",
+      "bitrate": 128
+    },
+    {
+      "id": "kw-quran-recitation-by-muhammad-s",
+      "name": "Quran Recitation by Muhammad Siddiq AL-Minshawi (Al-Mushaf Al-Mujawwad)",
+      "streamUrl": "https://serverkw.quran-uni.com:8230/;",
+      "logo": "logos/kw-quran-recitation-by-muhammad-s.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "KW",
+      "bitrate": 128
+    },
+    {
+      "id": "kw-maher-muaiqly",
+      "name": "Maher Muaiqly",
+      "streamUrl": "https://serverkw.quran-uni.com:8014/;",
+      "logo": "logos/kw-maher-muaiqly.png",
+      "category": "QURAN",
+      "country": "KW",
+      "city": "KW",
+      "bitrate": 128
+    },
+    {
+      "id": "qa-876248e7",
+      "name": "الجزيرة صوت",
+      "streamUrl": "https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/01.m3u8",
+      "logo": "logos/qa-876248e7.png",
+      "category": "NEWS",
+      "country": "QA",
+      "city": "QA",
+      "bitrate": 0
+    },
+    {
+      "id": "qa-e9741550",
+      "name": "قناة الجزيرة",
+      "streamUrl": "https://live-hls-web-aja.getaj.net/AJA/06.m3u8",
+      "logo": "logos/qa-e9741550.png",
+      "category": "OTHER",
+      "country": "QA",
+      "city": "QA",
+      "bitrate": 0
+    },
+    {
+      "id": "qa-al-araby",
+      "name": "Al araby",
+      "streamUrl": "https://l3.itworkscdn.net/alarabyradiolive/alarabyradio_audio/icecast.audio",
+      "logo": "logos/qa-al-araby.png",
+      "category": "NEWS",
+      "country": "QA",
+      "city": "Ad Dawḩah",
+      "bitrate": 56
+    },
+    {
+      "id": "qa-al-jazeera-english",
+      "name": "Al Jazeera - English",
+      "streamUrl": "https://live-hls-audio-web-aje.getaj.net/VOICE-AJE/01.m3u8",
+      "logo": "logos/qa-al-jazeera-english.png",
+      "category": "SPORTS",
+      "country": "QA",
+      "city": "QA",
+      "bitrate": 0
+    },
+    {
+      "id": "qa-al-jazeera-arabic",
+      "name": "Al Jazeera - Arabic",
+      "streamUrl": "http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8",
+      "logo": "logos/qa-al-jazeera-arabic.png",
+      "category": "NEWS",
+      "country": "QA",
+      "city": "QA",
+      "bitrate": 99
+    },
+    {
+      "id": "qa-aljazeera",
+      "name": "aljazeera",
+      "streamUrl": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
+      "logo": "logos/qa-aljazeera.png",
+      "category": "NEWS",
+      "country": "QA",
+      "city": "QA",
+      "bitrate": 6324
+    },
+    {
+      "id": "qa-qabayan-radio-94-3-fm-flac",
+      "name": "Qabayan Radio 94.3 FM (FLAC)",
+      "streamUrl": "https://c2.radioboss.fm:8478/live",
+      "logo": "logos/qa-qabayan-radio-94-3-fm-flac.png",
+      "category": "OTHER",
+      "country": "QA",
+      "city": "QA",
+      "bitrate": 128
+    },
+    {
+      "id": "qa-al-jazeera-arabic-2",
+      "name": "Al Jazeera Arabic",
+      "streamUrl": "https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8",
+      "logo": "logos/qa-al-jazeera-arabic-2.png",
+      "category": "NEWS",
+      "country": "QA",
+      "city": "QA",
+      "bitrate": 99
+    },
+    {
+      "id": "qa-al-jazeera-english-audio",
+      "name": "Al Jazeera English (Audio)",
+      "streamUrl": "https://live-hls-web-aje-gcp.thehlive.com/VOICE-AJE/index.m3u8",
+      "logo": "logos/qa-al-jazeera-english-audio.png",
+      "category": "NEWS",
+      "country": "QA",
+      "city": "Ad Dawḩah",
+      "bitrate": 99
+    },
+    {
+      "id": "qa-al-jazeera-video",
+      "name": "Al Jazeera Video",
+      "streamUrl": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8",
+      "logo": "logos/qa-al-jazeera-video.png",
+      "category": "NEWS",
+      "country": "QA",
+      "city": "Ad Dawḩah",
+      "bitrate": 6128
+    },
+    {
+      "id": "qa-al-jazeera-english-live",
+      "name": "Al Jazeera English (Live)",
+      "streamUrl": "https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8",
+      "logo": "logos/qa-al-jazeera-english-live.png",
+      "category": "NEWS",
+      "country": "QA",
+      "city": "Ad Dawḩah",
+      "bitrate": 6324
+    },
+    {
+      "id": "qa-qatar-radio",
+      "name": "Qatar Radio",
+      "streamUrl": "https://live.kwikmotion.com/qmcqatarradiolive/qatarradio/playlist.m3u8",
+      "logo": "logos/qa-qatar-radio.png",
+      "category": "NEWS",
+      "country": "QA",
+      "city": "Ad Dawḩah",
+      "bitrate": 128
+    },
+    {
+      "id": "qa-radio-olive-106-3-fm",
+      "name": "Radio Olive 106.3 FM",
+      "streamUrl": "https://osrnstream.olivesuno.com/olive1063.mp3",
+      "logo": "logos/qa-radio-olive-106-3-fm.png",
+      "category": "OTHER",
+      "country": "QA",
+      "city": "QA",
+      "bitrate": 128
+    },
+    {
+      "id": "qa-qbs-radio-97-5",
+      "name": "QBS Radio 97.5",
+      "streamUrl": "https://live.kwikmotion.com/qmcqbsradiolive/qbsradio/playlist.m3u8",
+      "logo": "logos/qa-qbs-radio-97-5.png",
+      "category": "NEWS",
+      "country": "QA",
+      "city": "Ad Dawḩah",
+      "bitrate": 128
+    },
+    {
+      "id": "bh-afn-360-bahrain",
+      "name": "AFN 360 Bahrain",
+      "streamUrl": "http://27823.live.streamtheworld.com/AFNE_BHN_SC",
+      "logo": "logos/bh-afn-360-bahrain.png",
+      "category": "MUSIC",
+      "country": "BH",
+      "city": "BH",
+      "bitrate": 96
+    },
+    {
+      "id": "bh-bahrain-fm-93-3",
+      "name": "Bahrain FM 93.3",
+      "streamUrl": "https://5c7b683162943.streamlock.net/live/ngrp:radio-93-3_all/playlist.m3u8",
+      "logo": "logos/bh-bahrain-fm-93-3.png",
+      "category": "MUSIC",
+      "country": "BH",
+      "city": "BH",
+      "bitrate": 1066
+    },
+    {
+      "id": "bh-beautiful-recitation",
+      "name": ".beautiful recitation",
+      "streamUrl": "https://qurango.net/radio/salma",
+      "logo": "logos/bh-beautiful-recitation.png",
+      "category": "QURAN",
+      "country": "BH",
+      "city": "BH",
+      "bitrate": 128
+    },
+    {
+      "id": "bh-traditional-radio-95-0",
+      "name": "Traditional Radio 95.0",
+      "streamUrl": "https://5c7b683162943.streamlock.net/live/ngrp:radio-95-0_all/chunklist_w1641860732_b981072.m3u8",
+      "logo": "logos/bh-traditional-radio-95-0.png",
+      "category": "MUSIC",
+      "country": "BH",
+      "city": "BH",
+      "bitrate": 0
+    },
+    {
+      "id": "bh-afn-go-bahrain",
+      "name": "AFN GO BAHRAIN",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_BHNAAC.aac",
+      "logo": "logos/bh-afn-go-bahrain.png",
+      "category": "MUSIC",
+      "country": "BH",
+      "city": "BH",
+      "bitrate": 32
+    },
+    {
+      "id": "bh-voice-of-ummah",
+      "name": "Voice of Ummah",
+      "streamUrl": "http://mediati.me/radio/8010/radio.mp3",
+      "logo": "logos/bh-voice-of-ummah.png",
+      "category": "NEWS",
+      "country": "BH",
+      "city": "BH",
+      "bitrate": 32
+    },
+    {
+      "id": "bh-live-fm",
+      "name": "Live FM",
+      "streamUrl": "https://stream.aiir.com/dbv0rxpwp6ytv",
+      "logo": "logos/bh-live-fm.png",
+      "category": "OTHER",
+      "country": "BH",
+      "city": "BH",
+      "bitrate": 320
+    },
+    {
+      "id": "bh-panorama-fm",
+      "name": "Panorama FM",
+      "streamUrl": "https://shls-panoramafm-prod-dub.shahid.net/out/v1/66262e420d824475aaae794dc2d69f14/index.m3u8",
+      "logo": "logos/bh-panorama-fm.png",
+      "category": "OTHER",
+      "country": "BH",
+      "city": "BH",
+      "bitrate": 348
+    },
+    {
+      "id": "bh-ccc",
+      "name": "ccc",
+      "streamUrl": "https://m-aac.cbs.co.kr/mweb_cbs939/_definst_/cbs939.stream/playlist.m3u8",
+      "logo": "logos/bh-ccc.png",
+      "category": "OTHER",
+      "country": "BH",
+      "city": "BH",
+      "bitrate": 97
+    },
+    {
+      "id": "bh-bahrain-106-1-fm",
+      "name": "Bahrain 106.1 FM",
+      "streamUrl": "https://5c7b683162943.streamlock.net/live/ngrp:radio-106-1_all/playlist.m3u8",
+      "logo": "logos/bh-bahrain-106-1-fm.png",
+      "category": "QURAN",
+      "country": "BH",
+      "city": "BH",
+      "bitrate": 1066
+    },
+    {
+      "id": "bh-radio-suno-87-6-fm-added-by-ha",
+      "name": "Radio Suno 87.6 FM ( Added By Hari Krishnan )",
+      "streamUrl": "https://osrnstream.olivesuno.com/suno876.mp3",
+      "logo": "logos/bh-radio-suno-87-6-fm-added-by-ha.png",
+      "category": "OTHER",
+      "country": "BH",
+      "city": "BH",
+      "bitrate": 128
+    },
+    {
+      "id": "bh-radio-bahrain-102-3-fm",
+      "name": "Radio Bahrain 102.3 FM",
+      "streamUrl": "https://5c7b683162943.streamlock.net/live/ngrp:radio-102-3_all/playlist.m3u8",
+      "logo": "logos/bh-radio-bahrain-102-3-fm.png",
+      "category": "MUSIC",
+      "country": "BH",
+      "city": "BH",
+      "bitrate": 280
+    },
+    {
+      "id": "om-quran-program-oman",
+      "name": "Quran Program Oman إذاعة-القرآن-الكريم",
+      "streamUrl": "https://partwota.cdn.mgmlcdn.com/quranrdoorg/quranrdo.stream_aac/chunklist.m3u8",
+      "logo": "logos/om-quran-program-oman.png",
+      "category": "QURAN",
+      "country": "OM",
+      "city": "OM",
+      "bitrate": 0
+    },
+    {
+      "id": "om-hala-fm",
+      "name": "Hala FM",
+      "streamUrl": "https://listen-halafm.sharp-stream.com/halafmlow.mp3",
+      "logo": "logos/om-hala-fm.png",
+      "category": "MUSIC",
+      "country": "OM",
+      "city": "Masqaţ",
+      "bitrate": 64
+    },
+    {
+      "id": "om-al-wisal",
+      "name": "Al Wisal",
+      "streamUrl": "http://uk7.internet-radio.com:8067/;",
+      "logo": "logos/om-al-wisal.png",
+      "category": "NEWS",
+      "country": "OM",
+      "city": "Masqaţ",
+      "bitrate": 64
+    },
+    {
+      "id": "om-90-4-fm",
+      "name": "90.4 FM الإذاعة-الإنجليزية",
+      "streamUrl": "https://partwota.cdn.mgmlcdn.com/omengrdoorg/omengrdo.stream_aac/chunklist.m3u8",
+      "logo": "logos/om-90-4-fm.png",
+      "category": "OTHER",
+      "country": "OM",
+      "city": "OM",
+      "bitrate": 0
+    },
+    {
+      "id": "om-merge-104-8",
+      "name": "Merge 104.8",
+      "streamUrl": "http://uk7.internet-radio.com:8040/",
+      "logo": "logos/om-merge-104-8.png",
+      "category": "OTHER",
+      "country": "OM",
+      "city": "OM",
+      "bitrate": 96
+    },
+    {
+      "id": "om-jazzwave-radio",
+      "name": "JazzWave Radio",
+      "streamUrl": "https://servidor19.brlogic.com:7126/live",
+      "logo": "logos/om-jazzwave-radio.png",
+      "category": "OTHER",
+      "country": "OM",
+      "city": "Masqaţ",
+      "bitrate": 192
+    },
+    {
+      "id": "om-virgin-radio-oman",
+      "name": "Virgin Radio (Oman)",
+      "streamUrl": "http://uk5.internet-radio.com:8115/stream",
+      "logo": "logos/om-virgin-radio-oman.png",
+      "category": "OTHER",
+      "country": "OM",
+      "city": "OM",
+      "bitrate": 128
+    },
+    {
+      "id": "om-hi-fm-oman",
+      "name": "Hi FM Oman",
+      "streamUrl": "http://listen-hifmtemp.sharp-stream.com/hifmmid.mp3",
+      "logo": "logos/om-hi-fm-oman.png",
+      "category": "POP",
+      "country": "OM",
+      "city": "Masqaţ",
+      "bitrate": 128
+    },
+    {
+      "id": "om-muscat-fm",
+      "name": "Muscat FM",
+      "streamUrl": "https://stream.aiir.com/r9fyk1khuywtv",
+      "logo": "logos/om-muscat-fm.png",
+      "category": "OTHER",
+      "country": "OM",
+      "city": "OM",
+      "bitrate": 128
+    },
+    {
+      "id": "om-spiritflow-sounds-radio",
+      "name": "SpiritFlow Sounds Radio",
+      "streamUrl": "https://radio.spiritflowsounds.com/listen/spiritflow-sounds-radio/radio.mp3?utm_source=chatgpt.com",
+      "logo": "logos/om-spiritflow-sounds-radio.png",
+      "category": "OTHER",
+      "country": "OM",
+      "city": "Masqaţ",
+      "bitrate": 0
+    },
+    {
+      "id": "om-shabiba-fm",
+      "name": "Shabiba FM",
+      "streamUrl": "https://stream.shabiba.fm:9010/shabiba",
+      "logo": "logos/om-shabiba-fm.png",
+      "category": "OTHER",
+      "country": "OM",
+      "city": "OM",
+      "bitrate": 40
+    },
+    {
+      "id": "om-so-radio-oman",
+      "name": "So Radio Oman",
+      "streamUrl": "https://listen-soradio.sharp-stream.com/soradio_high.mp3",
+      "logo": "logos/om-so-radio-oman.png",
+      "category": "OTHER",
+      "country": "OM",
+      "city": "OM",
+      "bitrate": 128
+    },
+    {
+      "id": "ps-quran-radio-station-nablus",
+      "name": "Quran Radio Station-Nablus",
+      "streamUrl": "http://www.quran-radio.org:8002/",
+      "logo": "logos/ps-quran-radio-station-nablus.png",
+      "category": "QURAN",
+      "country": "PS",
+      "city": "PS",
+      "bitrate": 48
+    },
+    {
+      "id": "ps-seba",
+      "name": "seba",
+      "streamUrl": "http://213.6.93.254:8000/sebafm",
+      "logo": "logos/ps-seba.png",
+      "category": "CLASSICS",
+      "country": "PS",
+      "city": "PS",
+      "bitrate": 128
+    },
+    {
+      "id": "ps-camp-radio",
+      "name": "CAMP Radio",
+      "streamUrl": "https://listen.camp:9000/campradio.ogg",
+      "logo": "logos/ps-camp-radio.png",
+      "category": "OTHER",
+      "country": "PS",
+      "city": "PS",
+      "bitrate": 0
+    },
+    {
+      "id": "ps-sawt-el-ghad-tarab",
+      "name": "Sawt El Ghad - Tarab",
+      "streamUrl": "https://sawtelghad.org:7007/;",
+      "logo": "logos/ps-sawt-el-ghad-tarab.png",
+      "category": "CLASSICS",
+      "country": "PS",
+      "city": "PS",
+      "bitrate": 128
+    },
+    {
+      "id": "ps-raya-fm",
+      "name": "Raya FM",
+      "streamUrl": "https://rstream.hadara.ps/proxy/raya/stream",
+      "logo": "logos/ps-raya-fm.png",
+      "category": "NEWS",
+      "country": "PS",
+      "city": "PS",
+      "bitrate": 128
+    },
+    {
+      "id": "ps-ajyal-palestine",
+      "name": "Ajyal - Palestine",
+      "streamUrl": "https://streamer.mada.ps:8208/ajyal",
+      "logo": "logos/ps-ajyal-palestine.png",
+      "category": "OTHER",
+      "country": "PS",
+      "city": "PS",
+      "bitrate": 128
+    },
+    {
+      "id": "ps-radio-alhara",
+      "name": "Radio alHara",
+      "streamUrl": "https://stream.radioalhara.net/ra",
+      "logo": "logos/ps-radio-alhara.png",
+      "category": "CULTURE",
+      "country": "PS",
+      "city": "Bethlehem",
+      "bitrate": 128
+    },
+    {
+      "id": "ps-gaza-radio-106-3-fm",
+      "name": "Gaza Radio 106.3 FM",
+      "streamUrl": "https://c2.radioboss.fm:8961/stream",
+      "logo": "logos/ps-gaza-radio-106-3-fm.png",
+      "category": "NEWS",
+      "country": "PS",
+      "city": "Gaza",
+      "bitrate": 128
+    },
+    {
+      "id": "ps-1325b7de",
+      "name": "إذاعة القرآن الكريم",
+      "streamUrl": "https://live.atyaf.co/listen/shabab/stream",
+      "logo": "logos/ps-1325b7de.png",
+      "category": "QURAN",
+      "country": "PS",
+      "city": "PS",
+      "bitrate": 128
+    },
+    {
+      "id": "sy-sham-fm",
+      "name": "sham fm",
+      "streamUrl": "http://66.248.205.220:8400/stream",
+      "logo": "logos/sy-sham-fm.png",
+      "category": "OTHER",
+      "country": "SY",
+      "city": "SY",
+      "bitrate": 128
+    },
+    {
+      "id": "sy-cd68938d",
+      "name": "قديم FM",
+      "streamUrl": "http://usa6.fastcast4u.com:5109/live",
+      "logo": "logos/sy-cd68938d.png",
+      "category": "CLASSICS",
+      "country": "SY",
+      "city": "SY",
+      "bitrate": 96
+    },
+    {
+      "id": "sy-arta-radio",
+      "name": "Arta Radio",
+      "streamUrl": "http://edge.mixlr.com/channel/qtgru",
+      "logo": "logos/sy-arta-radio.png",
+      "category": "OTHER",
+      "country": "SY",
+      "city": "Dimashq",
+      "bitrate": 0
+    },
+    {
+      "id": "sy-asima-online-radio",
+      "name": "Asima Online Radio",
+      "streamUrl": "http://asima.out.airtime.pro:8000/asima_a",
+      "logo": "logos/sy-asima-online-radio.png",
+      "category": "OTHER",
+      "country": "SY",
+      "city": "SY",
+      "bitrate": 128
+    },
+    {
+      "id": "sy-syria-tv",
+      "name": "Syria TV - راديو تلفزيون سوريا",
+      "streamUrl": "https://stream2.syria.fm/syriatv1live/syriatv_audio/icecast.audio",
+      "logo": "logos/sy-syria-tv.png",
+      "category": "OTHER",
+      "country": "SY",
+      "city": "SY",
+      "bitrate": 56
+    },
+    {
+      "id": "sy-emaar-fm-radio",
+      "name": "Emaar FM Radio",
+      "streamUrl": "https://stream-149.zeno.fm/4luag56o066uv",
+      "logo": "logos/sy-emaar-fm-radio.png",
+      "category": "OTHER",
+      "country": "SY",
+      "city": "SY",
+      "bitrate": 128
+    },
+    {
+      "id": "sy-radio-nasaem",
+      "name": "Radio Nasaem راديو نسائم",
+      "streamUrl": "https://stream.zeno.fm/u1wbm3k7gxquv",
+      "logo": "logos/sy-radio-nasaem.png",
+      "category": "OTHER",
+      "country": "SY",
+      "city": "SY",
+      "bitrate": 96
+    },
+    {
+      "id": "sy-nasaem-syria-radio-breezes-syr",
+      "name": "Nasaem Syria Radio | Breezes Syria",
+      "streamUrl": "https://stream-69.zeno.fm/u1wbm3k7gxquv",
+      "logo": "logos/sy-nasaem-syria-radio-breezes-syr.png",
+      "category": "OTHER",
+      "country": "SY",
+      "city": "SY",
+      "bitrate": 96
+    },
+    {
+      "id": "sy-tayf-fm",
+      "name": "Tayf Fm - راديو طيف - صدى السوريين",
+      "streamUrl": "https://stream.zeno.fm/xbohf8qf5uauv",
+      "logo": "logos/sy-tayf-fm.png",
+      "category": "OTHER",
+      "country": "SY",
+      "city": "SY",
+      "bitrate": 128
+    },
+    {
+      "id": "sy-althania-tv",
+      "name": "Althania TV",
+      "streamUrl": "https://live.kwikmotion.com/syriatvlive/syriatv_audio/playlist.m3u8",
+      "logo": "logos/sy-althania-tv.png",
+      "category": "OTHER",
+      "country": "SY",
+      "city": "SY",
+      "bitrate": 128
+    },
+    {
+      "id": "sy-denge-cudi",
+      "name": "denge cudi",
+      "streamUrl": "https://denge-cudi.stream.laut.fm/denge-cudi?pl=m3u",
+      "logo": "logos/sy-denge-cudi.png",
+      "category": "OTHER",
+      "country": "SY",
+      "city": "SY",
+      "bitrate": 128
+    },
+    {
+      "id": "sy-rayan-fm",
+      "name": "Rayan FM",
+      "streamUrl": "https://broadcast.shoutstream.co.uk:8078/stream",
+      "logo": "logos/sy-rayan-fm.png",
+      "category": "OTHER",
+      "country": "SY",
+      "city": "SY",
+      "bitrate": 128
+    },
+    {
+      "id": "ye-sana-a-radio",
+      "name": "Sana’a Radio راديو صنعاء",
+      "streamUrl": "https://dc5.serverse.com/proxy/pbmhbvxs/stream",
+      "logo": "logos/ye-sana-a-radio.png",
+      "category": "OTHER",
+      "country": "YE",
+      "city": "YE",
+      "bitrate": 96
+    },
+    {
+      "id": "ye-noor-al-eman",
+      "name": "Noor Al-Eman",
+      "streamUrl": "http://edge.mixlr.com/channel/boaht",
+      "logo": "logos/ye-noor-al-eman.png",
+      "category": "OTHER",
+      "country": "YE",
+      "city": "YE",
+      "bitrate": 0
+    },
+    {
+      "id": "ye-83fa3386",
+      "name": "اذاعة الحادي والعشرين من سبتمبر",
+      "streamUrl": "http://procyon.shoutca.st:8488/index",
+      "logo": "logos/ye-83fa3386.png",
+      "category": "OTHER",
+      "country": "YE",
+      "city": "YE",
+      "bitrate": 96
+    },
+    {
+      "id": "ye-sam-fm",
+      "name": "Sam FM",
+      "streamUrl": "http://edge.mixlr.com/channel/kijwr",
+      "logo": "logos/ye-sam-fm.png",
+      "category": "OTHER",
+      "country": "YE",
+      "city": "YE",
+      "bitrate": 0
+    },
+    {
+      "id": "ye-afaq-fm",
+      "name": "Afaq FM راديو آفاق",
+      "streamUrl": "http://edge.mixlr.com/channel/rumps",
+      "logo": "logos/ye-afaq-fm.png",
+      "category": "OTHER",
+      "country": "YE",
+      "city": "YE",
+      "bitrate": 0
+    },
+    {
+      "id": "ye-radio-lana-fm",
+      "name": "Radio Lana FM",
+      "streamUrl": "http://node-24.zeno.fm/542gubz258quv",
+      "logo": "logos/ye-radio-lana-fm.png",
+      "category": "OTHER",
+      "country": "YE",
+      "city": "YE",
+      "bitrate": 128
+    },
+    {
+      "id": "ye-e3eb8747",
+      "name": "صوت المقاومة",
+      "streamUrl": "https://node-23.zeno.fm/b67qheuk54zuv",
+      "logo": "logos/ye-e3eb8747.png",
+      "category": "NEWS",
+      "country": "YE",
+      "city": "YE",
+      "bitrate": 128
+    },
+    {
+      "id": "ye-huna-aden-fm",
+      "name": "Huna Aden FM",
+      "streamUrl": "https://c30.radioboss.fm:18267/stream",
+      "logo": "logos/ye-huna-aden-fm.png",
+      "category": "OTHER",
+      "country": "YE",
+      "city": "YE",
+      "bitrate": 128
+    },
+    {
+      "id": "ye-1508e6ee",
+      "name": "راديو الشيخ محمد المقرمي إذاعة (هندسة القلوب)",
+      "streamUrl": "https://s1.reliastream.com/proxy/almaqrami?mp=/stream",
+      "logo": "logos/ye-1508e6ee.png",
+      "category": "OTHER",
+      "country": "YE",
+      "city": "YE",
+      "bitrate": 96
+    },
+    {
+      "id": "ye-3f1cd0a1",
+      "name": "إذاعة ابن القيم السلفية",
+      "streamUrl": "https://c38.radioboss.fm:8323/stream",
+      "logo": "logos/ye-3f1cd0a1.png",
+      "category": "OTHER",
+      "country": "YE",
+      "city": "‘Adan",
+      "bitrate": 128
+    },
+    {
+      "id": "ly-libyana-hits-fm",
+      "name": "Libyana Hits FM",
+      "streamUrl": "http://proxima.shoutca.st:8946/stream",
+      "logo": "logos/ly-libyana-hits-fm.png",
+      "category": "POP",
+      "country": "LY",
+      "city": "LY",
+      "bitrate": 96
+    },
+    {
+      "id": "ly-radio-arts-tripoli",
+      "name": "راديو فنون طرابلس - Radio Arts Tripoli",
+      "streamUrl": "https://stream.zeno.fm/z9wfrdpmgg0uv",
+      "logo": "logos/ly-radio-arts-tripoli.png",
+      "category": "OTHER",
+      "country": "LY",
+      "city": "LY",
+      "bitrate": 128
+    },
+    {
+      "id": "ly-hala-sabratha",
+      "name": "Hala Sabratha",
+      "streamUrl": "http://stream.zeno.fm/1dy2395z3k8uv",
+      "logo": "logos/ly-hala-sabratha.png",
+      "category": "MUSIC",
+      "country": "LY",
+      "city": "Az Zāwiyah",
+      "bitrate": 128
+    },
+    {
+      "id": "ly-105-7-fm",
+      "name": "إذاعة نور الإيمان المسموعة 105.7 FM",
+      "streamUrl": "https://stream.zeno.fm/r6eprdta6nhvv",
+      "logo": "logos/ly-105-7-fm.png",
+      "category": "OTHER",
+      "country": "LY",
+      "city": "LY",
+      "bitrate": 128
+    },
+    {
+      "id": "ly-almunir-radio-tripoli",
+      "name": "Almunir Radio – Tripoli",
+      "streamUrl": "https://live.munir.ly/proxy/almunirtip/stream",
+      "logo": "logos/ly-almunir-radio-tripoli.png",
+      "category": "QURAN",
+      "country": "LY",
+      "city": "LY",
+      "bitrate": 128
+    },
+    {
+      "id": "ly-almunir-radio-benghazi",
+      "name": "Almunir Radio – Benghazi",
+      "streamUrl": "https://live.munir.ly/proxy/almunir/stream",
+      "logo": "logos/ly-almunir-radio-benghazi.png",
+      "category": "QURAN",
+      "country": "LY",
+      "city": "Banghāzī",
+      "bitrate": 128
+    },
+    {
+      "id": "sd-dabanga-radio",
+      "name": "Dabanga Radio",
+      "streamUrl": "https://stream.dabangasudan.org/",
+      "logo": "logos/sd-dabanga-radio.png",
+      "category": "OTHER",
+      "country": "SD",
+      "city": "SD",
+      "bitrate": 192
+    },
+    {
+      "id": "sd-dial-radio",
+      "name": "Dial Radio",
+      "streamUrl": "https://cast.dialradio.live/stream.aac",
+      "logo": "logos/sd-dial-radio.png",
+      "category": "OTHER",
+      "country": "SD",
+      "city": "SD",
+      "bitrate": 128
+    },
+    {
+      "id": "sd-hawa-al-sudan",
+      "name": "HAWA al Sudan",
+      "streamUrl": "https://stream.zeno.fm/mqctx1bfd8zuv",
+      "logo": "logos/sd-hawa-al-sudan.png",
+      "category": "OTHER",
+      "country": "SD",
+      "city": "SD",
+      "bitrate": 128
+    },
+    {
+      "id": "sd-c6a528e3",
+      "name": "۞ إذاعة القرآن ۞",
+      "streamUrl": "https://tijaniyyah.asuscomm.com:8000/stream/2/",
+      "logo": "logos/sd-c6a528e3.png",
+      "category": "QURAN",
+      "country": "SD",
+      "city": "SD",
+      "bitrate": 32
+    },
+    {
+      "id": "sd-99fbbe39",
+      "name": "ﷺ إذاعة المديح ﷺ",
+      "streamUrl": "https://tijaniyyah.asuscomm.com:8000/stream/3/",
+      "logo": "logos/sd-99fbbe39.png",
+      "category": "OTHER",
+      "country": "SD",
+      "city": "SD",
+      "bitrate": 32
+    },
+    {
+      "id": "sd-secret-of-future",
+      "name": "SECRET OF FUTURE",
+      "streamUrl": "https://panel.radiocast.net/listen/secret_of_future/radio.mp3",
+      "logo": "logos/sd-secret-of-future.png",
+      "category": "OTHER",
+      "country": "SD",
+      "city": "SD",
+      "bitrate": 128
+    },
+    {
+      "id": "sd-kosh-radio",
+      "name": "Kosh Radio اذاعة كوش",
+      "streamUrl": "https://stream-177.surfernetwork.com/72w4utpg2c9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3Mnc0dXRwZzJjOXV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJMTW9SN1BMSVJObXpfYVJ0MWFrZkl3IiwiaWF0IjoxNzk0OTQ5MjM0LCJleHAiOjE3OTQ5NDkyOTR9.jFsAWKG15ZKKHIyDKiX319dKC14uWqu1uuBjW8p6aQU",
+      "logo": "logos/sd-kosh-radio.png",
+      "category": "CULTURE",
+      "country": "SD",
+      "city": "River Nile",
+      "bitrate": 48
+    },
+    {
+      "id": "sd-f1165196",
+      "name": "❦ أهل الصفا ❦",
+      "streamUrl": "https://tijaniyyah.asuscomm.com:8000/stream/4/",
+      "logo": "logos/sd-f1165196.png",
+      "category": "OTHER",
+      "country": "SD",
+      "city": "SD",
+      "bitrate": 128
+    },
+    {
+      "id": "sd-hero-radio-sudan",
+      "name": "Hero Radio (Sudan)",
+      "streamUrl": "https://a2.asurahosting.com:6790/sudan.mp3",
+      "logo": "logos/sd-hero-radio-sudan.png",
+      "category": "OTHER",
+      "country": "SD",
+      "city": "SD",
+      "bitrate": 192
+    },
+    {
+      "id": "sd-radio-deeshak-sudan",
+      "name": "Radio DeeShaK!- Sudan",
+      "streamUrl": "https://s7.reliastream.com/proxy/osmmal01?mp=%2Fstream",
+      "logo": "logos/sd-radio-deeshak-sudan.png",
+      "category": "OTHER",
+      "country": "SD",
+      "city": "SD",
+      "bitrate": 128
+    },
+    {
+      "id": "mr-radio-mauritanie",
+      "name": "Radio Mauritanie",
+      "streamUrl": "https://ec6.yesstreaming.net:2760/stream",
+      "logo": "logos/mr-radio-mauritanie.png",
+      "category": "OTHER",
+      "country": "MR",
+      "city": "MR",
+      "bitrate": 64
+    },
+    {
+      "id": "so-idaacadda-subaxnimo-voa",
+      "name": "Idaacadda Subaxnimo VOA",
+      "streamUrl": "https://av.voanews.com/clips/VSO/2021/04/29/20210429-033000-VSO065-program_48k.mp3",
+      "logo": "logos/so-idaacadda-subaxnimo-voa.png",
+      "category": "NEWS",
+      "country": "SO",
+      "city": "SO",
+      "bitrate": 0
+    },
+    {
+      "id": "so-radio-baidoa-89-5-fm",
+      "name": "Radio Baidoa 89.5 FM",
+      "streamUrl": "https://stream-175.surfernetwork.com/yxsfn746kg8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5eHNmbjc0NmtnOHV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJQeWZaeGFwR1FWR0FDX0hxbFJLaWVRIiwiaWF0IjoxNzg4MTAyOTYwLCJleHAiOjE3ODgxMDMwMjB9._YM_xfAQTKIpG857boiVsWdUI1II_jUevptsGOnJXYY",
+      "logo": "logos/so-radio-baidoa-89-5-fm.png",
+      "category": "OTHER",
+      "country": "SO",
+      "city": "SO",
+      "bitrate": 128
+    },
+    {
+      "id": "so-darwiish-radio",
+      "name": "Darwiish Radio",
+      "streamUrl": "https://servidor36-5.brlogic.com:7128/live",
+      "logo": "logos/so-darwiish-radio.png",
+      "category": "NEWS",
+      "country": "SO",
+      "city": "Sool",
+      "bitrate": 96
+    },
+    {
+      "id": "km-radio-domoni-inter",
+      "name": "Radio Domoni Inter",
+      "streamUrl": "http://www.domoni-inter.org:8000/live",
+      "logo": "logos/km-radio-domoni-inter.png",
+      "category": "OTHER",
+      "country": "KM",
+      "city": "KM",
+      "bitrate": 96
+    },
+    {
+      "id": "km-radio-chifa",
+      "name": "Radio Chifa",
+      "streamUrl": "http://www.radiochifa.fr:8000/main",
+      "logo": "logos/km-radio-chifa.png",
+      "category": "QURAN",
+      "country": "KM",
+      "city": "KM",
+      "bitrate": 256
+    },
+    {
+      "id": "km-radio-oc-an-indien",
+      "name": "Radio Océan Indien",
+      "streamUrl": "https://stream.vestaradio.com/RadioMRV",
+      "logo": "logos/km-radio-oc-an-indien.png",
+      "category": "OTHER",
+      "country": "KM",
+      "city": "KM",
+      "bitrate": 128
+    }
+  ]
+}

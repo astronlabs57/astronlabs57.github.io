@@ -1,0 +1,2156 @@
+{
+  "version": 1,
+  "stations": [
+    {
+      "id": "los40",
+      "name": "LOS40",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_SC",
+      "genre": "Pop / Hits",
+      "description": "Todos los éxitos - Número 1 en música en España",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=los40.com&sz=128"
+    },
+    {
+      "id": "cadena-100",
+      "name": "Cadena 100",
+      "streamUrl": "https://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
+      "genre": "Pop / Variedad",
+      "description": "La mejor variedad musical",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cadena100.es&sz=128"
+    },
+    {
+      "id": "cadena-dial",
+      "name": "Cadena Dial",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_SC",
+      "genre": "Pop en español",
+      "description": "Lo mejor de nuestra música en español",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cadenadial.com&sz=128"
+    },
+    {
+      "id": "megastar-fm",
+      "name": "MegaStar FM",
+      "streamUrl": "http://flucast08-o-cloud.flumotion.com/cope/megastar.mp3",
+      "genre": "Pop / Top 40",
+      "description": "Solo temazos",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=megastar.fm&sz=128"
+    },
+    {
+      "id": "hit-fm",
+      "name": "Hit FM",
+      "streamUrl": "https://hitfm.kissfmradio.cires21.com/hitfm.mp3",
+      "genre": "Dance & Pop Hits",
+      "description": "El número 1 en hits internacionales",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=hitfm.es&sz=128"
+    },
+    {
+      "id": "chocolate-fm",
+      "name": "Chocolate FM",
+      "streamUrl": "http://streaming5.elitecomunicacion.es:8082/live.mp3",
+      "genre": "Pop / Dance Latino",
+      "description": "La radio más dulce y divertida de España",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=chocolatefm.com&sz=128"
+    },
+    {
+      "id": "chocolate-fm-hd",
+      "name": "Chocolate FM HD",
+      "streamUrl": "http://streaming5.elitecomunicacion.es:8030/live.mp3",
+      "genre": "Pop & Latin Hits",
+      "description": "Sonido en alta definición",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=chocolatefm.com&sz=128"
+    },
+    {
+      "id": "hitz-latino-fm",
+      "name": "Hitz Latino FM",
+      "streamUrl": "http://stream.zeno.fm/aq899a53rs8uv",
+      "genre": "Pop Latino & Hits",
+      "description": "Grandes éxitos del pop latino actual",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=zeno.fm&sz=128"
+    },
+    {
+      "id": "vaughan-radio",
+      "name": "Vaughan Radio",
+      "streamUrl": "http://vaughanradioweb.streaming-pro.com:8057/;streamdemo_mp3.nsv",
+      "genre": "Aprende Inglés / Pop",
+      "description": "La radio que te enseña inglés con música y humor",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=grupovaughan.com&sz=128"
+    },
+    {
+      "id": "radio-maria-espana",
+      "name": "Radio María España",
+      "streamUrl": "https://dreamsiteradiocp4.com/proxy/rmspain1?mp=/stream/1/",
+      "genre": "Espiritual & Cultural",
+      "description": "Una voz cristiana en tu hogar",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiomaria.es&sz=128"
+    },
+    {
+      "id": "happy-fm-es",
+      "name": "Happy FM Radio",
+      "streamUrl": "http://server6.20comunicacion.com:8040/",
+      "genre": "Pop / Juvenil",
+      "description": "La radio de la gente feliz",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=happyfm.es&sz=128"
+    },
+    {
+      "id": "los40-urban",
+      "name": "LOS40 Urban",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_URBAN_SC",
+      "genre": "Reggaeton / Trap / Urbano",
+      "description": "El ritmo de la calle - Éxitos urbanos y reggaeton",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=los40.com&sz=128"
+    },
+    {
+      "id": "caracol-radio",
+      "name": "Caracol Radio (Colombia)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIO_SC",
+      "genre": "Noticias & Opinión",
+      "description": "Más compañía - Cadena radial líder de Colombia",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=caracol.com.co&sz=128"
+    },
+    {
+      "id": "tropicana-colombia",
+      "name": "Tropicana (Colombia)",
+      "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/TR_CALI.mp3",
+      "genre": "Salsa / Vallenato / Tropical",
+      "description": "La más bacana - El sonido tropical de Colombia",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=tropicanafm.com&sz=128"
+    },
+    {
+      "id": "olimpica-stereo",
+      "name": "Olímpica Stereo (Colombia)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_BOGOTA_SC",
+      "genre": "Salsa / Cumbia / Vallenato",
+      "description": "¡Se metió! - La emisora tropical número 1 de Colombia",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=olimpicastereo.com.co&sz=128"
+    },
+    {
+      "id": "besame-colombia",
+      "name": "Bésame (Colombia)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_BOGOTA_SC",
+      "genre": "Baladas / Pop Romántico",
+      "description": "La radio apasionada - Música romántica en español",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=besame.fm&sz=128"
+    },
+    {
+      "id": "candela-estereo",
+      "name": "Candela Estéreo (Colombia)",
+      "streamUrl": "http://24483.live.streamtheworld.com/CANDELAESTEREO_SC",
+      "genre": "Pop Latino / Tropical",
+      "description": "Solo éxitos - La reina de la música latina en Bogotá",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=candelaestereo.com&sz=128"
+    },
+    {
+      "id": "la-kalle-colombia",
+      "name": "La Kalle (Colombia)",
+      "streamUrl": "http://24363.live.streamtheworld.com/LA_KALLE_SC",
+      "genre": "Popular / Regional & Urbana",
+      "description": "La mandamás - Música popular, ranchera y urbana",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=lakalle.bluradio.com&sz=128"
+    },
+    {
+      "id": "blu-radio",
+      "name": "Blu Radio (Colombia)",
+      "streamUrl": "http://26513.live.streamtheworld.com/BLURADIO_SC",
+      "genre": "Noticias & Cultura",
+      "description": "La nueva alternativa de la radio hablada colombiana",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=bluradio.com&sz=128"
+    },
+    {
+      "id": "vibra-colombia",
+      "name": "Vibra FM (Colombia)",
+      "streamUrl": "http://27583.live.streamtheworld.com/VIBRAAAC_SC",
+      "genre": "Pop Latino / Baladas",
+      "description": "Tu corazón no se equivoca - Lo mejor del pop en español",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=vibra.fm&sz=128"
+    },
+    {
+      "id": "vallenato-123",
+      "name": "123 Vallenato (Colombia)",
+      "streamUrl": "http://radiolatina.info:7087/;",
+      "genre": "Puro Vallenato",
+      "description": "Puro sentimiento y acordeón 24 horas",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=123vallenato.com&sz=128"
+    },
+    {
+      "id": "la-100-argentina",
+      "name": "La 100 (Argentina)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/FM999_56.mp3",
+      "genre": "Pop / Rock Latino",
+      "description": "FM 99.9 Buenos Aires - La radio más escuchada de Argentina",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=la100.cienradios.com&sz=128"
+    },
+    {
+      "id": "la-100-clasicos",
+      "name": "La 100 Clásicos (Argentina)",
+      "streamUrl": "https://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac",
+      "genre": "Disco & Retro Latino",
+      "description": "Los mejores clásicos de La 100",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=la100.cienradios.com&sz=128"
+    },
+    {
+      "id": "radio-mitre",
+      "name": "Radio Mitre (Argentina)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM790_56AAC.aac",
+      "genre": "Noticias & Actualidad",
+      "description": "AM 790 Buenos Aires - Líder indiscutido en periodismo",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiomitre.cienradios.com&sz=128"
+    },
+    {
+      "id": "radio-aspen",
+      "name": "Aspen 102.3 (Argentina)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ASPEN_SC",
+      "genre": "Clásicos del Pop & Rock",
+      "description": "Pura música - Los clásicos que marcaron época en Buenos Aires",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=fmaspen.com&sz=128"
+    },
+    {
+      "id": "radio-rivadavia",
+      "name": "Radio Rivadavia (Argentina)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RIVADAVIA.mp3",
+      "genre": "Noticias & Opinión",
+      "description": "AM 630 - Historia y compromiso con la verdad argentina",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rivadavia.com.ar&sz=128"
+    },
+    {
+      "id": "blue-fm-argentina",
+      "name": "Blue FM 100.7 (Argentina)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/BLUE_FM_100_7AAC.aac",
+      "genre": "Indie / Pop / Chill",
+      "description": "La música te conecta - Buenos Aires",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=bluefm.com.ar&sz=128"
+    },
+    {
+      "id": "radio-la-red-argentina",
+      "name": "Radio La Red AM 910 (Argentina)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LA_RED_AM910AAC.aac",
+      "genre": "Deportes & Noticias",
+      "description": "La radio del fútbol y las noticias en Buenos Aires",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=lared.am&sz=128"
+    },
+    {
+      "id": "radio-nacional-folklorica",
+      "name": "Radio Nacional Folklórica (Argentina)",
+      "streamUrl": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad38",
+      "genre": "Folklore Argentino",
+      "description": "FM 98.7 Buenos Aires - Las raíces de la música criolla",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radionacional.com.ar&sz=128"
+    },
+    {
+      "id": "radio-con-vos-ar",
+      "name": "Radio Con Vos 89.9 (Argentina)",
+      "streamUrl": "https://server1.stweb.tv/rcvos/live/playlist.m3u8",
+      "genre": "Periodismo & Pop",
+      "description": "La radio de actualidad y pensamiento en Buenos Aires",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radioconvos.com.ar&sz=128"
+    },
+    {
+      "id": "los40-mexico",
+      "name": "LOS40 México",
+      "streamUrl": "http://15693.live.streamtheworld.com/LOS40_MEXICO_SC",
+      "genre": "Pop Latino / Hits",
+      "description": "Música exactamente como tú - México",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=los40.com.mx&sz=128"
+    },
+    {
+      "id": "w-radio-mexico",
+      "name": "W Radio (México)",
+      "streamUrl": "http://26443.live.streamtheworld.com:3690/W_RADIOAAC_SC",
+      "genre": "Noticias & Cultura",
+      "description": "Amplitud para tus ideas - Radiodifusión líder en México",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=wradio.com.mx&sz=128"
+    },
+    {
+      "id": "el-fonografo-mexico",
+      "name": "El Fonógrafo (México)",
+      "streamUrl": "https://27063.live.streamtheworld.com:443/XEJP_AM_SC",
+      "genre": "Boleros & Música del Recuerdo",
+      "description": "Música ligada a su recuerdo - México",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=elfonografo.mx&sz=128"
+    },
+    {
+      "id": "universal-mexico",
+      "name": "Universal 88.1 (México)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XERED_AMAAC.aac",
+      "genre": "Clásicos en Español e Inglés",
+      "description": "El sonido de la música clásica pop - Ciudad de México",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=universal881.com&sz=128"
+    },
+    {
+      "id": "exa-fm-mexico",
+      "name": "Exa FM 104.9 (México)",
+      "streamUrl": "http://18303.live.streamtheworld.com/XHEXA_SC",
+      "genre": "Pop Latino & Electrónica",
+      "description": "Ponte Exa - Mucho más música en CDMX",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=exafm.com&sz=128"
+    },
+    {
+      "id": "la-mejor-mexico",
+      "name": "La Mejor 97.7 (México)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XERCFM_SC",
+      "genre": "Banda & Regional Mexicano",
+      "description": "¡Aquí nomás! - Lo mejor de la música regional mexicana",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=lamejor.com.mx&sz=128"
+    },
+    {
+      "id": "radio-bio-bio",
+      "name": "Radio Bío-Bío (Chile)",
+      "streamUrl": "https://unlimited3-cl.dps.live/biobiosantiago/aac/icecast.audio",
+      "genre": "Noticias & Información",
+      "description": "El medio más creíble y escuchado de Chile",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=biobiochile.cl&sz=128"
+    },
+    {
+      "id": "radio-pudahuel",
+      "name": "Radio Pudahuel (Chile)",
+      "streamUrl": "http://26673.live.streamtheworld.com/PUDAHUEL_SC",
+      "genre": "Baladas & Romántica",
+      "description": "La voz de Chile - La radio del amor y la compañía",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=pudahuel.cl&sz=128"
+    },
+    {
+      "id": "los40-chile",
+      "name": "LOS40 Chile",
+      "streamUrl": "http://24503.live.streamtheworld.com/LOS40_CHILE_SC",
+      "genre": "Pop Latino / Éxitos",
+      "description": "Todos los éxitos - Santiago de Chile",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=los40.cl&sz=128"
+    },
+    {
+      "id": "radio-corazon-chile",
+      "name": "Radio Corazón (Chile)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CORAZON_SC",
+      "genre": "Cumbia / Tropical / Pop Latino",
+      "description": "La más alegre y prendida de Chile",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=corazon.cl&sz=128"
+    },
+    {
+      "id": "concierto-chile",
+      "name": "Radio Concierto (Chile)",
+      "streamUrl": "http://24253.live.streamtheworld.com:3690/CONCIERTO_SC",
+      "genre": "Pop / Rock Latino & Anglo",
+      "description": "Solo grandes canciones - Santiago de Chile",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=concierto.cl&sz=128"
+    },
+    {
+      "id": "top-latino",
+      "name": "Top Latino Radio (Perú)",
+      "streamUrl": "http://online.radiodifusion.net:8020/stream",
+      "genre": "Top Latino / Pop Hits",
+      "description": "El ranking más importante del pop en español",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=toplatino.net&sz=128"
+    },
+    {
+      "id": "radio-rpp-noticias",
+      "name": "RPP Noticias (Perú)",
+      "streamUrl": "https://mdstrm.com/audio/5fab3416b5f9ef165cfab6e9/icecast.audio",
+      "genre": "Noticias & Información",
+      "description": "La señal informativa del Perú en todo momento",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rpp.pe&sz=128"
+    },
+    {
+      "id": "radio-oxigeno-peru",
+      "name": "Radio Oxígeno (Perú)",
+      "streamUrl": "https://mdstrm.com/audio/5fab0687bcd6c2389ee9480c/live.m3u8",
+      "genre": "Rock & Pop Latino",
+      "description": "Clásicos del rock y pop en español e inglés - Lima",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=oxigeno.com.pe&sz=128"
+    },
+    {
+      "id": "radio-corazon-peru",
+      "name": "Radio Corazón (Perú)",
+      "streamUrl": "https://mdstrm.com/audio/5fada514fc16c006bd63370f/icecast.audio",
+      "genre": "Baladas & Romántica",
+      "description": "Música para enamorarse - Lima, Perú",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=corazon.pe&sz=128"
+    },
+    {
+      "id": "del-sol-uruguay",
+      "name": "Del Sol FM (Uruguay)",
+      "streamUrl": "http://radio.dl.uy:9950/radio",
+      "genre": "Rock / Pop / Talk",
+      "description": "99.5 FM Montevideo - La radio de referencia en Uruguay",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=delsol.uy&sz=128"
+    },
+    {
+      "id": "radio-pipi-cucu-uy",
+      "name": "Radio Pipí Cucú (Uruguay)",
+      "streamUrl": "https://comodin.uy/radio/8000/320.mp3",
+      "genre": "Música Popular & Tropical",
+      "description": "Música popular y ritmos del Río de la Plata",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=comodin.uy&sz=128"
+    },
+    {
+      "id": "radio-uruguay-1050",
+      "name": "Radio Uruguay 1050 AM",
+      "streamUrl": "https://radios.iwstreaming.uy/8036/stream",
+      "genre": "Radio Pública de Uruguay",
+      "description": "Información y cultura desde Montevideo",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=mediospublicos.uy&sz=128"
+    },
+    {
+      "id": "union-radio-venezuela",
+      "name": "Unión Radio (Venezuela)",
+      "streamUrl": "http://ur58.lorini.net:2080/stream",
+      "genre": "Noticias & Actualidad",
+      "description": "90.3 FM Caracas - La primera red informativa venezolana",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=unionradio.net&sz=128"
+    },
+    {
+      "id": "radiole",
+      "name": "Radiolé",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOLE_SC",
+      "genre": "Flamenco & Copla",
+      "description": "La alegría de nuestra música española",
+      "category": "ESPANOLA",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiole.com&sz=128"
+    },
+    {
+      "id": "flamenco-radio",
+      "name": "Flamenco Radio",
+      "streamUrl": "https://rtva-live-radio.flumotion.com/rtva/flamenco.mp3",
+      "genre": "Puro Flamenco",
+      "description": "Canal Sur Radio - Cante jondo y arte andaluz 24h",
+      "category": "ESPANOLA",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=canalsur.es&sz=128"
+    },
+    {
+      "id": "canal-fiesta-radio",
+      "name": "Canal Fiesta Radio",
+      "streamUrl": "https://rtva-live-radio.flumotion.com/rtva/cfr.mp3",
+      "genre": "Pop & Ritmo del Sur",
+      "description": "RTVA - La radio musical con más ritmo de Andalucía",
+      "category": "ESPANOLA",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=canalsur.es&sz=128"
+    },
+    {
+      "id": "radio-sevillanas",
+      "name": "Radio Sevillanas",
+      "streamUrl": "http://radio.wesped.com:8000/stream",
+      "genre": "Sevillanas & Rumbas",
+      "description": "Música de feria, romería y tradición andaluza",
+      "category": "ESPANOLA",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiosevillanas.com&sz=128"
+    },
+    {
+      "id": "canal-sur-radio",
+      "name": "Canal Sur Radio",
+      "streamUrl": "https://rtva-live-radio.flumotion.com/rtva/csr.mp3",
+      "genre": "Cultura Andaluza & Noticias",
+      "description": "RTVA - La radio pública de Andalucía",
+      "category": "ESPANOLA",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=canalsur.es&sz=128"
+    },
+    {
+      "id": "los40-dance",
+      "name": "LOS40 Dance",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC",
+      "genre": "EDM / Dance / Club",
+      "description": "El ritmo de la música electrónica en España",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=los40.com&sz=128"
+    },
+    {
+      "id": "ibiza-global-radio",
+      "name": "Ibiza Global Radio",
+      "streamUrl": "http://ibizaglobalradio.streaming-pro.com:8024/",
+      "genre": "Deep House / Techno / Ibiza",
+      "description": "From Ibiza to the world - Sonido balear de vanguardia",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ibizaglobalradio.com&sz=128"
+    },
+    {
+      "id": "flaix-fm",
+      "name": "Flaix FM",
+      "streamUrl": "https://stream.flaixfm.cat/icecast",
+      "genre": "Dance & Electro Hits",
+      "description": "El poder del ritme - Catalunya",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=flaixfm.cat&sz=128"
+    },
+    {
+      "id": "loca-fm",
+      "name": "Loca FM",
+      "streamUrl": "http://s3.we4stream.com:8045/liv",
+      "genre": "Electronic & Club Hits",
+      "description": "La estación de la música electrónica",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=locafm.com&sz=128"
+    },
+    {
+      "id": "loca-urban",
+      "name": "Loca Urban",
+      "streamUrl": "http://locafm02.we4stream.com:8015/live",
+      "genre": "Electro Urban & Dance",
+      "description": "La mejor combinación de beats urbanos y de pista",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=locafm.com&sz=128"
+    },
+    {
+      "id": "cafe-mambo-ibiza",
+      "name": "Café Mambo Ibiza Radio",
+      "streamUrl": "http://streamer.radio.co/sd7b28e5f3/listen",
+      "genre": "House & Sunset Beats",
+      "description": "Directamente desde el icónico atardecer de San Antonio",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cafemamboibiza.com&sz=128"
+    },
+    {
+      "id": "electrodanceworld",
+      "name": "ElectroDanceWorld",
+      "streamUrl": "http://stream.zeno.fm/s70bvdgqks8uv",
+      "genre": "EDM / Festival Beats",
+      "description": "Festival beats y los mejores DJ sets electrónicos",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=zeno.fm&sz=128"
+    },
+    {
+      "id": "rock-fm",
+      "name": "Rock FM",
+      "streamUrl": "http://flucast-rb01-03.flumotion.com/cope/rockfm-low.mp3",
+      "genre": "Classic Rock",
+      "description": "Una hora de rock sin pausa - Lo mejor del rock",
+      "category": "ROCK",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rockfm.fm&sz=128"
+    },
+    {
+      "id": "rne-radio-3",
+      "name": "RNE Radio 3",
+      "streamUrl": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main.m3u8",
+      "genre": "Indie / Rock / Alternativa",
+      "description": "Cultura contemporánea, indie y nuevos sonidos",
+      "category": "ROCK",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rtve.es&sz=128"
+    },
+    {
+      "id": "rock-and-pop-argentina",
+      "name": "Rock & Pop (Argentina)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOPAAC.aac",
+      "genre": "Rock Nacional & Clásicos",
+      "description": "FM 95.9 - La emisora que fundó el rock en la radio argentina",
+      "category": "ROCK",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=fmrockandpop.com&sz=128"
+    },
+    {
+      "id": "radio-nacional-rock-ar",
+      "name": "Radio Nacional Rock (Argentina)",
+      "streamUrl": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad39",
+      "genre": "Rock Argentino & Indie",
+      "description": "FM 93.7 Buenos Aires - Pura música nacional",
+      "category": "ROCK",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radionacional.com.ar&sz=128"
+    },
+    {
+      "id": "radionica-colombia",
+      "name": "Radiónica (Colombia)",
+      "streamUrl": "http://shoutcast.rtvc.gov.co:8010/;",
+      "genre": "Rock / Indie / Alternativa",
+      "description": "RTVC 99.1 FM - Salvando al mundo una canción a la vez",
+      "category": "ROCK",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radionica.rocks&sz=128"
+    },
+    {
+      "id": "rock-and-pop-chile",
+      "name": "Rock & Pop (Chile)",
+      "streamUrl": "http://26573.live.streamtheworld.com:3690/ROCK_AND_POPAAC_SC",
+      "genre": "Rock & Pop Alternativo",
+      "description": "La radio de todos los tiempos en Santiago",
+      "category": "ROCK",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rockandpop.cl&sz=128"
+    },
+    {
+      "id": "los40-classic",
+      "name": "LOS40 Classic",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC_SC",
+      "genre": "Clásicos 80s & 90s",
+      "description": "Tus números 1 de siempre - El legado de M80",
+      "category": "RETRO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=los40classic.com&sz=128"
+    },
+    {
+      "id": "kiss-fm",
+      "name": "Kiss FM",
+      "streamUrl": "https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3",
+      "genre": "Lo mejor de los 80 y 90",
+      "description": "La mejor música de los 80, los 90 y hoy",
+      "category": "RETRO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=kissfm.es&sz=128"
+    },
+    {
+      "id": "hits-80s-1000",
+      "name": "1000 HITS 80s",
+      "streamUrl": "http://c2.auracast.net:8048/stream",
+      "genre": "Synthpop / Italo / 80s Pop",
+      "description": "Los mayores éxitos de la década prodigiosa",
+      "category": "RETRO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=auracast.net&sz=128"
+    },
+    {
+      "id": "splash-90s-dance",
+      "name": "Splash 90s Dance",
+      "streamUrl": "https://c6.auracast.net/radio/8090/radio.mp3",
+      "genre": "Eurodance & 90s Club",
+      "description": "La música de baile que marcó una generación",
+      "category": "RETRO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=auracast.net&sz=128"
+    },
+    {
+      "id": "exitos-80s",
+      "name": "80 Éxitos",
+      "streamUrl": "https://80sexitos.stream.laut.fm/80sexitos",
+      "genre": "Pop & Rock de los 80",
+      "description": "Solo himnos de los 80 sin interrupciones",
+      "category": "RETRO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=laut.fm&sz=128"
+    },
+    {
+      "id": "remember-music-fm",
+      "name": "Remember The Music FM",
+      "streamUrl": "https://eu1.lhdserver.es:9041/stream",
+      "genre": "Nostalgia 80s & 90s",
+      "description": "Para los que no olvidan la mejor música",
+      "category": "RETRO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rememberthemusicfm.com&sz=128"
+    },
+    {
+      "id": "la-retro-80s-chile",
+      "name": "La Retro 80s",
+      "streamUrl": "https://s2.radio.co:80/s9ecef4f68/listen",
+      "genre": "80s en español e inglés",
+      "description": "Viaje directo a la época dorada de la música",
+      "category": "RETRO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radio.co&sz=128"
+    },
+    {
+      "id": "oldies-internet-radio",
+      "name": "Oldies Internet Radio",
+      "streamUrl": "http://162.244.81.98:8140/listen",
+      "genre": "70s & 80s Classics",
+      "description": "Los grandes clásicos de la música internacional",
+      "category": "RETRO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=oldiesinternetradio.com&sz=128"
+    },
+    {
+      "id": "cadena-ser",
+      "name": "Cadena SER",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER_SC",
+      "genre": "Noticias & Opinión",
+      "description": "La radio líder en España - Información y debate",
+      "category": "NEWS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cadenaser.com&sz=128"
+    },
+    {
+      "id": "cope",
+      "name": "COPE",
+      "streamUrl": "http://flucast26-h-cloud.flumotion.com/cope/net1.mp3",
+      "genre": "Noticias & Análisis",
+      "description": "Estar informado - Actualidad, debate y tertulia",
+      "category": "NEWS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cope.es&sz=128"
+    },
+    {
+      "id": "onda-cero",
+      "name": "Onda Cero",
+      "streamUrl": "https://atres-live.ondacero.es/live/delegaciones/oc/madrid/bitrate_1.m3u8",
+      "genre": "Información & Magacín",
+      "description": "Te mereces esta radio - Rigor y entretenimiento",
+      "category": "NEWS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ondacero.es&sz=128"
+    },
+    {
+      "id": "rne-radio-nacional",
+      "name": "RNE Radio Nacional",
+      "streamUrl": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r1_main.m3u8",
+      "genre": "Servicio público & Noticias",
+      "description": "Radio Nacional de España - Radio 1",
+      "category": "NEWS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rtve.es&sz=128"
+    },
+    {
+      "id": "rne-radio-exterior",
+      "name": "RNE Radio Exterior",
+      "streamUrl": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_re_main.m3u8",
+      "genre": "Internacional & Cultura",
+      "description": "La voz de España en el mundo",
+      "category": "NEWS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rtve.es&sz=128"
+    },
+    {
+      "id": "esradio",
+      "name": "esRadio",
+      "streamUrl": "http://livestreaming3.esradio.fm/stream64.mp3",
+      "genre": "Noticias & Opinión",
+      "description": "La radio independiente con criterio propio",
+      "category": "NEWS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=esradio.libertaddigital.com&sz=128"
+    },
+    {
+      "id": "catalunya-informacio",
+      "name": "Catalunya Informació",
+      "streamUrl": "https://shoutcast.ccma.cat/ccma/catalunyainformacioHD.mp3",
+      "genre": "Notícies 24 hores",
+      "description": "La ràdio informativa contínua de Catalunya",
+      "category": "NEWS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ccma.cat&sz=128"
+    },
+    {
+      "id": "radio-marca-nacional",
+      "name": "Radio Marca",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC",
+      "genre": "Todo Deportes",
+      "description": "La única radio deportiva de España - 24 horas",
+      "category": "SPORT",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiomarca.com&sz=128"
+    },
+    {
+      "id": "radio-marca-barcelona",
+      "name": "Radio Marca Barcelona",
+      "streamUrl": "http://radioweb.radiomarcabarcelona.com:9000/stream",
+      "genre": "Deportes Catalunya",
+      "description": "Toda la actualidad del fútbol y deporte catalán",
+      "category": "SPORT",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiomarcabarcelona.com&sz=128"
+    },
+    {
+      "id": "marca-valladolid",
+      "name": "Radio Marca Valladolid",
+      "streamUrl": "https://radiomarcavalladolid.streaming-pro.com:6106/radiomarca.mp3",
+      "genre": "Deporte Regional",
+      "description": "La pasión por el deporte en Castilla y León",
+      "category": "SPORT",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiomarca.com&sz=128"
+    },
+    {
+      "id": "radio-esport-valencia",
+      "name": "Radio Esport Valencia",
+      "streamUrl": "https://streaming.radioesport914.com:58000/stream",
+      "genre": "Deportes Valencia",
+      "description": "91.4 FM - La voz del deporte valenciano",
+      "category": "SPORT",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radioesport914.com&sz=128"
+    },
+    {
+      "id": "rne-radio-clasica",
+      "name": "RNE Radio Clásica",
+      "streamUrl": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r2_main.m3u8",
+      "genre": "Música Clásica & Ópera",
+      "description": "Grandes obras, orquestas y conciertos en directo",
+      "category": "CLASSICAL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rtve.es&sz=128"
+    },
+    {
+      "id": "catalunya-musica",
+      "name": "Catalunya Música",
+      "streamUrl": "https://shoutcast.ccma.cat/ccma/catalunyamusicaHD.mp3",
+      "genre": "Clàssica & Jazz",
+      "description": "La música culta i els grans compositors",
+      "category": "CLASSICAL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ccma.cat&sz=128"
+    },
+    {
+      "id": "beautiful-instrumentals",
+      "name": "Beautiful Instrumentals",
+      "streamUrl": "http://s3.voscast.com:10038/;",
+      "genre": "Instrumental & Clásica Ligera",
+      "description": "Melodías orquestales y clásicos instrumentales relajantes",
+      "category": "CLASSICAL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=voscast.com&sz=128"
+    },
+    {
+      "id": "costa-del-mar-smooth-jazz",
+      "name": "Costa Del Mar Jazz",
+      "streamUrl": "https://radio4.cdm-radio.com:18024/stream-mp3-Smooth",
+      "genre": "Smooth Jazz / Saxo",
+      "description": "Ibiza - Jazz elegante y melodías suaves",
+      "category": "JAZZ_CHILL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=costadelmar-radio.com&sz=128"
+    },
+    {
+      "id": "costa-del-mar-chillout",
+      "name": "Costa Del Mar Chillout",
+      "streamUrl": "https://radio4.cdm-radio.com:18020/stream-mp3-Chill",
+      "genre": "Chillout / Lounge / Ambient",
+      "description": "El auténtico sonido relajante de las Islas Baleares",
+      "category": "JAZZ_CHILL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=costadelmar-radio.com&sz=128"
+    },
+    {
+      "id": "ibiza-relax",
+      "name": "Ibiza Relax",
+      "streamUrl": "http://54.38.43.201:8036/stream-128kmp3-IbizaRelax",
+      "genre": "Lounge / Meditación",
+      "description": "Paz y tranquilidad desde el mar Mediterráneo",
+      "category": "JAZZ_CHILL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ibizaglobalradio.com&sz=128"
+    },
+    {
+      "id": "abaco-libros-cafe-jazz",
+      "name": "Ábaco Libros & Café Jazz",
+      "streamUrl": "http://195.154.79.204:8638/stream",
+      "genre": "Classic Jazz & Bossa Nova",
+      "description": "Jazz clásico y ambiente bohemio",
+      "category": "JAZZ_CHILL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=abacolibros.com&sz=128"
+    },
+    {
+      "id": "rac-1",
+      "name": "RAC1",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_1_SC",
+      "genre": "Generalista / Notícies",
+      "description": "Líder d'audiència a Catalunya - Tots som 1",
+      "category": "REGIONAL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rac1.cat&sz=128"
+    },
+    {
+      "id": "rac-105",
+      "name": "RAC105",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC105_SC",
+      "genre": "Pop & Música Catalana",
+      "description": "La música que t'acompanya - Catalunya",
+      "category": "REGIONAL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rac105.cat&sz=128"
+    },
+    {
+      "id": "catalunya-radio",
+      "name": "Catalunya Ràdio",
+      "streamUrl": "https://shoutcast.ccma.cat/ccma/catalunyaradioHD.mp3",
+      "genre": "Pública de Catalunya",
+      "description": "La ràdio pública nacional de Catalunya",
+      "category": "REGIONAL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ccma.cat&sz=128"
+    },
+    {
+      "id": "gaztea-irratia",
+      "name": "Gaztea",
+      "streamUrl": "http://mp3-eitb.stream.flumotion.com/eitb/gaztea.mp3",
+      "genre": "Gazteen Musika & Pop",
+      "description": "EITB - Gazteen musika eta entretenimendua Euskal Herrian",
+      "category": "REGIONAL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=eitb.eus&sz=128"
+    },
+    {
+      "id": "cadena-ser-valencia",
+      "name": "Cadena SER Valencia",
+      "streamUrl": "http://19993.live.streamtheworld.com:3690/SER_VALENCIA_SC",
+      "genre": "Noticias Comunitat Valenciana",
+      "description": "Radio Valencia - Toda la información valenciana",
+      "category": "REGIONAL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cadenaser.com&sz=128"
+    },
+    {
+      "id": "cadena-ser-galicia",
+      "name": "Cadena SER Galicia",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_GALICIA.mp3",
+      "genre": "Actualidade de Galicia",
+      "description": "Radio Galicia - Toda a actualidade galega",
+      "category": "REGIONAL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cadenaser.com&sz=128"
+    },
+    {
+      "id": "onda-cero-valencia",
+      "name": "Onda Cero Valencia",
+      "streamUrl": "https://atres-live.ondacero.es/live/delegaciones/oc/valencia/master.m3u8",
+      "genre": "Información Comunitat Valenciana",
+      "description": "La actualidad valenciana con rigor y cercanía",
+      "category": "REGIONAL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ondacero.es&sz=128"
+    },
+    {
+      "id": "cadena-ser-madrid",
+      "name": "Cadena SER Madrid",
+      "streamUrl": "http://server7.20comunicacion.com:8040/",
+      "genre": "Actualidad de Madrid",
+      "description": "La actualidad de la Comunidad de Madrid",
+      "category": "REGIONAL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cadenaser.com&sz=128"
+    },
+    {
+      "id": "spektra-fm-valencia",
+      "name": "Spektra FM Valencia",
+      "streamUrl": "http://stm1.emiteonline.com:8008/spektrafm",
+      "genre": "Música & Cultura Valenciana",
+      "description": "La radio de la música en Valencia",
+      "category": "REGIONAL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=spektrafm.com&sz=128"
+    },
+    {
+      "id": "radio-popular-bilbao",
+      "name": "Radio Almaina",
+      "streamUrl": "http://s.streampunk.cc/almaina.ogg",
+      "genre": "Herri Irratia / Bizkaia",
+      "description": "Radio Popular de Bilbao - Herri Irratia",
+      "category": "REGIONAL",
+      "logoUrl": "https://radioalmaina.org/wp-content/uploads/2023/10/cropped-logo_radio_almaina-1-180x180.png"
+    },
+    {
+      "id": "ibiza-sonica",
+      "name": "Ibiza Sonica",
+      "streamUrl": "https://ibizasonica.streaming-pro.com:8000/ibizasonica",
+      "genre": "Deep House / Tech House",
+      "description": "Pioneros de la música electrónica en directo desde Ibiza.",
+      "category": "DANCE",
+      "logoUrl": "file:///android_asset/logos/ibiza-sonica.png"
+    },
+    {
+      "id": "pure-ibiza-radio",
+      "name": "Pure Ibiza Radio",
+      "streamUrl": "https://pureibizaradio.clubbingradios.com:9518/PureIbizaRadio",
+      "genre": "Deep House & Underground",
+      "description": "Auténtico sonido Deep House y cultura underground de Ibiza.",
+      "category": "DANCE",
+      "logoUrl": "file:///android_asset/logos/pure-ibiza-radio.png"
+    },
+    {
+      "id": "beachgrooves-radio",
+      "name": "BeachGrooves Radio",
+      "streamUrl": "https://stream.beachgrooves.com:9000/stream.mp3",
+      "genre": "Deep House & Nu Disco",
+      "description": "Música Deep House y ritmos de playa desde Marbella e Ibiza.",
+      "category": "DANCE",
+      "logoUrl": "file:///android_asset/logos/beachgrooves-radio.png"
+    },
+    {
+      "id": "ibiza-live-radio",
+      "name": "Ibiza Live Radio",
+      "streamUrl": "https://uksoutha.streaming.broadcast.radio/ibiza-live-radio",
+      "genre": "Deep House & Melodic Techno",
+      "description": "Sesiones en directo de Deep House y DJ sets desde Ibiza.",
+      "category": "DANCE",
+      "logoUrl": "file:///android_asset/logos/ibiza-live-radio.png"
+    },
+    {
+      "id": "blue-marlin-ibiza",
+      "name": "Blue Marlin Ibiza Radio",
+      "streamUrl": "https://ibizasonica.streaming-pro.com:8001/bluemarlin",
+      "genre": "Deep House & Beach Club",
+      "description": "El sonido exclusivo del beach club más famoso de Cala Jondal.",
+      "category": "DANCE",
+      "logoUrl": "file:///android_asset/logos/blue-marlin-ibiza.png"
+    },
+    {
+      "id": "openlab-radio",
+      "name": "OpenLab Radio Ibiza",
+      "streamUrl": "https://ice04.fluidstream.net/openlab.mp3",
+      "genre": "Deep Beats & Electro House",
+      "description": "Música electrónica de vanguardia, Deep House y arte sonoro.",
+      "category": "DANCE",
+      "logoUrl": "file:///android_asset/logos/openlab-radio.png"
+    },
+    {
+      "id": "loca-fm-house",
+      "name": "Loca FM House",
+      "streamUrl": "http://s02.fjperezdj.com:8026/live",
+      "genre": "Electro House & Club",
+      "description": "Canal temático 100% dedicado al mejor House y Electro House.",
+      "category": "DANCE",
+      "logoUrl": "file:///android_asset/logos/loca-fm-house.png"
+    },
+    {
+      "id": "loca-fm-techhouse",
+      "name": "Loca FM TechHouse",
+      "streamUrl": "http://s02.fjperezdj.com:8046/live",
+      "genre": "Tech House & Electro Beats",
+      "description": "El Tech House más contundente y enérgico de la escena de clubs.",
+      "category": "DANCE",
+      "logoUrl": "file:///android_asset/logos/loca-fm-techhouse.png"
+    },
+    {
+      "id": "ibiza-x-radio",
+      "name": "Ibiza X Radio",
+      "streamUrl": "https://stream.radiojar.com/p1f2vpv37reuv",
+      "genre": "Deep House & Club Anthems",
+      "description": "Deep House non-stop y ritmos de los mejores clubs de Ibiza.",
+      "category": "DANCE",
+      "logoUrl": "file:///android_asset/logos/ibiza-x-radio.png"
+    },
+    {
+      "id": "radio-vilasound-ibiza",
+      "name": "Radio Vilasound Ibiza",
+      "streamUrl": "https://s9.citrus3.com:8174/stream",
+      "genre": "Underground Deep House",
+      "description": "Emisora underground de Ibiza con sesiones exclusivas de Deep House.",
+      "category": "DANCE",
+      "logoUrl": "file:///android_asset/logos/radio-vilasound-ibiza.png"
+    },
+    {
+      "id": "ibiza-global-classics",
+      "name": "Ibiza Global Classics",
+      "streamUrl": "https://control.streaming-pro.com:8000/ibizaglobalclassics.mp3",
+      "genre": "Classic House & Electronic",
+      "description": "Los grandes himnos del House y la historia electrónica de Ibiza.",
+      "category": "DANCE",
+      "logoUrl": "file:///android_asset/logos/ibiza-global-classics.png"
+    },
+    {
+      "id": "fresh-radio",
+      "name": "Fresh Radio Spain",
+      "streamUrl": "http://stream.zeno.fm/gzaf75yevceuv",
+      "genre": "Electro House & Club",
+      "description": "Electro House fresco, EDM y novedades de baile en España.",
+      "category": "DANCE",
+      "logoUrl": "file:///android_asset/logos/fresh-radio.png"
+    },
+    {
+      "id": "babyradio-es",
+      "name": "Babyradio España",
+      "streamUrl": "https://26313.live.streamtheworld.com:443/SAM04AAC34_SC",
+      "genre": "Infantil & Canciones",
+      "description": "La primera radio infantil de España con cuentos, canciones y aprendizaje.",
+      "category": "KIDS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=babyradio.es&sz=128"
+    },
+    {
+      "id": "babyradio-mx",
+      "name": "Babyradio Latinoamérica",
+      "streamUrl": "https://14223.live.streamtheworld.com:443/SAM04AAC33_SC",
+      "genre": "Música para niños y bebés",
+      "description": "Contenido educativo, nanas y diversión para los más pequeños.",
+      "category": "KIDS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=babyradio.es&sz=128"
+    },
+    {
+      "id": "radio-disney-ar",
+      "name": "Radio Disney Argentina",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BAAAC.aac",
+      "genre": "Música familiar & Teen Pop",
+      "description": "Éxitos pop, entretenimiento familiar y conexión con la audiencia juvenil.",
+      "category": "KIDS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiodisney.disneylatino.com&sz=128"
+    },
+    {
+      "id": "radio-disney-mx",
+      "name": "Radio Disney México",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHFOFMAAC.aac",
+      "genre": "Pop infantil y juvenil",
+      "description": "Lo mejor de Disney y el pop en español para toda la familia.",
+      "category": "KIDS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiodisney.disneylatino.com&sz=128"
+    },
+    {
+      "id": "rne-radio-5",
+      "name": "RNE Radio 5 Todo Noticias",
+      "streamUrl": "https://dispatcher.rndfnk.com/crtve/rne5/main/mp3/high",
+      "genre": "24 Horas Información",
+      "description": "El canal informativo continuo de Radio Nacional de España.",
+      "category": "NEWS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rtve.es&sz=128"
+    },
+    {
+      "id": "radio-intereconomia",
+      "name": "Radio Intereconomía",
+      "streamUrl": "https://intereconomia.emitironline.com/",
+      "genre": "Economía, Noticias & Opinión",
+      "description": "Líder en información económica, mercados financieros y actualidad política.",
+      "category": "NEWS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=intereconomia.com&sz=128"
+    },
+    {
+      "id": "cadena-3-argentina",
+      "name": "Cadena 3 Argentina",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/radio3.mp3",
+      "genre": "Noticias & Actualidad Federal",
+      "description": "La gran cadena de noticias y debate nacional de Argentina.",
+      "category": "NEWS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cadena3.com&sz=128"
+    },
+    {
+      "id": "radio-cooperativa-cl",
+      "name": "Radio Cooperativa Chile",
+      "streamUrl": "https://unlimited3-cl.dps.live/cooperativafm/mp3/icecast.audio",
+      "genre": "Noticias, Opinión & Debate",
+      "description": "La emisora de noticias más influyente y creíble de Chile.",
+      "category": "NEWS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cooperativa.cl&sz=128"
+    },
+    {
+      "id": "radio-exitosa-pe",
+      "name": "Radio Exitosa Perú",
+      "streamUrl": "https://neptuno-2-audio.mediaserver.digital/79525baf-b0f5-4013-a8bd-3c5c293c6561",
+      "genre": "Noticias & Radio Popular",
+      "description": "La voz informativa de mayor sintonía y cobertura en todo el Perú.",
+      "category": "NEWS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=exitosanoticias.pe&sz=128"
+    },
+    {
+      "id": "radio-formula-mx",
+      "name": "Radio Fórmula México",
+      "streamUrl": "https://stream.radiojar.com/nk2k3a84xp8uv",
+      "genre": "Noticias, Política & Opinión",
+      "description": "La cadena líder de noticias, debate político y análisis en México.",
+      "category": "NEWS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radioformula.com.mx&sz=128"
+    },
+    {
+      "id": "radio-continental-ar",
+      "name": "Cadena SER - Radio Valencia",
+      "streamUrl": "http://25593.live.streamtheworld.com/SER_VALENCIA_SC",
+      "genre": "Información & Periodismo",
+      "description": "Emisora histórica de noticias, periodismo y opinión en AM 590.",
+      "category": "NEWS",
+      "logoUrl": "https://cadenaser.com/pf/resources/img/favicon.png?d=320"
+    },
+    {
+      "id": "ibiza-fm",
+      "name": "Ibiza.fm",
+      "streamUrl": "https://streaming.radiostreamlive.com/ibizafm",
+      "genre": "Afro House & Deep House",
+      "description": "Sesiones exclusivas de Deep House y ritmos afro desde la isla blanca.",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ibiza.fm&sz=128"
+    },
+    {
+      "id": "radio-ibizing",
+      "name": "Radio Ibizing",
+      "streamUrl": "https://a8.asurahosting.com:6850/radio.mp3",
+      "genre": "Afro House & Deep Club",
+      "description": "Lo más selecto del House elegante y Deep Tech de Ibiza.",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ibizing.com&sz=128"
+    },
+    {
+      "id": "deep-nu-house",
+      "name": "DEEP NU HOUSE by SO&SO",
+      "streamUrl": "https://c4.radioboss.fm:18286/dnh",
+      "genre": "Deep House & Organic House",
+      "description": "Melodías profundas, ritmos orgánicos y deep house envolvente.",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=deepnuhouse.com&sz=128"
+    },
+    {
+      "id": "ibiza-world-club-tour",
+      "name": "Ibiza World Club Tour",
+      "streamUrl": "https://ibiza-audiomediaradio.radioca.st/ibiza",
+      "genre": "Electro House & Club Mixes",
+      "description": "Sets de DJ internacionales y sonidos de los mega-clubs de Ibiza.",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ibizaworldclubtour.com&sz=128"
+    },
+    {
+      "id": "dale-radio-ibiza",
+      "name": "Dale Radio Ibiza",
+      "streamUrl": "https://radio.daleradio.es/listen/dale_radio/radio.mp3",
+      "genre": "Deep House & Dance Pop",
+      "description": "Deep house rítmico, afrobeat y dance pop de vanguardia.",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=daleradio.es&sz=128"
+    },
+    {
+      "id": "europa-fm",
+      "name": "Europa FM",
+      "streamUrl": "https://stream.zeno.fm/se76qau1hc9uv",
+      "genre": "Pop / Top 40 Hits",
+      "description": "Los números uno del pop internacional y nacional en España.",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=europafm.com&sz=128"
+    },
+    {
+      "id": "la-ke-buena",
+      "name": "La Ke Buena México",
+      "streamUrl": "https://stream.zeno.fm/f7rmwpnakuhvv",
+      "genre": "Regional Mexicano & Cumbia",
+      "description": "¡Aquí suena La Ke Buena! Éxitos de banda, norteño y cumbia.",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=kebuena.com.mx&sz=128"
+    },
+    {
+      "id": "la-2x4-tango",
+      "name": "La 2x4 FM 92.7",
+      "streamUrl": "https://media.radios.ar:9270/",
+      "genre": "Tango & Milonga",
+      "description": "La única radio de tango del mundo, transmitiendo desde Buenos Aires.",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=buenosaires.gob.ar&sz=128"
+    },
+    {
+      "id": "radio-teletaxi",
+      "name": "Flamenco Barcelona",
+      "streamUrl": "https://stream.zeno.fm/ya41fhze22quv",
+      "genre": "Copla, Flamenco & Española",
+      "description": "La emisora popular por excelencia de la canción española y el flamenco.",
+      "category": "ESPANOLA",
+      "logoUrl": "https://cdn-profiles.tunein.com/s303658/images/logod.png"
+    },
+    {
+      "id": "futurock-argentina",
+      "name": "FutuRock Argentina",
+      "streamUrl": "https://mdstrm.com/audio/5d9d019112cbbb45d6a50960/live.m3u8",
+      "genre": "Rock Alternativo & Indie",
+      "description": "Radio independiente con lo mejor del rock argentino y latinoamericano.",
+      "category": "ROCK",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=futurock.fm&sz=128"
+    },
+    {
+      "id": "costa-del-mar-chillout-mobile",
+      "name": "Costa Del Mar - Chillout",
+      "streamUrl": "http://strm112.1.fm/costadelmarchillout_mobile_mp3",
+      "genre": "Chillout, Lounge & Ambient",
+      "description": "Pura relajación mediterránea y puesta de sol musical.",
+      "category": "JAZZ_CHILL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=costadelmar-radio.com&sz=128"
+    },
+    {
+      "id": "calimbre-radio",
+      "name": "Calimbre Radio",
+      "streamUrl": "https://radio.breakz.fm/?ref=club2-71",
+      "genre": "Latin House & Tech House",
+      "description": "El mejor sonido Latin House y Tech House de España.",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=calimbreradio.com&sz=128"
+    },
+    {
+      "id": "latin-house-radio",
+      "name": "Latin House Radio",
+      "streamUrl": "https://stream.technolovers.fm/latinhouse",
+      "genre": "Latin House & Tribal Grooves",
+      "description": "Ritmos de percusión latina, tribal house y vibras cálidas.",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=technolovers.fm&sz=128"
+    },
+    {
+      "id": "house-radio-spain",
+      "name": "Graba Radio Ibiza",
+      "streamUrl": "https://radio.grabamusic.com/gmr-hd",
+      "genre": "Club & Electro House",
+      "description": "Música house electrónica non-stop desde las mejores pistas de baile.",
+      "category": "DANCE",
+      "logoUrl": "https://cdn-profiles.tunein.com/s269847/images/logod.jpg"
+    },
+    {
+      "id": "fiesta-fm-dance",
+      "name": "Fiesta FM Dance",
+      "streamUrl": "http://cdn4.onstream.audio:9181/stream",
+      "genre": "Latino Dance & House Fiesta",
+      "description": "La combinación perfecta entre fiesta latina y ritmos dance.",
+      "category": "DANCE",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=fiestafm.es&sz=128"
+    },
+    {
+      "id": "panda-radio-infantil",
+      "name": "Panda Radio Infantil",
+      "streamUrl": "https://stream.zeno.fm/61ux2pwbuuhvv",
+      "genre": "Música para niños y juegos",
+      "description": "Canciones infantiles, cuentos divertidos y entretenimiento para niños.",
+      "category": "KIDS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiopanda.com.ar&sz=128"
+    },
+    {
+      "id": "magic-kids-fm",
+      "name": "Magic Kids FM",
+      "streamUrl": "http://argentina.republicahosting.com:8197/stream",
+      "genre": "Canciones infantiles y series",
+      "description": "Música infantil, clásicos de animación y diversión para la familia.",
+      "category": "KIDS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=magickids.com.ar&sz=128"
+    },
+    {
+      "id": "pirinola-radio",
+      "name": "Pirinola Radio",
+      "streamUrl": "http://curiosity.shoutca.st:6451/autodj",
+      "genre": "Cuentos infantiles y diversión",
+      "description": "Radio infantil educativa de Chile con música, historias y cuentos.",
+      "category": "KIDS",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=pirinolaradio.cl&sz=128"
+    },
+    {
+      "id": "fm-dos-chile",
+      "name": "FM Dos Chile",
+      "streamUrl": "http://27423.live.streamtheworld.com:3690/FMDOSAAC_SC",
+      "genre": "Pop romántico y éxitos latinos",
+      "description": "La radio de los dos: el pop romántico y los grandes éxitos de Chile.",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=fmdos.cl&sz=128"
+    },
+    {
+      "id": "radio-activa-chile",
+      "name": "Radio Activa Chile",
+      "streamUrl": "http://stream.zeno.fm/pvs6hqz3crtvv",
+      "genre": "Pop juvenil y ritmo latino",
+      "description": "Solo éxitos: pop, baile y energía para mantenerte activo todo el día.",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radioactiva.cl&sz=128"
+    },
+    {
+      "id": "los40-barranquilla",
+      "name": "LOS40 Barranquilla",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_COLOMBIA.mp3",
+      "genre": "Éxitos pop y música juvenil",
+      "description": "Todos los éxitos del pop nacional e internacional desde Colombia.",
+      "category": "POP",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=los40.com.co&sz=128"
+    },
+    {
+      "id": "tropical-100-salsa",
+      "name": "Tropical 100 Salsa",
+      "streamUrl": "https://stream-107.zeno.fm/cjgfujr8yhbvv?zs=VsqKiPTASc-XIz7P",
+      "genre": "Salsa clásica y brava",
+      "description": "Los maestros de la salsa: Héctor Lavoe, Celia Cruz, Willie Colón y más.",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=tropical100.com&sz=128"
+    },
+    {
+      "id": "bachata-fm",
+      "name": "Bachata FM",
+      "streamUrl": "https://stream.zeno.fm/4nky4dtvqp8uv",
+      "genre": "Bachata romántica 24/7",
+      "description": "El sentimiento de la bachata dominicana directo a tu corazón.",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=bachatafm.com&sz=128"
+    },
+    {
+      "id": "caribe-rumba",
+      "name": "Caribe Rumba",
+      "streamUrl": "https://stream.zeno.fm/gq47fz6ewg0uv",
+      "genre": "Rumba, merengue y sabor caribeño",
+      "description": "Pura fiesta latina, merengue y rumba tropical de Colombia.",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cariberumba.com&sz=128"
+    },
+    {
+      "id": "candela-cumbia",
+      "name": "Candela Cumbia & Fiesta",
+      "streamUrl": "https://stream.zeno.fm/ct6cvy2vqp8uv",
+      "genre": "Cumbia, banda y fiesta latina",
+      "description": "Ritmo imparable de cumbia mexicana, sonidera y baile.",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=candelaradio.com&sz=128"
+    },
+    {
+      "id": "radio-alegria-cumbia",
+      "name": "Radio Alegría FM 99.7",
+      "streamUrl": "http://radio.solumedia.com.ar:8004/;",
+      "genre": "Cumbia villera y cuarteto",
+      "description": "La emisora histórica de la movida tropical y cumbia argentina.",
+      "category": "LATINO",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=alegriafm.com.ar&sz=128"
+    },
+    {
+      "id": "loca-ambient",
+      "name": "Loca Ambient",
+      "streamUrl": "http://s02.fjperezdj.com:8036/live",
+      "genre": "Ambient & Atmósferas profundas",
+      "description": "Espacio de calma, música ambiental y paisajes sonoros inmersivos.",
+      "category": "JAZZ_CHILL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=locafm.com&sz=128"
+    },
+    {
+      "id": "loca-chillout",
+      "name": "Loca Chill Out",
+      "streamUrl": "http://s02.fjperezdj.com:8006/live",
+      "genre": "Chillout balear y sunset beats",
+      "description": "Sesiones relajantes para desconectar con el espíritu de Ibiza.",
+      "category": "JAZZ_CHILL",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=locafm.com&sz=128"
+    },
+    {
+      "id": "chocolate-fm-calidad-móvil-low",
+      "name": "Chocolate FM [calidad móvil-low bandwidth]",
+      "streamUrl": "http://streaming5.elitecomunicacion.es:8082/live32.aac",
+      "genre": "Chr",
+      "description": "Chr station from Spain.",
+      "logoUrl": "https://chocolatefm.com/radio-browser.png",
+      "category": "POP"
+    },
+    {
+      "id": "hit-radio",
+      "name": "Hit radio",
+      "streamUrl": "https://adhandler.kissfmradio.cires21.com/get_link?url=https%3A%2F%2Fbbhitfm.kissfmradio.cires21.com%2Fbbhitfm.mp3",
+      "genre": "Musica Popular",
+      "description": "Musica Popular station from Spain.",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "kiss-music-fm",
+      "name": "Kiss Music FM",
+      "streamUrl": "https://stream.zeno.fm/aq899a53rs8uv",
+      "genre": "Pop",
+      "description": "Pop station from Spain.",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/9/102759.v2.png",
+      "category": "POP"
+    },
+    {
+      "id": "los-40-catalunya",
+      "name": "Los 40 Catalunya",
+      "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CAT_SC",
+      "genre": "Adult Contemporary",
+      "description": "Adult Contemporary station from Spain.",
+      "logoUrl": "https://los40es00.epimg.net/iconos/v1.x/v1.0/touch-apple.png",
+      "category": "POP"
+    },
+    {
+      "id": "radio-moscatel-1071-fm-axarquí",
+      "name": "Radio Moscatel 107.1 FM Axarquía - España",
+      "streamUrl": "https://axarquia.emisiononline.es/radio/8040/radio.mp3",
+      "genre": "70S",
+      "description": "70S station from Spain.",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "qfm",
+      "name": "Qfm",
+      "streamUrl": "http://51.255.235.165:5092/;",
+      "genre": "Blues",
+      "description": "Blues station from Spain.",
+      "logoUrl": "",
+      "category": "LATINO"
+    },
+    {
+      "id": "radio-líder",
+      "name": "Radio Líder",
+      "streamUrl": "http://server9.emitironline.com:8200/stream",
+      "genre": "Latin Music",
+      "description": "Latin Music station from Spain.",
+      "logoUrl": "",
+      "category": "LATINO"
+    },
+    {
+      "id": "chanquete-costa-del-sol-1052-f",
+      "name": "Chanquete Costa del Sol 105.2 FM",
+      "streamUrl": "http://185.23.192.118:8012/;",
+      "genre": "Entretenimiento",
+      "description": "Entretenimiento station from Spain.",
+      "logoUrl": "",
+      "category": "LATINO"
+    },
+    {
+      "id": "gladys-palmera-latin-fresh",
+      "name": "Gladys Palmera Latin Fresh",
+      "streamUrl": "https://streamer.radio.co/s00c7ec6fa/listen",
+      "genre": "Latin",
+      "description": "Latin station from Spain.",
+      "logoUrl": "",
+      "category": "LATINO"
+    },
+    {
+      "id": "la-clave-stereo-936",
+      "name": "La Clave Stereo 93.6",
+      "streamUrl": "https://stream.integracionvirtual.com/proxy/laclavestereo?mp=/stream",
+      "genre": "Musica Latinoamericana",
+      "description": "Musica Latinoamericana station from Spain.",
+      "logoUrl": "https://i0.wp.com/laclavestereo.es/wp-content/uploads/2023/02/favicon.png?resize=150%2C150&ssl=1",
+      "category": "LATINO"
+    },
+    {
+      "id": "onda-sevilla-radio",
+      "name": "Onda Sevilla Radio",
+      "streamUrl": "https://streaming2.elitecomunicacion.es:8630/stream?type=.mp3",
+      "genre": "Fandangos",
+      "description": "Fandangos station from Spain.",
+      "logoUrl": "",
+      "category": "ESPANOLA"
+    },
+    {
+      "id": "energía-flamenca",
+      "name": "Energía Flamenca",
+      "streamUrl": "https://axarquia.emisiononline.es/radio/8020/radio.mp3",
+      "genre": "50S",
+      "description": "50S station from Spain.",
+      "logoUrl": "https://axarquia.emisiononline.es/api/station/1/art/f749a55bc6c0fef98d8bf118-1677268114.jpg",
+      "category": "ESPANOLA"
+    },
+    {
+      "id": "radio-unión-catalunya",
+      "name": "Radio Unión Catalunya",
+      "streamUrl": "http://srv0435.lcinternet.com:9522/stream",
+      "genre": "Flamenco",
+      "description": "Flamenco station from Spain.",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/4253.v2.png",
+      "category": "ESPANOLA"
+    },
+    {
+      "id": "flamenco-fm",
+      "name": "Flamenco FM",
+      "streamUrl": "https://sonic.mediatelekom.net/8534/;",
+      "genre": "Flamenco",
+      "description": "Flamenco station from Spain.",
+      "logoUrl": "",
+      "category": "ESPANOLA"
+    },
+    {
+      "id": "deluxe-radio-flamenco-flow",
+      "name": "Deluxe Radio - Flamenco Flow",
+      "streamUrl": "https://stream.zeno.fm/z9fm6v2d6ehvv",
+      "genre": "Bachata",
+      "description": "Bachata station from Spain.",
+      "logoUrl": "",
+      "category": "ESPANOLA"
+    },
+    {
+      "id": "los-40-dance",
+      "name": "Los 40 Dance",
+      "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC",
+      "genre": "Dance",
+      "description": "Dance station from Spain.",
+      "logoUrl": "https://recursosweb.prisaradio.com/fotos/original/010002753887.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "remember-vip-radio",
+      "name": "Remember VIP Radio",
+      "streamUrl": "http://node-19.zeno.fm/471az1pu2nhvv?rj-ttl=5&aw_0_req_lsid=47ff91dffd57dbf75dd0fb53d70887a6&acu-uid=592123274268&bsw-uid=821f026b-0bba-437a-8608-4175e0f8681a&amb-uid=4433801850266558616&rj-tok=AAABgvsOIBIA01PqCt44uBvX-A&aw-uid=7d8ef8fede4e9d48810209d9211a4b12&dyn-uid=&dbm-uid=CAESEE2_JyH-nO_DIddQW1whFfI&mm-uid=ef936263-16b7-4900-8f84-e3367baa5653&triton-uid=cookie%3Ae618ff5c-77ba-49f3-ac6e-b9c6b093d00f&zs=l4i70_8iS4m6nNOBdKq6LA&an-uid=4758170041402249417",
+      "genre": "90S",
+      "description": "90S station from Spain.",
+      "logoUrl": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/apple-icon-120x120.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "holiday-gym-fm",
+      "name": "Holiday Gym FM",
+      "streamUrl": "http://holidaygym.emitironline.com/",
+      "genre": "Dance",
+      "description": "Dance station from Spain.",
+      "logoUrl": "",
+      "category": "DANCE"
+    },
+    {
+      "id": "remember-radio",
+      "name": "Remember Radio",
+      "streamUrl": "https://sm1.streamingmovil.com:2199/proxy/webrr?mp=/WEB",
+      "genre": "Dance Music",
+      "description": "Dance Music station from Spain.",
+      "logoUrl": "https://cdn-profiles.tunein.com/s219117/images/logod.jpg",
+      "category": "DANCE"
+    },
+    {
+      "id": "digital-hits-fm",
+      "name": "Digital Hits FM",
+      "streamUrl": "https://dhits.frilab.com:8443/dhits",
+      "genre": "Dance",
+      "description": "Dance station from Spain.",
+      "logoUrl": "",
+      "category": "DANCE"
+    },
+    {
+      "id": "hola-957-fm-1-costa-calma",
+      "name": "Hola 95.7 FM 1 Costa Calma",
+      "streamUrl": "http://5.135.183.124:8207/stream",
+      "genre": "Pop",
+      "description": "Pop station from Spain.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "la-mega-radio",
+      "name": "La Mega Radio",
+      "streamUrl": "http://streaming2.elitecomunicacion.es:8220//stream?type=.mp3",
+      "genre": "90S",
+      "description": "90S station from Spain.",
+      "logoUrl": "https://www.lamegamalaga.es/favicon.ico",
+      "category": "ROCK"
+    },
+    {
+      "id": "pepe-radio",
+      "name": "Pepe Radio",
+      "streamUrl": "http://server10.emitironline.com:8032/",
+      "genre": "Pop",
+      "description": "Pop station from Spain.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "inolvidable-fm",
+      "name": "Inolvidable FM",
+      "streamUrl": "https://uk1.streamingpulse.com/ssl/inolvidablefm",
+      "genre": "Oldies",
+      "description": "Oldies station from Spain.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "spectrum-fm-costa-almeria",
+      "name": "Spectrum FM Costa Almeria",
+      "streamUrl": "https://eu8.fastcast4u.com/proxy/almeria2?mp=/1",
+      "genre": "British",
+      "description": "British station from Spain.",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "free-fm-80s",
+      "name": "Free FM 80s",
+      "streamUrl": "https://freefm80.radioca.st/",
+      "genre": "#80S",
+      "description": "#80S station from Spain.",
+      "logoUrl": "https://freefmworld.com/assets/img/freefmworld-logo-oficial.jpg",
+      "category": "RETRO"
+    },
+    {
+      "id": "_funky-corner-radio-spain",
+      "name": "_Funky Corner Radio (Spain)",
+      "streamUrl": "https://ais-sa2.cdnstream1.com/2447_96.aac",
+      "genre": "70S",
+      "description": "70S station from Spain.",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "formula-10-musica",
+      "name": "FORMULA 10 MUSICA",
+      "streamUrl": "https://formula10musica.stream.laut.fm/formula10musica",
+      "genre": "80S",
+      "description": "80S station from Spain.",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "80s-super-dancefloor",
+      "name": "80s Super Dancefloor",
+      "streamUrl": "https://s41.myradiostream.com:33604/;",
+      "genre": "80S",
+      "description": "80S station from Spain.",
+      "logoUrl": "",
+      "category": "RETRO"
+    },
+    {
+      "id": "80s-90s-absolute-hits",
+      "name": "80s 90s Absolute Hits",
+      "streamUrl": "https://live.streamthe.world/absolutehits",
+      "genre": "80S",
+      "description": "80S station from Spain.",
+      "logoUrl": "https://mytuner-radio.com/favicon.ico",
+      "category": "RETRO"
+    },
+    {
+      "id": "esradio_aac",
+      "name": "esRadio_AAC",
+      "streamUrl": "http://livestreaming9.esradio.fm/aaclive32",
+      "genre": "News",
+      "description": "News station from Spain.",
+      "logoUrl": "",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-españa",
+      "name": "Radio España",
+      "streamUrl": "https://stream-280.surfernetwork.com/7ywx2u45vv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3eXd4MnU0NXZ2OHV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im5lV0ktREoyUk5LT2Rpa3hXRG1CLXciLCJpYXQiOjE3OTQ4OTA4MzQsImV4cCI6MTc5NDg5MDg5NH0.maTiy00TtY1KkpyR9QVFdLZ7F3JLTxX96fmI_8XG5kY",
+      "genre": "Información",
+      "description": "Información station from Spain.",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/9/109189.v2.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-nacional-de-españa-radio",
+      "name": "Radio Nacional de España - Radio 5 Todo noticias",
+      "streamUrl": "https://d131.rndfnk.com/star/crtve/rne5/main/mp3/128/stream.mp3?aggregator=tunein&cid=01GEP4MW5CAHPYP1EXHVKWFJ8W&sid=2OeE42hivuba6dTGvjnMGjKByQe&token=cdczXcnimVx4AY4iamqYbTMdu3cK7oBxmS2UQN9cWc0&tvf=pdPcDBxuVxdkMTMxLnJuZGZuay5jb20",
+      "genre": "News",
+      "description": "News station from Spain.",
+      "logoUrl": "https://img2.rtve.es/css//rtve.2021/i/rtve-logos/logos_cadenas/radio-5_color.svg",
+      "category": "NEWS"
+    },
+    {
+      "id": "rac1-1",
+      "name": "RAC1 +1",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_MES_1.mp3",
+      "genre": "Cultural",
+      "description": "Cultural station from Spain.",
+      "logoUrl": "https://www.rac1.cat/apple-touch-icon-120x120.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "cadena-ser-ràdio-barcelona",
+      "name": "Cadena SER - Ràdio Barcelona",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_BARCELONA.mp3",
+      "genre": "Entertainment",
+      "description": "Entertainment station from Spain.",
+      "logoUrl": "https://cadenaser00.epimg.net/favicon.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "talk-radio-europe",
+      "name": "Talk Radio Europe",
+      "streamUrl": "http://s3.yesstreaming.net:7014/stream",
+      "genre": "Eclectic",
+      "description": "Eclectic station from Spain.",
+      "logoUrl": "",
+      "category": "SPORT"
+    },
+    {
+      "id": "radio-marca-málaga",
+      "name": "Radio Marca Málaga",
+      "streamUrl": "http://malagafm.streaming-pro.com:8130/malagafmmobile",
+      "genre": "Live Sports",
+      "description": "Live Sports station from Spain.",
+      "logoUrl": "",
+      "category": "SPORT"
+    },
+    {
+      "id": "radio-esport-941",
+      "name": "Radio Esport 94.1",
+      "streamUrl": "http://streaming.radioesport914.com:8000/stream",
+      "genre": "Live Sports",
+      "description": "Live Sports station from Spain.",
+      "logoUrl": "",
+      "category": "SPORT"
+    },
+    {
+      "id": "tdp-tv",
+      "name": "TDP TV",
+      "streamUrl": "https://ztnr.rtve.es/ztnr/1712295.m3u8",
+      "genre": "Deportes",
+      "description": "Deportes station from Spain.",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Teledeporte.svg/1200px-Teledeporte.svg.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "cadena-ser-radio-zamora",
+      "name": "Cadena SER - Radio Zamora",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_ZAMORA.mp3",
+      "genre": "Advertising",
+      "description": "Advertising station from Spain.",
+      "logoUrl": "https://cadenaser.com/pf/resources/img/favicon.png?d=325",
+      "category": "SPORT"
+    },
+    {
+      "id": "hitz-90s-fm",
+      "name": "Hitz 90s FM",
+      "streamUrl": "https://stream.zeno.fm/1q3dwmd6yf8uv",
+      "genre": "Classical",
+      "description": "Classical station from Spain.",
+      "logoUrl": "",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "adagio-radio-hd",
+      "name": "Adagio Radio HD",
+      "streamUrl": "https://stream.tunerplay.com/radio/8010/adagioradioHD.mp3",
+      "genre": "Classical",
+      "description": "Classical station from Spain.",
+      "logoUrl": "https://static.wixstatic.com/media/d466c9_91c8e281e4a24260996aaa6009cabd5c~mv2.png/v1/fill/w_320,h_314,al_c,q_85,usm_4.00_1.00_0.00/adagio3.webp",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "radio-del-hogar-de-la-brisa",
+      "name": "Radio del Hogar de la Brisa",
+      "streamUrl": "http://stream.zeno.fm/4vwgvyq82k8uv",
+      "genre": "Arabic",
+      "description": "Arabic station from Spain.",
+      "logoUrl": "",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "free-fm-classical",
+      "name": "Free FM Classical",
+      "streamUrl": "https://stream.zeno.fm/x5jlpogsaedvv",
+      "genre": "#Classic",
+      "description": "#Classic station from Spain.",
+      "logoUrl": "https://lh4.googleusercontent.com/HfSLz552RQMB4g9q6nhDjNu7hxXICfX57tNy2RUYcrwMjZUhe3HeSIi5wChCRg3tdSlommLVX0UieP5n8J8L4vpKyXq3Xqv74FTyuwLmV3vrKOywjPY1zxgxG8d-Wp7K_A=w1280",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "xing-liming-palace-fenghuang-f",
+      "name": "Xing Liming Palace - FengHuang FM",
+      "streamUrl": "https://stream.zeno.fm/mqk26vrxshstv",
+      "genre": "Classical",
+      "description": "Classical station from Spain.",
+      "logoUrl": "https://zeno.fm/_ipx/_/https://images.zeno.fm/0qBSkNIB6RjXz4bKTpWhgOzgXzlAMC93B4CwnWmHYuE/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvOTkyYjE4ZTEtMzkzNy00OTk4LTk1ZjQtOTRjNDhjZmZlYzgyL2ltYWdlLz91PTE3MzQ4OTAxNDgwMDA.webp",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "radio-radio-network",
+      "name": "Radio Radio Network",
+      "streamUrl": "http://radioradio.es:8000/stream",
+      "genre": "Bossa",
+      "description": "Bossa station from Spain.",
+      "logoUrl": "",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "smooth-jazz-classics-by-cloud",
+      "name": "Smooth Jazz Classics by Cloud Jazz",
+      "streamUrl": "https://stream-57.zeno.fm/w3phtkukfg8uv?zs=90IfdbcARnS99_b8RaX9sQ&acu-uid=736851429618&dyn-uid=&an-uid=0&mm-uid=a42b63d5-b9eb-4f00-9692-60c79195c3a4&triton-uid=cookie%3A7e5c2d9b-9c30-46f6-b8b4-0354fd4dd340&amb-uid=3916839388731891724",
+      "genre": "Smooth Jazz",
+      "description": "Smooth Jazz station from Spain.",
+      "logoUrl": "https://img.sedoparking.com/templates/logos/sedo_logo.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "jazz-crusader",
+      "name": "Jazz Crusader",
+      "streamUrl": "https://jazzcrusader.stream.laut.fm/jazzcrusader",
+      "genre": "Acid Jazz",
+      "description": "Acid Jazz station from Spain.",
+      "logoUrl": "https://scontent-mty2-1.xx.fbcdn.net/v/t39.30808-6/475450305_594017990055290_4591500008743388319_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=Mu6SJyDo4t0Q7kNvgHfBg_v&_nc_oc=Adj9R7tSc5BBPlH57UC62f-Cnh86xgf2TC6UTQ0HAy3M6wn8uV-mZHL8kf1JEWZYuGc&_nc_zt=23&_nc_ht=scontent-mty2-1.xx&_nc_gid=AnMUs15mvAfbM0p04F0wfae&oh=00_AYE0WOGyxLt7E42lVR-Qhx_Bu3GZi9uvSA5m13PRKBmw_g&oe=67D3CA98",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "deliciousbeach-formentera-loun",
+      "name": "delicious.beach - formentera lounge radio",
+      "streamUrl": "https://server31435.streamplus.de/;stream.mp3",
+      "genre": "Bossa Nova",
+      "description": "Bossa Nova station from Spain.",
+      "logoUrl": "https://www.facebook.com/photo/?fbid=329078695877906&set=a.329078679211241",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "jfk-radio-ibiza",
+      "name": "JFK Radio Ibiza",
+      "streamUrl": "https://stream.aiir.com/7dsjltmny8cvv",
+      "genre": "Smooth Jazz",
+      "description": "Smooth Jazz station from Spain.",
+      "logoUrl": "https://jfkibiza.es/wp-content/uploads/2024/07/logo-retina.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "fórmula-cat",
+      "name": "Fórmula CAT",
+      "streamUrl": "https://stream.rubostudio.es/listen/cat/radio.mp3",
+      "genre": "Catalan Music",
+      "description": "Catalan Music station from Spain.",
+      "logoUrl": "https://stream.rubostudio.es/static/img/station_logos/b926514348c8411eaf916830babfca75.jpg",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "rne-radio-1-galicia",
+      "name": "RNE Radio 1 Galicia",
+      "streamUrl": "https://dispatcher.rndfnk.com/crtve/rne1/gal/mp3/high",
+      "genre": "Galicia",
+      "description": "Galicia broadcaster.",
+      "logoUrl": "",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "rne-radio-5-galicia",
+      "name": "RNE Radio 5 Galicia",
+      "streamUrl": "https://f141.rndfnk.com/star/crtve/rne5/lcg/mp3/128/stream.mp3?cid=01GEP53FAF08XXF9WHNDFYA8SJ&sid=3MD6CEqaVfsmg86gi9pruMpVu48&token=StY61jNCuYM_Ma7at3kv7LT0AA0iJ5g9GOq00Tjm7xE&tvf=4bKuQtK-6BhmMTQxLnJuZGZuay5jb20",
+      "genre": "Galicia",
+      "description": "Galicia broadcaster.",
+      "logoUrl": "",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-voz-compostela",
+      "name": "Radio Voz (Compostela)",
+      "streamUrl": "https://live.radiovoz.es/mp3/stream_santiago.mp3?source=web&JSESSIONID=B2F48ECDF937FC52DF9C6620C5562234&station=7&dial=Santiago_de_Compostela",
+      "genre": "Galicia",
+      "description": "Galicia broadcaster.",
+      "logoUrl": "",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-galega-música",
+      "name": "Radio Galega Música",
+      "streamUrl": "https://crtvg-radiogalega-musica-hls.flumotion.cloud/playlist.m3u8",
+      "genre": "Galicia",
+      "description": "Galicia broadcaster.",
+      "logoUrl": "https://d1oldvcs710rcb.cloudfront.net/fly/65d34d426dcc48cd806b5d7cbf038e3b.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "son-galicia-radio",
+      "name": "Son Galicia Radio",
+      "streamUrl": "https://crtvg-songalicia-hls.flumotion.cloud/chunklist_b300000.m3u8",
+      "genre": "Galicia",
+      "description": "Galicia broadcaster.",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Son_Galicia_Radio_%28CRTVG%29.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "xhmo-fm-939-radio-disney-morel",
+      "name": "XHMO-FM 93.9 \"Radio Disney\" Morelia, MC",
+      "streamUrl": "http://14623.live.streamtheworld.com:3690/XHMOFMAAC_SC",
+      "genre": "Morelia",
+      "description": "Morelia broadcaster.",
+      "logoUrl": "",
+      "category": "KIDS"
+    },
+    {
+      "id": "xhpop-fm-993-radio-disney-mexi",
+      "name": "XHPOP-FM 99.3 \"Radio Disney\" Mexico City, DF",
+      "streamUrl": "http://15053.live.streamtheworld.com/XHPOPFMAAC_SC",
+      "genre": "Ciudad Mexico",
+      "description": "Ciudad Mexico broadcaster.",
+      "logoUrl": "",
+      "category": "KIDS"
+    },
+    {
+      "id": "radio-disney-toluca-1021-fm-xh",
+      "name": "Radio Disney Toluca - 102.1 FM - XHTOM-FM - Grupo Siete - Toluca, Estado de México",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHTOMFMAAC.aac",
+      "genre": "102.1 Fm",
+      "description": "102.1 Fm broadcaster.",
+      "logoUrl": "https://mx.radiodisney.com/favicon.ico",
+      "category": "KIDS"
+    },
+    {
+      "id": "xhme-fm-895-radio-disney-puert",
+      "name": "XHME-FM 89.5 \"Radio Disney\" Puerto Vallarta, JA",
+      "streamUrl": "http://26423.live.streamtheworld.com/XHMEFMAAC_SC",
+      "genre": "Pop",
+      "description": "Pop broadcaster.",
+      "logoUrl": "",
+      "category": "KIDS"
+    },
+    {
+      "id": "xhrs-fm-901-radio-disney-puebl",
+      "name": "XHRS-FM 90.1 \"Radio Disney\" Puebla, PU",
+      "streamUrl": "http://16643.live.streamtheworld.com/XHRSFMAAC_SC",
+      "genre": "Dance",
+      "description": "Dance broadcaster.",
+      "logoUrl": "",
+      "category": "KIDS"
+    },
+    {
+      "id": "megastarfm",
+      "name": "MegaStarFM",
+      "streamUrl": "http://flucast04-h-cloud.flumotion.com/cope/megastar.mp3",
+      "genre": "Pop",
+      "description": "Pop radio station (ES).",
+      "logoUrl": "https://www.megastar.fm/estaticos/apple-touch-icon-192x192.png",
+      "category": "POP"
+    },
+    {
+      "id": "free-fm-classics",
+      "name": "Free FM Classics",
+      "streamUrl": "https://xxdelgado.radioca.st/",
+      "genre": "Clasicos",
+      "description": "Clasicos radio station (ES).",
+      "logoUrl": "",
+      "category": "POP"
+    },
+    {
+      "id": "la-mega-medelln-929-fm",
+      "name": "La Mega (Medellín) 92.9 FM",
+      "streamUrl": "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/632cb48f613bac0856b931ab",
+      "genre": "Entretenimiento",
+      "description": "Entretenimiento radio station (CO).",
+      "logoUrl": "",
+      "category": "LATINO"
+    },
+    {
+      "id": "mix-medelln-899-fm",
+      "name": "Mix (Medellín) 89.9 FM",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIX_MEDELLINAAC.aac",
+      "genre": "Merengue Bachata",
+      "description": "Merengue Bachata radio station (CO).",
+      "logoUrl": "https://mixradio.co/icon?b8748d2f62517688",
+      "category": "LATINO"
+    },
+    {
+      "id": "onda-menca-radio",
+      "name": "Onda Mencía Radio",
+      "streamUrl": "https://streaming12.elitecomunicacion.es:8146/stream",
+      "genre": "Community Radio",
+      "description": "Community Radio radio station (ES).",
+      "logoUrl": "https://webradiodirectory.com/wp-content/uploads/2021/01/93113d477c5245c7bf3a4e9786492728.jpg",
+      "category": "ESPANOLA"
+    },
+    {
+      "id": "frontera-radio",
+      "name": "FRONTERA RADIO",
+      "streamUrl": "https://relay.stream.enacast-cloud.com:30284/fronteraradioHD.mp3",
+      "genre": "Flamenco",
+      "description": "Flamenco radio station (ES).",
+      "logoUrl": "https://i.imgur.com/AvLDWo8.jpeg",
+      "category": "ESPANOLA"
+    },
+    {
+      "id": "mortalfm",
+      "name": "MortalFM",
+      "streamUrl": "http://server6.20comunicacion.com:8044/;",
+      "genre": "Dance",
+      "description": "Dance radio station (ES).",
+      "logoUrl": "",
+      "category": "DANCE"
+    },
+    {
+      "id": "vuelve-el-remember",
+      "name": "Vuelve el Remember",
+      "streamUrl": "https://cast1.asurahosting.com/proxy/javier1/stream",
+      "genre": "Dance",
+      "description": "Dance radio station (ES).",
+      "logoUrl": "https://images.radiovolna.net/_files/images/stations/425740/69b141b69904df121b64c02f16655639.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-bob",
+      "name": "RADIO BOB",
+      "streamUrl": "https://streams.radiobob.de/bob-national/mp3-192/homepage?mode=preroll&aw_0_1st.skey=1671400102&cb=286873666&aw_0_1st.playerid=radiobob_web&aw_0_req.userConsentV2=CPkIkEAPkIkEAAFADBDECvCsAP_AAEPAAAYgI9td_H__bW9j-f5_aft0eY1P9_rz7uQzDhfNk-4F3L_W_LwX52E7NF36tq4KmR4ku1LBIQNlHMHUDUmwaokVryHsak2cpSNKJ7BEknMZOydYGF9Pmxtj-QKY5v5_d3bx2D-t_9v-39z338VXn3d53-_02PDdV599Dfn9fR_b89KP9958v4v8_____3_e__3_74I9gEmGrcQBdmWODNoGEUCIEYVhIRQKACCgGFogIAHBwU7KwCfWECABAKAIwIgQ4AowIBAAAJAEhEAEgRYIAAARAIAAQAIAEIAGBgEFgBYGAQAAgGgYohQACBIAZEBEUpgQFQJBAS2VCCUFUhphAFWWAFAIjYKABEEgIpAAEBYOAYIkBKxYIEmKN8gBGCFAKJUIAgaADAAEEexEAGAAII9ioAMAAQR7GQAYAAgj2AAA.YAAAAAAAAAAA&aw_0_1st.kuid=kppidff_PQ5ovBN7&aw_0_1st.ksg=%5B%22vz9c46692%22%5D&listenerid=c47683ff451bdf8ebe068dea8a897b50",
+      "genre": "Rock",
+      "description": "Rock radio station (ES).",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "classic-rock-granada",
+      "name": "Classic Rock Granada",
+      "streamUrl": "https://streaming2.elitecomunicacion.es:8054/stream",
+      "genre": "Hard Rock",
+      "description": "Hard Rock radio station (ES).",
+      "logoUrl": "",
+      "category": "ROCK"
+    },
+    {
+      "id": "mi-amigo-radio-de-chte",
+      "name": "Mi Amigo Radio, de échte",
+      "streamUrl": "https://stan319bisbis.radioca.st/stream",
+      "genre": "60S",
+      "description": "60S radio station (ES).",
+      "logoUrl": "https://miamigoradio.es/favicon.ico",
+      "category": "RETRO"
+    },
+    {
+      "id": "free-fm-chill",
+      "name": "Free FM Chill",
+      "streamUrl": "https://stream.zeno.fm/fr76gzq1kv8uv",
+      "genre": "#Chill #80S #90S",
+      "description": "#Chill #80S #90S radio station (ES).",
+      "logoUrl": "https://lh6.googleusercontent.com/5492N1NnFOT61t3jxUzcLhggW0y1H3we4yX6sWaDcFocXuW5YvCY9EwmDYoDNULvGe9ImLh57W4ja_4nr9_gni1cSMFdjTf0QiHR0Rgk5yYILhGprUtJhF00ik6jtgxCJg=w1280",
+      "category": "RETRO"
+    },
+    {
+      "id": "cadena-ser-radio-vigo",
+      "name": "Cadena SER - Radio Vigo",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VIGO.mp3",
+      "genre": "Local Talk",
+      "description": "Local Talk radio station (ES).",
+      "logoUrl": "https://cadenaser.com/pf/resources/img/favicon.png?d=944",
+      "category": "NEWS"
+    },
+    {
+      "id": "cope-sevilla",
+      "name": "COPE + Sevilla",
+      "streamUrl": "http://wecast09-h-cloud.flumotion.com/copesedes/sevilla-mas.mp3",
+      "genre": "Local News",
+      "description": "Local News radio station (ES).",
+      "logoUrl": "",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-marca-asturias",
+      "name": "Radio MARCA Asturias",
+      "streamUrl": "https://streaming.enacast.com/radiomarcaasturiasHD.mp3",
+      "genre": "Live Sports",
+      "description": "Live Sports radio station (ES).",
+      "logoUrl": "https://www.marca.com/favicon.ico",
+      "category": "SPORT"
+    },
+    {
+      "id": "alzira-rdio-1079-fm",
+      "name": "Alzira ràdio 107.9 FM",
+      "streamUrl": "https://alziraradiomob.streaming-pro.com:6172/alziraradio.mp3",
+      "genre": "Deportes",
+      "description": "Deportes radio station (ES).",
+      "logoUrl": "https://alziraradio.com/wp-content/uploads/2019/03/web-alzira-radio-noticies-esports-entreteniment.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "radio-murta",
+      "name": "Radio Murta",
+      "streamUrl": "https://stream.recasound.es/proxy/radiomurta/stream",
+      "genre": "Classical",
+      "description": "Classical radio station (ES).",
+      "logoUrl": "",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "radio-campillos",
+      "name": "Radio Campillos",
+      "streamUrl": "https://srv7031.dns-lcinternet.com:8074/stream",
+      "genre": "Classical",
+      "description": "Classical radio station (ES).",
+      "logoUrl": "",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "candil-radio",
+      "name": "Candil Radio",
+      "streamUrl": "https://candilradio.com/liveradio/candil/live.mp3",
+      "genre": "24 Horas",
+      "description": "24 Horas radio station (ES).",
+      "logoUrl": "https://candilradio.com/wp-content/uploads/2019/12/roundlogo.gif",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-callao-madrid",
+      "name": "Radio Callao Madrid",
+      "streamUrl": "https://server8.emitironline.com:18176/stream",
+      "genre": "Jazz",
+      "description": "Jazz radio station (ES).",
+      "logoUrl": "https://radiocallao.es/wp-content/uploads/2023/10/SoyCallaoCirculo.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-lder-santiago",
+      "name": "Radio Líder Santiago",
+      "streamUrl": "https://server8.emitironline.com:18520/stream",
+      "genre": "Galicia",
+      "description": "Galicia radio station (ES).",
+      "logoUrl": "https://www.cxradio.com.br/img/Radio/Logo/931d72949d13bf3d7499e1550371871a.webp",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radiofusion",
+      "name": "Radiofusion",
+      "streamUrl": "https://srv7031.dns-lcinternet.com/8032/stream",
+      "genre": "Galicia",
+      "description": "Galicia radio station (ES).",
+      "logoUrl": "https://graph.facebook.com/Radiofusionga/picture?width=200&height=200",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "radio-disney-argentina-943-c",
+      "name": "Radio Disney Argentina 94.3. Ciudad de Buenos Aires",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA.mp3",
+      "genre": "Kids",
+      "description": "Kids radio station (AR).",
+      "logoUrl": "",
+      "category": "KIDS"
+    },
+    {
+      "id": "radio-disney-argentina-fm-94",
+      "name": "Radio Disney - Argentina FM 94.3",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA_ADP.aac",
+      "genre": "Kids",
+      "description": "Kids radio station (AR).",
+      "logoUrl": "https://ar.radiodisney.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FLogoPlayer.94eccc39.jpg&w=320&q=75",
+      "category": "KIDS"
+    }
+  ]
+}
