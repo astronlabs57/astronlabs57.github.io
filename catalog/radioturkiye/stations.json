@@ -7,7 +7,7 @@
       "streamUrl": "https://dygedge.radyotvonline.net/kralpop/playlist.m3u8",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop hitleri",
-      "logoUrl": "https://cdn1.kralmuzik.com.tr/media/content/19-05/20/kralpop.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/kral_pop.png",
       "category": "TURKISH_POP"
     },
     {
@@ -16,7 +16,7 @@
       "streamUrl": "https://listen.powerapp.com.tr/powerturk/mpeg/icecast.audio",
       "genre": "Türkçe Pop",
       "description": "Yeni Türkçe pop",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/7/13487.v20.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/power_turk.png",
       "category": "TURKISH_POP"
     },
     {
@@ -25,7 +25,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FMAAC.aac",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop ve hit şarkılar",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/13586.v15.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/super_fm.png",
       "category": "TURKISH_POP"
     },
     {
@@ -34,7 +34,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURKAAC.aac",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop ve aşk şarkıları",
-      "logoUrl": "https://mediacdns.karnaval.com/media/station_media/4/logos/meta_image.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/joy_turk.png",
       "category": "TURKISH_POP"
     },
     {
@@ -43,7 +43,7 @@
       "streamUrl": "https://ssldyg.radyotvonline.com/best/bestfm.stream/playlist.m3u8",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop ve sohbet",
-      "logoUrl": "https://www.bestfm.com.tr/wp-content/uploads/2024/12/LOGOWHITE-2-1.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/best_fm.png",
       "category": "TURKISH_POP"
     },
     {
@@ -52,7 +52,7 @@
       "streamUrl": "https://turkmedya.radyotvonline.net/alemfmaac",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop ve eğlence",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/2/14962.v10.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/alem_fm.png",
       "category": "TURKISH_POP"
     },
     {
@@ -61,7 +61,7 @@
       "streamUrl": "https://ssldyg2.radyotvonline.com/live/numberoneturk.stream/playlist.m3u8",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop hitleri",
-      "logoUrl": "https://www.numberone.com.tr/wp-content/uploads/2015/11/cropped-logo-e1454574774772-180x180.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/number1_turk.png",
       "category": "TURKISH_POP"
     },
     {
@@ -70,7 +70,7 @@
       "streamUrl": "https://live.radyofenomen.com/fenomenturk/128/icecast.audio",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop hitleri",
-      "logoUrl": "https://cdn.radyofenomen.com/artwork/logo20.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/fenomen_turk.png",
       "category": "TURKISH_POP"
     },
     {
@@ -79,7 +79,7 @@
       "streamUrl": "https://ssl4.radyotvonline.com/radyohome/palfmhome.stream/playlist.m3u8",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop",
-      "logoUrl": "https://ik.imagekit.io/eywz9hvpg/pal/media/station/3/logo_square.png?tr=w-300",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/pal_fm.png",
       "category": "TURKISH_POP"
     },
     {
@@ -88,7 +88,7 @@
       "streamUrl": "https://radyoviva.radyotvonline.net/radyovivaaac",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop ve nostalji",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/2/14942.v8.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_viva.png",
       "category": "TURKISH_POP"
     },
     {
@@ -97,7 +97,7 @@
       "streamUrl": "https://radyo.duhnet.tv/radyod",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop",
-      "logoUrl": "https://cdn-radiotime-logos.tunein.com/s14264d.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_d.png",
       "category": "TURKISH_POP"
     },
     {
@@ -106,7 +106,7 @@
       "streamUrl": "https://showradyo.radyotvonline.net/showradyoaac/",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop ve arabesk",
-      "logoUrl": "https://i.showradyo.com.tr/2/96/96/images/2025/07/28/show-radyo-logo-siyah-kare-1080x1080-3FlYmzPm.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/show_radyo.png",
       "category": "TURKISH_POP"
     },
     {
@@ -115,7 +115,7 @@
       "streamUrl": "https://moondigitaledge.radyotvonline.net/radyo7/playlist.m3u8",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/9/14959.v10.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_7.png",
       "category": "TURKISH_POP"
     },
     {
@@ -124,7 +124,7 @@
       "streamUrl": "https://trt.radyotvonline.net/trt_fm.aac",
       "genre": "Türkçe Pop",
       "description": "TRT'nin pop müzik radyosu",
-      "logoUrl": "https://trt-public-static.trt.com.tr/eradyo/public/dm_upload/modul2/dd24ba9f-7f22-4b79-a226-9704169bd953.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/trt_fm.png",
       "category": "TURKISH_POP"
     },
     {
@@ -133,7 +133,7 @@
       "streamUrl": "https://kiss.radyotvonline.net/kissturk",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop",
-      "logoUrl": "https://kissapp.com.tr/content/files/IIMG_BE9E7FDE-27B7-466A-BE72-C344A3DCCD4C.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/kiss_turk.png",
       "category": "TURKISH_POP"
     },
     {
@@ -142,7 +142,7 @@
       "streamUrl": "https://trkvz-radyolar.ercdn.net/radyoturkuvaz/playlist.m3u8",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/0/68430.v7.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_turkuvaz.png",
       "category": "TURKISH_POP"
     },
     {
@@ -151,7 +151,7 @@
       "streamUrl": "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8",
       "genre": "Nostalji",
       "description": "Türkçe nostalji şarkıları",
-      "logoUrl": "https://ik.imagekit.io/eywz9hvpg/pal/media/station/2/logo_square.png?tr=w-300",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/pal_nostalji.png",
       "category": "TURKISH_POP"
     },
     {
@@ -160,7 +160,7 @@
       "streamUrl": "https://moondigitalmaster.radyotvonline.net/90lar/playlist.m3u8",
       "genre": "90'lar Türkçe Pop",
       "description": "90'ların Türkçe pop şarkıları",
-      "logoUrl": "https://static.radyohome.com/media/site_settings/meta_image_16_9.jpg?v=010523080000",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_90lar.png",
       "category": "TURKISH_POP"
     },
     {
@@ -169,7 +169,7 @@
       "streamUrl": "https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8",
       "genre": "Türkçe Dans",
       "description": "Türkçe dans ve remix",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/2/81252.v4.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/powerturk_dans.png",
       "category": "TURKISH_POP"
     },
     {
@@ -178,7 +178,7 @@
       "streamUrl": "https://stream.radyo45lik.com:4545/",
       "genre": "Nostalji",
       "description": "70'ler, 80'ler ve 90'lar",
-      "logoUrl": "https://radyo45lik.com/wp-content/uploads/2022/11/45lik-logo_2020-sade_guncel-fav2.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_45lik.png",
       "category": "TURKISH_POP"
     },
     {
@@ -187,7 +187,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MYDONOSE128AAC.aac",
       "genre": "Türkçe Pop",
       "description": "Türkçe ve yabancı pop",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/13791.v15.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_mydonose.png",
       "category": "TURKISH_POP"
     },
     {
@@ -196,7 +196,7 @@
       "streamUrl": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
       "genre": "Arabesk / Fantezi",
       "description": "Arabesk, fantezi ve Türk müziği",
-      "logoUrl": "https://cdn1.kralmuzik.com.tr/media/content/19-05/17/kralfm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/kral_fm.png",
       "category": "ARABESK"
     },
     {
@@ -205,7 +205,7 @@
       "streamUrl": "https://yayin.arabeskfm.biz:8042/stream",
       "genre": "Arabesk",
       "description": "Arabesk şarkılar",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/8/61078.v9.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/arabesk_fm.png",
       "category": "ARABESK"
     },
     {
@@ -214,7 +214,7 @@
       "streamUrl": "https://live.radyositesihazir.com:10997/stream",
       "genre": "Arabesk",
       "description": "Yeni nesil arabesk",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/2/68492.v23.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/damar_turk.png",
       "category": "ARABESK"
     },
     {
@@ -223,7 +223,7 @@
       "streamUrl": "https://radio.guventechnology.com/9334/stream",
       "genre": "Arabesk",
       "description": "Arabesk ve damar şarkılar",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/4/88514.v4.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/ulusal_arabesk.png",
       "category": "ARABESK"
     },
     {
@@ -232,7 +232,7 @@
       "streamUrl": "https://yayin.radyoarabesk.com.tr:8000/stream",
       "genre": "Arabesk",
       "description": "Arabesk ve fantezi",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/111526.v1.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_arabesk.png",
       "category": "ARABESK"
     },
     {
@@ -241,7 +241,7 @@
       "streamUrl": "https://sslyayin.radyoyayini.com:7067/stream",
       "genre": "Arabesk / Fantezi",
       "description": "Kayseri'den arabesk ve fantezi",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/0/16110.v7.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/gozde_fm.png",
       "category": "ARABESK"
     },
     {
@@ -250,7 +250,7 @@
       "streamUrl": "https://yayin.hemdemradyo.com/",
       "genre": "Arabesk / Halk",
       "description": "Arabesk, fantezi ve türkü",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/111873.v7.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/hemdem_radyo.png",
       "category": "ARABESK"
     },
     {
@@ -259,7 +259,7 @@
       "streamUrl": "https://rd-trtturku.medya.trt.com.tr/master.m3u8",
       "genre": "Türk Halk Müziği",
       "description": "TRT'nin türkü radyosu",
-      "logoUrl": "https://www.trtdinle.com/icon-192x192.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/trt_turku.png",
       "category": "HALK"
     },
     {
@@ -268,7 +268,7 @@
       "streamUrl": "https://yayin.radyoseymen.com.tr:1070/stream",
       "genre": "Türk Halk Müziği",
       "description": "Türküler ve bozlaklar",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/7/16257.v15.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_seymen.png",
       "category": "HALK"
     },
     {
@@ -277,7 +277,7 @@
       "streamUrl": "https://yayin.turkhosted.com/4591/stream",
       "genre": "Türk Halk Müziği",
       "description": "Türkülerin doğru adresi",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/13486.v6.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/turku_radyo.png",
       "category": "HALK"
     },
     {
@@ -286,7 +286,7 @@
       "streamUrl": "http://37.247.98.8/stream/22/;",
       "genre": "Türk Halk Müziği",
       "description": "Türküler",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/13486.v6.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_turku.png",
       "category": "HALK"
     },
     {
@@ -295,7 +295,7 @@
       "streamUrl": "https://server7.streamserver24.com/proxy/turkiyemfm?mp=/stream",
       "genre": "Türk Halk Müziği",
       "description": "Türkü ve halk müziği",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/5/43005.v10.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/turkiyem_fm.png",
       "category": "HALK"
     },
     {
@@ -304,7 +304,7 @@
       "streamUrl": "https://moondigitalmaster.radyotvonline.net/egehavalari/playlist.m3u8",
       "genre": "Yöresel",
       "description": "Ege türküleri ve zeybekler",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/9/76639.v5.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/ege_havalari.png",
       "category": "HALK"
     },
     {
@@ -313,7 +313,7 @@
       "streamUrl": "https://moondigitaledge.radyotvonline.net/karadenizfm/playlist.m3u8",
       "genre": "Yöresel",
       "description": "Karadeniz türküleri",
-      "logoUrl": "https://static.wixstatic.com/media/9477e9_88c8630d8926464eac285c1df9d8ce54~mv2.png/v1/fill/w_350,h_350,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/karadeniz-fm-logopng.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/karadeniz_fm.png",
       "category": "HALK"
     },
     {
@@ -322,7 +322,7 @@
       "streamUrl": "https://officialbabaradyo.radyotvonline.net/babaofficial",
       "genre": "Türk Halk Müziği",
       "description": "Türkü ve halk müziği",
-      "logoUrl": "https://www.babaradyo.com/wp-content/uploads/2025/01/cropped-baba-radyo-23-180x180.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/baba_radyo.png",
       "category": "HALK"
     },
     {
@@ -331,7 +331,7 @@
       "streamUrl": "https://trkvz-radyolar.ercdn.net/turkuvazanadolu/playlist.m3u8",
       "genre": "Türk Halk Müziği",
       "description": "Anadolu türküleri",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/7/68427.v10.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/turkuvaz_anadolu.png",
       "category": "HALK"
     },
     {
@@ -340,7 +340,7 @@
       "streamUrl": "https://radio-trtmemleketimfm.medya.trt.com.tr/master.m3u8",
       "genre": "Türk Halk Müziği",
       "description": "Yurt dışındaki Türklere türküler",
-      "logoUrl": "https://trt-public-static.trt.com.tr/eradyo/public/dm_upload/modul2/34a7a0ae-669e-4449-9f60-ad17563021c8.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/trt_memleketim.png",
       "category": "HALK"
     },
     {
@@ -349,7 +349,7 @@
       "streamUrl": "https://rd-trtnagme.medya.trt.com.tr/master.m3u8",
       "genre": "Türk Sanat Müziği",
       "description": "TRT'nin sanat müziği radyosu",
-      "logoUrl": "https://cdn-i.pr.trt.com.tr/trtdinle//w768/q70/12467465.jpeg",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/trt_nagme.png",
       "category": "SANAT"
     },
     {
@@ -358,7 +358,7 @@
       "streamUrl": "https://dijimedya.radyotvonline.net/radyomusiki",
       "genre": "Türk Sanat Müziği",
       "description": "Klasik Türk musikisi",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/0/95600.v1.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_musiki.png",
       "category": "SANAT"
     },
     {
@@ -367,7 +367,7 @@
       "streamUrl": "https://trkvz-radyolar.ercdn.net/turkuvazmusiki/playlist.m3u8",
       "genre": "Türk Sanat Müziği",
       "description": "Sanat müziği ve şarkılar",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/0/95600.v1.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/turkuvaz_musiki.png",
       "category": "SANAT"
     },
     {
@@ -376,7 +376,7 @@
       "streamUrl": "https://yayin.jumboserver.net:9100/stream",
       "genre": "Türk Sanat Müziği",
       "description": "Alaturka ve fasıl",
-      "logoUrl": "https://radyoalaturka.com.tr/site/assets/img/alaturkaLogo.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_alaturka.png",
       "category": "SANAT"
     },
     {
@@ -385,7 +385,7 @@
       "streamUrl": "https://rd-trtradyo3.medya.trt.com.tr/master.m3u8",
       "genre": "Klasik / Caz",
       "description": "Klasik müzik, caz ve dünya müziği",
-      "logoUrl": "https://cdn-i.pr.trt.com.tr/trtdinle//w360/q70/12467462.jpeg",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/trt_radyo_3.png",
       "category": "SANAT"
     },
     {
@@ -394,7 +394,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/BORUSAN_KLASIKAAC.aac",
       "genre": "Klasik Müzik",
       "description": "Klasik müzik",
-      "logoUrl": "https://mediacdns.karnaval.com/media/station_media/11/logos/meta_image.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/borusan_klasik.png",
       "category": "SANAT"
     },
     {
@@ -403,7 +403,7 @@
       "streamUrl": "https://ssl4.radyotvonline.com/radyohome/klasikhome.stream_aac/playlist.m3u8",
       "genre": "Klasik Müzik",
       "description": "Klasik müzik",
-      "logoUrl": "https://static.radyohome.com/media/site_settings/meta_image_16_9.jpg?v=010523080000",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/home_klasik.png",
       "category": "SANAT"
     },
     {
@@ -412,7 +412,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FMAAC.aac",
       "genre": "Yabancı Hit",
       "description": "Yabancı hitler",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/4/13694.v13.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/metro_fm.png",
       "category": "HITS"
     },
     {
@@ -421,7 +421,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_FMAAC.aac",
       "genre": "Yabancı Slow / Pop",
       "description": "Yabancı aşk şarkıları",
-      "logoUrl": "https://mediacdns.karnaval.com/media/station_media/3/logos/meta_image.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/joy_fm.png",
       "category": "HITS"
     },
     {
@@ -430,7 +430,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIOAAC.aac",
       "genre": "Yabancı Hit",
       "description": "Pop, rock ve yeni hitler",
-      "logoUrl": "https://mediacdns.karnaval.com/media/station_media/15/logos/meta_image.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/virgin_radio.png",
       "category": "HITS"
     },
     {
@@ -439,7 +439,7 @@
       "streamUrl": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
       "genre": "Yabancı Hit",
       "description": "Yabancı hitler",
-      "logoUrl": "https://cdn.powergroup.com.tr/image/100x100/powerapp/channels/v3/inverse/logo_37.png?v=716",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/power_fm.png",
       "category": "HITS"
     },
     {
@@ -448,7 +448,7 @@
       "streamUrl": "https://listen.powerapp.com.tr/powerextralounge/abr/powerextralounge/96/playlist.m3u8",
       "genre": "Yabancı Pop",
       "description": "Yabancı pop klasikleri",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/7/67767.v10.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/power_pop.png",
       "category": "HITS"
     },
     {
@@ -457,7 +457,7 @@
       "streamUrl": "https://listen.powerapp.com.tr/powerdance/mpeg/icecast.audio",
       "genre": "Dans",
       "description": "Dans ve elektronik müzik",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/8/16178.v11.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/power_dance.png",
       "category": "HITS"
     },
     {
@@ -466,7 +466,7 @@
       "streamUrl": "https://ssldyg2.radyotvonline.com/live/numberonefm.stream/playlist.m3u8",
       "genre": "Yabancı Hit",
       "description": "Yabancı hitler",
-      "logoUrl": "https://www.numberone.com.tr/wp-content/uploads/2015/11/cropped-logo-e1454574774772-180x180.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/number1_fm.png",
       "category": "HITS"
     },
     {
@@ -475,7 +475,7 @@
       "streamUrl": "https://live.radyofenomen.com/fenomen/128/icecast.audio",
       "genre": "Yabancı Hit",
       "description": "Yabancı hitler",
-      "logoUrl": "https://cdn.radyofenomen.com/artwork/logo20.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_fenomen.png",
       "category": "HITS"
     },
     {
@@ -484,7 +484,7 @@
       "streamUrl": "https://moondigitaledge.radyotvonline.net/palstation/playlist.m3u8",
       "genre": "Yabancı Hit",
       "description": "Yabancı pop ve dans",
-      "logoUrl": "https://ik.imagekit.io/eywz9hvpg/pal/media/station/1/logo_square.png?tr=w-300",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/pal_station.png",
       "category": "HITS"
     },
     {
@@ -493,7 +493,7 @@
       "streamUrl": "https://edge1.radyotvonline.net/shoutcast/play/fg",
       "genre": "Elektronik",
       "description": "Elektronik dans müziği",
-      "logoUrl": "https://i1.sndcdn.com/avatars-6lAdUGxB5DjlvwWt-6IBY7g-t200x200.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/fg_938.png",
       "category": "HITS"
     },
     {
@@ -502,7 +502,7 @@
       "streamUrl": "https://dygedge.radyotvonline.net/radyoeksen/playlist.m3u8",
       "genre": "Rock / Alternatif",
       "description": "Rock ve alternatif",
-      "logoUrl": "https://play-lh.googleusercontent.com/mZJAkKjMR2K7fgYclmBl5rJP7oBcd_sMOnI-E0KrB56UO0Ew7bYUWgWijJ5xTOB_mKk",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_eksen.png",
       "category": "ROCK_ALT"
     },
     {
@@ -511,7 +511,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_ROCK_SC",
       "genre": "Türkçe Rock",
       "description": "Türkçe rock",
-      "logoUrl": "https://mediacdns.karnaval.com/media/station_media/22/logos/meta_image.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/joyturk_rock.png",
       "category": "ROCK_ALT"
     },
     {
@@ -520,7 +520,7 @@
       "streamUrl": "https://rockfm.rockfm.com.tr:9450/stream",
       "genre": "Rock",
       "description": "Rock klasikleri",
-      "logoUrl": "https://rockfm.com.tr/wp-content/uploads/2021/10/cropped-rockfm_logo_2022_1a-e1634403995211-180x180.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/rock_fm.png",
       "category": "ROCK_ALT"
     },
     {
@@ -529,7 +529,7 @@
       "streamUrl": "https://yayin5.radyohizmeti.com/8090/stream",
       "genre": "Rock / Metal",
       "description": "Rock ve metal",
-      "logoUrl": "https://turkrockfm.com/wp-content/uploads/2023/01/turkrockfm-small-logo.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/turk_rock_fm.png",
       "category": "ROCK_ALT"
     },
     {
@@ -538,7 +538,7 @@
       "streamUrl": "https://stream3.radyoodtu.com.tr/rock",
       "genre": "Rock",
       "description": "ODTÜ'den rock",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/7/76147.v4.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_odtu_rock.png",
       "category": "ROCK_ALT"
     },
     {
@@ -547,7 +547,7 @@
       "streamUrl": "https://stream.34bit.net/ar.aac",
       "genre": "Alternatif / Dünya",
       "description": "Bağımsız topluluk radyosu",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/76636.v5.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/acik_radyo.png",
       "category": "ROCK_ALT"
     },
     {
@@ -556,7 +556,7 @@
       "streamUrl": "https://listen.powerapp.com.tr/powerturkrock/mpeg/icecast.audio",
       "genre": "Türkçe Rock",
       "description": "Türkçe rock ve alternatif",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/16241.v14.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/powerturk_rock.png",
       "category": "ROCK_ALT"
     },
     {
@@ -565,7 +565,7 @@
       "streamUrl": "https://listen.powerapp.com.tr/powerturkslow/mpeg/icecast.audio",
       "genre": "Slow",
       "description": "Türkçe slow şarkılar",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/9/16269.v12.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/slow_turk.png",
       "category": "SLOW"
     },
     {
@@ -574,7 +574,7 @@
       "streamUrl": "https://listen.powerapp.com.tr/powerturkslow/mpeg/icecast.audio",
       "genre": "Slow",
       "description": "Türkçe slow",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/16241.v14.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/powerturk_slow.png",
       "category": "SLOW"
     },
     {
@@ -583,7 +583,7 @@
       "streamUrl": "https://listen.powerapp.com.tr/powerlove/mpeg/icecast.audio",
       "genre": "Romantik",
       "description": "Yabancı aşk şarkıları",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/16163.v17.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/power_love.png",
       "category": "SLOW"
     },
     {
@@ -592,7 +592,7 @@
       "streamUrl": "https://hepsibest.radyotvonline.net/bestslow",
       "genre": "Slow",
       "description": "Slow şarkılar",
-      "logoUrl": "https://www.bestfm.com.tr/wp-content/uploads/2025/02/cropped-best-slider-180x180.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/best_slow.png",
       "category": "SLOW"
     },
     {
@@ -601,7 +601,7 @@
       "streamUrl": "https://yayin.kalpfm.com:8080/",
       "genre": "Slow / Nostalji",
       "description": "Duygusal ve nostaljik şarkılar",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/20516.v4.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/kalp_fm.png",
       "category": "SLOW"
     },
     {
@@ -610,7 +610,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK128AAC.aac",
       "genre": "Akustik",
       "description": "Akustik Türkçe şarkılar",
-      "logoUrl": "https://mediacdns.karnaval.com/media/station_media/9/logos/meta_image.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/joyturk_akustik.png",
       "category": "SLOW"
     },
     {
@@ -619,7 +619,7 @@
       "streamUrl": "https://live.radyofenomen.com/fenomenakustik/abr/fenomenakustik/128/chunks.m3u8",
       "genre": "Akustik",
       "description": "Akustik şarkılar",
-      "logoUrl": "https://cdn.radyofenomen.com/artwork/logo20.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/fenomen_akustik.png",
       "category": "SLOW"
     },
     {
@@ -628,7 +628,7 @@
       "streamUrl": "https://listen.powerapp.com.tr/powerturkakustik/mpeg/icecast.audio",
       "genre": "Akustik",
       "description": "Akustik Türkçe pop",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/16241.v14.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/powerturk_akustik.png",
       "category": "SLOW"
     },
     {
@@ -637,7 +637,7 @@
       "streamUrl": "https://trt.radyotvonline.net/trt_haber.aac",
       "genre": "Haber",
       "description": "Haber ve güncel",
-      "logoUrl": "https://trt-public-static.trt.com.tr/eradyo/public/dm_upload/modul2/20d0b80f-bb7a-4fcb-9a61-88662ebcb2dc.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/trt_radyo_haber.png",
       "category": "NEWS"
     },
     {
@@ -646,7 +646,7 @@
       "streamUrl": "https://trt.radyotvonline.net/trt_1.aac",
       "genre": "Haber / Kültür",
       "description": "Haber, kültür ve sohbet",
-      "logoUrl": "https://www.trtdinle.com/icon-192x192.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/trt_radyo_1.png",
       "category": "NEWS"
     },
     {
@@ -655,7 +655,7 @@
       "streamUrl": "https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8",
       "genre": "Haber",
       "description": "Haber ve gündem",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/16106.v7.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/cnn_turk.png",
       "category": "NEWS"
     },
     {
@@ -664,7 +664,7 @@
       "streamUrl": "https://haberturkradyo.radyotvonline.net/haberturkradyo",
       "genre": "Haber",
       "description": "Haber ve ekonomi",
-      "logoUrl": "https://www.haberturkradyo.com.tr/wp-content/uploads/2017/07/cropped-RADYO_LOGO_Son-180x180.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/haberturk_radyo.png",
       "category": "NEWS"
     },
     {
@@ -673,7 +673,7 @@
       "streamUrl": "http://ntvrdwmp.radyotvonline.com/",
       "genre": "Haber",
       "description": "Haber ve sohbet",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/15013.v3.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/ntv_radyo.png",
       "category": "NEWS"
     },
     {
@@ -682,7 +682,7 @@
       "streamUrl": "https://bloomberghtradyo.radyotvonline.net/bloomberghtradyo",
       "genre": "Ekonomi",
       "description": "Ekonomi ve piyasalar",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/0/88720.v6.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/bloomberg_ht.png",
       "category": "NEWS"
     },
     {
@@ -691,7 +691,7 @@
       "streamUrl": "https://moondigitaledge.radyotvonline.net/kafaradyo/playlist.m3u8",
       "genre": "Sohbet",
       "description": "Sohbet ve mizah",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/78871.v9.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/kafa_radyo.png",
       "category": "NEWS"
     },
     {
@@ -700,7 +700,7 @@
       "streamUrl": "https://icecasttgrt.ihlasdigitalassets.com/tgrtfm",
       "genre": "Haber / Müzik",
       "description": "Haber, sohbet ve müzik",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/2/15292.v11.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/tgrt_fm.png",
       "category": "NEWS"
     },
     {
@@ -709,7 +709,7 @@
       "streamUrl": "https://moondigitaledge.radyotvonline.net/radyospor/playlist.m3u8",
       "genre": "Spor",
       "description": "Spor yorum ve maç anlatımı",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/8/14208.v8.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_spor.png",
       "category": "SPORT"
     },
     {
@@ -718,7 +718,7 @@
       "streamUrl": "https://ligradyo.radyotvonline.net/ligradyo",
       "genre": "Spor",
       "description": "Spor ve maç yayınları",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/7/68567.v9.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/lig_radyo.png",
       "category": "SPORT"
     },
     {
@@ -727,7 +727,7 @@
       "streamUrl": "https://edge1.radyotvonline.net/shoutcast/play/radyogol",
       "genre": "Spor",
       "description": "Futbol ve spor",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/83221.v10.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_gol.png",
       "category": "SPORT"
     },
     {
@@ -736,7 +736,7 @@
       "streamUrl": "https://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8",
       "genre": "Spor",
       "description": "Spor haberleri ve yorum",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/68446.v10.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/a_spor.png",
       "category": "SPORT"
     },
     {
@@ -745,7 +745,7 @@
       "streamUrl": "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8",
       "genre": "Dini",
       "description": "Dini sohbet ve ilahiler",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/2/68082.v21.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/diyanet_radyo.png",
       "category": "DINI"
     },
     {
@@ -754,7 +754,7 @@
       "streamUrl": "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8",
       "genre": "Kur'an",
       "description": "Kur'an-ı Kerim tilaveti",
-      "logoUrl": "https://diyanetkuranradyo.com/assets/13d17ca8-639c-422d-a123-1e44ebb26841",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/diyanet_kuran.png",
       "category": "DINI"
     },
     {
@@ -763,7 +763,7 @@
       "streamUrl": "https://anadolu.liderhost.com.tr/8106/stream",
       "genre": "İlahi",
       "description": "İlahiler ve dini sohbet",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/6/76636.v5.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_nida.png",
       "category": "DINI"
     },
     {
@@ -772,7 +772,7 @@
       "streamUrl": "https://api-tv5.yayin.com.tr:8002/mp3",
       "genre": "Dini",
       "description": "Dini sohbet ve ilahiler",
-      "logoUrl": "https://www.erkamradyo.com/images/logos/logo.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/erkam_radyo.png",
       "category": "DINI"
     },
     {
@@ -781,7 +781,7 @@
       "streamUrl": "https://icecast.netmedya.net/lalegulfm",
       "genre": "Dini",
       "description": "Dini sohbet ve ilahiler",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/68601.v9.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/lalegul_fm.png",
       "category": "DINI"
     },
     {
@@ -790,7 +790,7 @@
       "streamUrl": "https://tv-trtcocuk.medya.trt.com.tr/master_360.m3u8",
       "genre": "Çocuk",
       "description": "TRT Çocuk kanalının canlı sesi",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/7/93877.v3.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/trt_cocuk.png",
       "category": "KIDS"
     },
     {
@@ -799,7 +799,7 @@
       "streamUrl": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_360.m3u8",
       "genre": "Çocuk",
       "description": "Çocuklar için değerler eğitimi",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/2/68082.v21.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/trt_diyanet_cocuk.png",
       "category": "KIDS"
     },
     {
@@ -808,7 +808,7 @@
       "streamUrl": "https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8",
       "genre": "Türkçe Rap",
       "description": "Türkçe rap ve hip-hop",
-      "logoUrl": "https://cdn.powergroup.com.tr/image/90x90/powerapp/channels/v3/logo_1403.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/powerturk_rap.png",
       "category": "HIPHOP"
     },
     {
@@ -817,7 +817,7 @@
       "streamUrl": "https://listen.powerapp.com.tr/powerrbhiphop/mpeg/icecast.audio",
       "genre": "R&B / Hip-Hop",
       "description": "Yabancı R&B ve hip-hop",
-      "logoUrl": "https://cdn.powergroup.com.tr/image/100x100/powerapp/channels/v3/inverse/logo_57.png?v=716",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/power_rnb_hiphop.png",
       "category": "HIPHOP"
     },
     {
@@ -826,7 +826,7 @@
       "streamUrl": "https://yayin.radyoboombox.com.tr/boombox/playlist.m3u8",
       "genre": "Rap / R&B",
       "description": "İstanbul'un rap ve R&B radyosu",
-      "logoUrl": "https://asset.radyoboombox.com.tr/image/167x167/channels/v3/logo_2901.png?v=25",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo_boombox.png",
       "category": "HIPHOP"
     },
     {
@@ -835,7 +835,7 @@
       "streamUrl": "https://yayin.radyoboombox.com.tr/boombox/xtra/playlist.m3u8",
       "genre": "Rap / R&B",
       "description": "Radyo Boombox'tan rap ve R&B",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/4/154994.v1.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/boombox_xtra.png",
       "category": "HIPHOP"
     },
     {
@@ -844,7 +844,7 @@
       "streamUrl": "https://dijimedya.radyotvonline.net/turkrap",
       "genre": "Türkçe Rap",
       "description": "Yeni nesil Türkçe rap",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/2/75032.v10.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/kiss_turk_rap.png",
       "category": "HIPHOP"
     },
     {
@@ -853,7 +853,7 @@
       "streamUrl": "https://stream.xradio.com.tr:8770/stream",
       "genre": "Türkçe Rap",
       "description": "Türkçe rap radyosu",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/88713.v6.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/x_radio.png",
       "category": "HIPHOP"
     },
     {
@@ -862,7 +862,7 @@
       "streamUrl": "https://ssl4.radyotvonline.com/radyohome/raphome.stream/playlist.m3u8",
       "genre": "Türkçe Rap",
       "description": "Radyo Home'un rap kanalı",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/7/76637.v5.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/rap_home.png",
       "category": "HIPHOP"
     },
     {
@@ -871,7 +871,7 @@
       "streamUrl": "http://37.247.98.8/stream/166/",
       "genre": "Hits 90'S",
       "description": "Hits 90'S broadcaster.",
-      "logoUrl": "https://onlineradio.com.tr/images/50_radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/90lar-turkey.png",
       "category": "TURKISH_POP"
     },
     {
@@ -880,7 +880,7 @@
       "streamUrl": "http://play.markaradyo.com:8002/stream",
       "genre": "Pop Music",
       "description": "Pop Music broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radio-ava-turkiye.png",
       "category": "TURKISH_POP"
     },
     {
@@ -889,7 +889,7 @@
       "streamUrl": "http://canli.radyoa.anadolu.edu.tr:44445/Radyo_A_MP3",
       "genre": "Blues",
       "description": "Blues broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-a-anadolu.png",
       "category": "TURKISH_POP"
     },
     {
@@ -898,7 +898,7 @@
       "streamUrl": "http://25643.live.streamtheworld.com/POP90AAC_SC",
       "genre": "Pop",
       "description": "Pop broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/keyf-station.png",
       "category": "TURKISH_POP"
     },
     {
@@ -907,7 +907,7 @@
       "streamUrl": "http://rd-trtradyo3.medya.trt.com.tr/master.m3u8",
       "genre": "Classical",
       "description": "Classical broadcaster.",
-      "logoUrl": "https://cdn-i.pr.trt.com.tr/trtdinle//w360/q70/12467462.jpeg",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/trt3.png",
       "category": "TURKISH_POP"
     },
     {
@@ -916,7 +916,7 @@
       "streamUrl": "http://canli.arabeskinmerkezi.com:9180/stream",
       "genre": "Arabesk Fantazi",
       "description": "Arabesk Fantazi broadcaster.",
-      "logoUrl": "https://images.keepone.net/1376-2022-10-17.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/damarin-merkezi-fm.png",
       "category": "ARABESK"
     },
     {
@@ -925,7 +925,7 @@
       "streamUrl": "https://stream.zeno.fm/n76ixlonticvv",
       "genre": "Arabesk",
       "description": "Arabesk broadcaster.",
-      "logoUrl": "https://images.zeno.fm/kYv17oRTpTiaLU9XEU6GlRjghJXGtVyJlk63noxalGM/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzAyZTA5ODMxLTc2MTQtNGQ1NS05OWRmLTNmYTdkZWMxNGNlNi9pbWFnZS8_dT0xNzk0MzY1NDA5NzE3.webp",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/lp-arabesk-fm.png",
       "category": "ARABESK"
     },
     {
@@ -934,7 +934,7 @@
       "streamUrl": "https://yayin.radyomadyo.com:9180/stream",
       "genre": "Arabesk",
       "description": "Arabesk broadcaster.",
-      "logoUrl": "https://www.istanbulunsesi.com.tr/images/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/918-istanbulun-sesi.png",
       "category": "ARABESK"
     },
     {
@@ -943,7 +943,7 @@
       "streamUrl": "https://stream.radiojar.com/14wbvawntg0uv",
       "genre": "Arabesk",
       "description": "Arabesk broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-meyhane.png",
       "category": "ARABESK"
     },
     {
@@ -952,7 +952,7 @@
       "streamUrl": "http://yayin.arabeskfm.biz:8042/",
       "genre": "Arabesk",
       "description": "Arabesk broadcaster.",
-      "logoUrl": "https://www.adafm.com.tr/favicon.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/ada-fm-985.png",
       "category": "ARABESK"
     },
     {
@@ -961,7 +961,7 @@
       "streamUrl": "https://radyo.yayindakiler.com:3016/renk",
       "genre": "Hafif Müzik",
       "description": "Hafif Müzik broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/antakya-renk-fm-hatay.png",
       "category": "HALK"
     },
     {
@@ -970,7 +970,7 @@
       "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7turku/playlist.m3u8",
       "genre": "Folk",
       "description": "Folk broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-7-turku.png",
       "category": "HALK"
     },
     {
@@ -979,7 +979,7 @@
       "streamUrl": "https://sslyayin.netyayin.net/asya/stream",
       "genre": "Anadolu Rock",
       "description": "Anadolu Rock broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/1014-hatay-tempo-fm.png",
       "category": "HALK"
     },
     {
@@ -988,7 +988,7 @@
       "streamUrl": "https://live.sinirsizhost.com.tr:8046/",
       "genre": "Arabsk",
       "description": "Arabsk broadcaster.",
-      "logoUrl": "https://yt3.googleusercontent.com/m2Q9zw0GTzCIFQ0EFx994BpjHIee2M86gaI3M9dYDslqyCTTsoOYhDiQ3T32N9Hxs9Iv-DgYWe4=s900-c-k-c0x00ffffff-no-rj",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/durak-turk-radyo-tv.png",
       "category": "HALK"
     },
     {
@@ -997,7 +997,7 @@
       "streamUrl": "https://radyo.radyoimza.com/8034/stream",
       "genre": "Düğün",
       "description": "Düğün broadcaster.",
-      "logoUrl": "https://cdn-profiles.tunein.com/s345234/images/logoq.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/deva-fm-oyun-havasi.png",
       "category": "HALK"
     },
     {
@@ -1006,7 +1006,7 @@
       "streamUrl": "https://live.radyofenomen.com/fenomenclubbin/128/icecast.audio",
       "genre": "Club",
       "description": "Club broadcaster.",
-      "logoUrl": "https://cdn.radyofenomen.com/artwork/logo20.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-fenomen-clubbin.png",
       "category": "HITS"
     },
     {
@@ -1015,7 +1015,7 @@
       "streamUrl": "http://icecast.netmedya.net/radyos",
       "genre": "Dance",
       "description": "Dance broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-s.png",
       "category": "HITS"
     },
     {
@@ -1024,7 +1024,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2_SC.mp3",
       "genre": "Hits",
       "description": "Hits broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/super-2-fm.png",
       "category": "HITS"
     },
     {
@@ -1033,7 +1033,7 @@
       "streamUrl": "http://37.247.98.8/stream/30/",
       "genre": "Hits",
       "description": "Hits broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-havalari.png",
       "category": "HITS"
     },
     {
@@ -1042,7 +1042,7 @@
       "streamUrl": "https://anadolu.liderhost.com.tr:10912/;",
       "genre": "Hits",
       "description": "Hits broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/firat-fm.png",
       "category": "HITS"
     },
     {
@@ -1051,7 +1051,7 @@
       "streamUrl": "https://a8.asurahosting.com/hls/radyo_42_fm_medya_konya_pr_music/live.m3u8",
       "genre": "Local Radio",
       "description": "Local Radio broadcaster.",
-      "logoUrl": "https://www.radio.net/300/radio-42-fm-medya-konya-pr-music.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-42-fm-medya-konya-pr-mus.png",
       "category": "HIPHOP"
     },
     {
@@ -1060,7 +1060,7 @@
       "streamUrl": "https://usa4.fastcast4u.com/proxy/radyoizmirfm/mp3stream128",
       "genre": "Turkish Music",
       "description": "Turkish Music broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/hey-radyo.png",
       "category": "HIPHOP"
     },
     {
@@ -1069,7 +1069,7 @@
       "streamUrl": "https://stream.pcradio.ru/tarkan-hi",
       "genre": "Discography",
       "description": "Discography broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/tarkan.png",
       "category": "HIPHOP"
     },
     {
@@ -1078,7 +1078,7 @@
       "streamUrl": "https://stream.zeno.fm/hqjssdugsydvv",
       "genre": "$Uicideboy$",
       "description": "$Uicideboy$ broadcaster.",
-      "logoUrl": "https://images.zeno.fm/9QUnMa3MYXf9Hjx3V5UWxEIAB0DvCCkbuQYRhp5Kyd8/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUN3ak9uVzN3a01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURJamVTbmtnb01vZ0VFZW1WdWJ3L2ltYWdlLz91PTE3ODA5MjA0MDc4ODY.webp",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/lp-world-fm.png",
       "category": "HIPHOP"
     },
     {
@@ -1087,7 +1087,7 @@
       "streamUrl": "https://wowza3.radyotvonline.com/best/bestgicir.stream/playlist.m3u8",
       "genre": "Hiphop",
       "description": "Hiphop broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/best-rap.png",
       "category": "HIPHOP"
     },
     {
@@ -1096,7 +1096,7 @@
       "streamUrl": "https://icecast-rian.cdnvideo.ru/voicestm",
       "genre": "News",
       "description": "News broadcaster.",
-      "logoUrl": "https://cdn.img.anlatilaninotesi.com.tr/i/favicon/favicon-192x192.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-sputnik.png",
       "category": "ROCK_ALT"
     },
     {
@@ -1105,7 +1105,7 @@
       "streamUrl": "http://eksenwmp.radyotvonline.com/;stream.mp3",
       "genre": "Alternative Rock",
       "description": "Alternative Rock broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-eksen-962.png",
       "category": "ROCK_ALT"
     },
     {
@@ -1114,7 +1114,7 @@
       "streamUrl": "http://stream.radyoodtu.com.tr/rock",
       "genre": "Classic Rock",
       "description": "Classic Rock broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-odtu-rock.png",
       "category": "ROCK_ALT"
     },
     {
@@ -1123,7 +1123,7 @@
       "streamUrl": "https://online.radioline.fm:8443/stream",
       "genre": "Eclectic",
       "description": "Eclectic broadcaster.",
-      "logoUrl": "https://radioline.fm/wp-content/uploads/2020/05/radioline_logo.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radio-line.png",
       "category": "ROCK_ALT"
     },
     {
@@ -1132,7 +1132,7 @@
       "streamUrl": "http://21633.live.streamtheworld.com/JOY_FM128AAC.aac",
       "genre": "2000S",
       "description": "2000S broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/joy-fm-istanbul.png",
       "category": "ROCK_ALT"
     },
     {
@@ -1141,7 +1141,7 @@
       "streamUrl": "https://radyo.yayin.com.tr:6179/;",
       "genre": "90S",
       "description": "90S broadcaster.",
-      "logoUrl": "https://www.radyogokceada.net/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-gokceada.png",
       "category": "SLOW"
     },
     {
@@ -1150,7 +1150,7 @@
       "streamUrl": "https://sslyayin.netyayin.net/radyoktu/stream/;type=mp3",
       "genre": "Country",
       "description": "Country broadcaster.",
-      "logoUrl": "https://www.ktu.edu.tr/image/tr_bg.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/ktu.png",
       "category": "SLOW"
     },
     {
@@ -1159,7 +1159,7 @@
       "streamUrl": "https://anadolu.liderhost.com.tr:10973/",
       "genre": "Pop",
       "description": "Pop broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/s1lhoutte-slow-fm.png",
       "category": "SLOW"
     },
     {
@@ -1168,7 +1168,7 @@
       "streamUrl": "https://radyo.romantikses.com/romantiksessakary/stream",
       "genre": "Romantic",
       "description": "Romantic broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/romantik-ses-sakarya.png",
       "category": "SLOW"
     },
     {
@@ -1177,7 +1177,7 @@
       "streamUrl": "https://radyo.romantikses.com/romantiksesispart/stream",
       "genre": "Pop",
       "description": "Pop broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/romantik-ses-isparta.png",
       "category": "SLOW"
     },
     {
@@ -1186,7 +1186,7 @@
       "streamUrl": "https://radyo24.radyotvonline.net/radyo24",
       "genre": "Haber",
       "description": "Haber broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/24-radyo.png",
       "category": "NEWS"
     },
     {
@@ -1195,7 +1195,7 @@
       "streamUrl": "https://ssl4.radyotvonline.com/radyohome/ulkeradyo.stream_aac/playlist.m3u8",
       "genre": "Haber",
       "description": "Haber broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/ulke-radyo.png",
       "category": "NEWS"
     },
     {
@@ -1204,7 +1204,7 @@
       "streamUrl": "https://stream.radiaura.net/station-ea8ab46e-ae01-4b71-ad9a-fef58665b89c",
       "genre": "Ai Radio",
       "description": "Ai Radio broadcaster.",
-      "logoUrl": "https://radioaurastorage2.blob.core.windows.net/music-files/station-branding/radyoaura/logo.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyoaura.png",
       "category": "NEWS"
     },
     {
@@ -1213,7 +1213,7 @@
       "streamUrl": "http://trkvz-radyolar.ercdn.net/ahaberradyo/chunklist.m3u8",
       "genre": "News",
       "description": "News broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/ahaber.png",
       "category": "NEWS"
     },
     {
@@ -1222,7 +1222,7 @@
       "streamUrl": "https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8",
       "genre": "News",
       "description": "News broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/a-haber.png",
       "category": "NEWS"
     },
     {
@@ -1231,7 +1231,7 @@
       "streamUrl": "https://trkvz-radyolar.ercdn.net/asporradyo/chunklist.m3u8",
       "genre": "Sport",
       "description": "Sport broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/a-spor.png",
       "category": "SPORT"
     },
     {
@@ -1240,7 +1240,7 @@
       "streamUrl": "http://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8",
       "genre": "Classical",
       "description": "Classical broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/aspor.png",
       "category": "SPORT"
     },
     {
@@ -1249,7 +1249,7 @@
       "streamUrl": "https://rd-trtradyo1.medya.trt.com.tr/master_128.m3u8",
       "genre": "Sport",
       "description": "Sport broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/trt-spor.png",
       "category": "SPORT"
     },
     {
@@ -1258,7 +1258,7 @@
       "streamUrl": "https://radyo2.fkbs.com.tr/8048/stream",
       "genre": "Dini",
       "description": "Dini broadcaster.",
-      "logoUrl": "https://scontent-ber1-1.xx.fbcdn.net/v/t39.30808-1/475788548_122206616528079511_3495542322214287251_n.jpg?stp=c0.5000x0.5000f_dst-jpg_e15_p655x655_q70_tt1_u&efg=eyJ1cmxnZW4iOiJ1cmxnZW5fZnJvbV91cmwifQ&_nc_cid=0&_nc_ad=z-m&_nc_ht=scontent-ber1-1.xx&_nc_cat=106&_nc_ohc=GCkIhQ947b4Q7kNvwGihBhj&_nc_gid=Uj1kOv_5wjAbFU0mGAgWSQ&ccb=1-7&_nc_sid=f907e8&oh=00_AQR0lz5rvQgwP-p8XoigaMfL3xAlE2iTZiH8MrFHs7MQBw&oe=6B05DF4D",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/suleymanli-haber.png",
       "category": "DINI"
     },
     {
@@ -1267,7 +1267,7 @@
       "streamUrl": "https://live.radyo.in/8006/stream",
       "genre": "Pop",
       "description": "Pop radio station (TR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-taksi.png",
       "category": "TURKISH_POP"
     },
     {
@@ -1276,7 +1276,7 @@
       "streamUrl": "http://yayin.asymedya.com:8020/;",
       "genre": "Pop Music",
       "description": "Pop Music radio station (TR).",
-      "logoUrl": "https://www.radyoreklamankara.com/wp-content/uploads/2016/05/aşk-fm-300x300.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/ak-fm.png",
       "category": "TURKISH_POP"
     },
     {
@@ -1285,7 +1285,7 @@
       "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7arabesk/playlist.m3u8",
       "genre": "Arabesk",
       "description": "Arabesk radio station (TR).",
-      "logoUrl": "https://cdn.kanal7.com/radyo7/newsite/big/2022/49/5e8e797be5576d018ed5ff3057338f33cd3aad70.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-7-arabesk.png",
       "category": "ARABESK"
     },
     {
@@ -1294,7 +1294,7 @@
       "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7fmo/playlist.m3u8",
       "genre": "Arabesk",
       "description": "Arabesk radio station (TR).",
-      "logoUrl": "https://cdn.kanal7.com/radyo7/newsite/big/2023/21/9ea1a9fba685ca23aaab7a4bed2c8d5d5eb48ed5.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-7-ferdi-mslm-orhan.png",
       "category": "ARABESK"
     },
     {
@@ -1303,7 +1303,7 @@
       "streamUrl": "https://live.radyositesihazir.com/8078/stream",
       "genre": "Folk",
       "description": "Folk radio station (TR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-iran.png",
       "category": "HALK"
     },
     {
@@ -1312,7 +1312,7 @@
       "streamUrl": "http://37.247.98.8/stream/30/;",
       "genre": "Folk",
       "description": "Folk radio station (TR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/ankara-havalari.png",
       "category": "HALK"
     },
     {
@@ -1321,7 +1321,7 @@
       "streamUrl": "http://yayin.turkhosted.com:6006/",
       "genre": "Classical",
       "description": "Classical radio station (TR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-ekin.png",
       "category": "SANAT"
     },
     {
@@ -1330,7 +1330,7 @@
       "streamUrl": "https://anadolu.liderhost.com.tr:10876/;",
       "genre": "Classical",
       "description": "Classical radio station (TR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/halk-radyo.png",
       "category": "SANAT"
     },
     {
@@ -1339,7 +1339,7 @@
       "streamUrl": "http://yayin2.yayindakiler.com:4134/;stream.nsv",
       "genre": "Hits",
       "description": "Hits radio station (TR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/arkadas-radyo.png",
       "category": "HITS"
     },
     {
@@ -1348,7 +1348,7 @@
       "streamUrl": "https://embed.tawk.to/_s/v4/assets/audio/chat_sound.mp3",
       "genre": "Classic Hits",
       "description": "Classic Hits radio station (TR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-ender.png",
       "category": "HITS"
     },
     {
@@ -1357,7 +1357,7 @@
       "streamUrl": "http://live2.radyotvonline.com:8025/",
       "genre": "Alternative Rock",
       "description": "Alternative Rock radio station (TR).",
-      "logoUrl": "https://maxfm.com.tr/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/max-fm.png",
       "category": "ROCK_ALT"
     },
     {
@@ -1366,7 +1366,7 @@
       "streamUrl": "https://radio.guventechnology.com:7003//stream/radyomarin",
       "genre": "99.0 Fm",
       "description": "99.0 Fm radio station (TR).",
-      "logoUrl": "https://yachtmarinfm.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2022-02-26-at-14.11.18-pl4tp6qywz7hdsxhy7kpb532z22picod7hg3kfy7ag.jpeg",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/marmaris-yacht-marin-fm.png",
       "category": "ROCK_ALT"
     },
     {
@@ -1375,7 +1375,7 @@
       "streamUrl": "https://radyobozcaada.80.yayin.com.tr/stream",
       "genre": "Greek Pop",
       "description": "Greek Pop radio station (TR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-bozcaada.png",
       "category": "SLOW"
     },
     {
@@ -1384,7 +1384,7 @@
       "streamUrl": "https://moondigitaledge2.radyotvonline.net/radyo7slow/playlist.m3u8",
       "genre": "Slow",
       "description": "Slow radio station (TR).",
-      "logoUrl": "https://cdn.kanal7.com/radyo7/newsite/big/2022/49/afb82901f62a01013ac97db348c84ad2adb3059d.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-7-slow.png",
       "category": "SLOW"
     },
     {
@@ -1393,7 +1393,7 @@
       "streamUrl": "https://ciner-live.ercdn.net/bloombergradyo/bloombergradyo_1.m3u8",
       "genre": "News",
       "description": "News radio station (TR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/bloomberghtradyo.png",
       "category": "NEWS"
     },
     {
@@ -1402,7 +1402,7 @@
       "streamUrl": "https://radio-trtarabi.medya.trt.com.tr/master.m3u8",
       "genre": "National Radio",
       "description": "National Radio radio station (TR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/trt-radyo-arabi.png",
       "category": "NEWS"
     },
     {
@@ -1411,7 +1411,7 @@
       "streamUrl": "http://yayin1.canliyayin.org:8700/;*.mp3",
       "genre": "Islamic",
       "description": "Islamic radio station (TR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/gzya-fm.png",
       "category": "DINI"
     },
     {
@@ -1420,7 +1420,7 @@
       "streamUrl": "https://d3r5bwwuab2v60.cloudfront.net/akracanli2/_definst_/livestream_aac/playlist.m3u8",
       "genre": "Islamic",
       "description": "Islamic radio station (TR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/akra-fm.png",
       "category": "DINI"
     }
   ]

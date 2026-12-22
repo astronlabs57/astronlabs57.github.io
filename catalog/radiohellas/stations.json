@@ -7,7 +7,7 @@
       "streamUrl": "https://derti.live24.gr/derty1000",
       "genre": "Laïka",
       "description": "Λαϊκά τραγούδια",
-      "logoUrl": "https://derti.gr/wp-content/uploads/2023/12/cropped-DERTI-LOGO-1-192x192.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/derti.png",
       "category": "LAIKA"
     },
     {
@@ -16,7 +16,7 @@
       "streamUrl": "https://netradio.live24.gr/loveradio-1000",
       "genre": "Ballads / Laïka",
       "description": "Ελληνικές ερωτικές μπαλάντες",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/loveradio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/love_radio.png",
       "category": "LAIKA"
     },
     {
@@ -25,7 +25,7 @@
       "streamUrl": "https://az11.yesstreaming.net:8140/radio.mp3",
       "genre": "Laïka / Greek",
       "description": "Ελληνικά λαϊκά",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/lampsifm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/lampsi.png",
       "category": "LAIKA"
     },
     {
@@ -34,7 +34,7 @@
       "streamUrl": "https://ice2.onestreaming.com/arionlaikos",
       "genre": "Laïka / Greek",
       "description": "Λαϊκό ραδιόφωνο",
-      "logoUrl": "https://laikos.gr/wp-content/uploads/2025/12/laikos_87-6-rgb-fav-tr-1-300x300.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/laikos-876.png",
       "category": "LAIKA"
     },
     {
@@ -43,7 +43,7 @@
       "streamUrl": "https://stream.radiojar.com/pr9r38w802hvv",
       "genre": "Laïka / Folk",
       "description": "Λαϊκά και παραδοσιακά",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/dalkas.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/dalkas-882.png",
       "category": "LAIKA"
     },
     {
@@ -52,7 +52,7 @@
       "streamUrl": "https://radiostreaming.ert.gr/ert-talaika",
       "genre": "Laïka",
       "description": "Λαϊκά τραγούδια — ΕΡΤ",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/el/thumb/7/73/Deytero-logo.svg/500px-Deytero-logo.svg.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/ert-deftero-laika.png",
       "category": "LAIKA"
     },
     {
@@ -61,7 +61,7 @@
       "streamUrl": "https://radiostreaming.ert.gr/ert-defteroparadosiaka",
       "genre": "Greek Traditional",
       "description": "Παραδοσιακή μουσική — ΕΡΤ",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/el/thumb/7/73/Deytero-logo.svg/500px-Deytero-logo.svg.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/ert-deftero-paradosiaka.png",
       "category": "LAIKA"
     },
     {
@@ -70,7 +70,7 @@
       "streamUrl": "https://i5.streams.ovh:2200/sc/web101/stream",
       "genre": "Laïka",
       "description": "Λαϊκά από το Ηράκλειο",
-      "logoUrl": "https://www.derti1077.gr/wp-content/themes/dirty/images/logodirty.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/derti-1077.png",
       "category": "LAIKA"
     },
     {
@@ -79,7 +79,7 @@
       "streamUrl": "https://sc2.streamwithq.com:2000/stream/Tiskardiassoulaika/stream",
       "genre": "Laïka",
       "description": "Λαϊκά της καρδιάς",
-      "logoUrl": "https://resources.live24.gr/resources/images/stations/ce6e3bae-e985-45d3-922f-881002a3b0b9.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/aktina-laika.png",
       "category": "LAIKA"
     },
     {
@@ -88,7 +88,7 @@
       "streamUrl": "https://laikinota.gr/laikinota",
       "genre": "Laïka",
       "description": "Λαϊκή νότα",
-      "logoUrl": "https://laikinota.gr/LaikiNota.GR-Logo.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/laikinota.png",
       "category": "LAIKA"
     },
     {
@@ -97,7 +97,7 @@
       "streamUrl": "https://stream.radiojar.com/melodia992.mp3",
       "genre": "Greek Pop / Laïka",
       "description": "Ελληνική μουσική 24/7",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/melodia.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/melodia.png",
       "category": "GREEK_POP"
     },
     {
@@ -106,7 +106,7 @@
       "streamUrl": "https://stream.radiojar.com/aw1w2xfx1vduv",
       "genre": "Greek Pop / Top 40",
       "description": "Ελληνικές επιτυχίες",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/rythmos.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/rythmos.png",
       "category": "GREEK_POP"
     },
     {
@@ -115,7 +115,7 @@
       "streamUrl": "https://netradio.live24.gr/dromos2",
       "genre": "Greek Pop",
       "description": "Ελληνική pop μουσική",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/dromosfm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/dromos.png",
       "category": "GREEK_POP"
     },
     {
@@ -124,7 +124,7 @@
       "streamUrl": "https://sfera.live24.gr/sfera4132",
       "genre": "Greek Pop / Top 40",
       "description": "Ελληνικές επιτυχίες",
-      "logoUrl": "https://static.app.sfera.gr/radios/60bf37c3ce91af21130f6f94/logo-sfera_500x500-1653653313273.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/sfera-1022.png",
       "category": "GREEK_POP"
     },
     {
@@ -133,7 +133,7 @@
       "streamUrl": "https://netradio.live24.gr/orange9320",
       "genre": "Greek Pop / Ballads",
       "description": "Ελληνική μουσική",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/ellinikos932.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/ellinikos-932.png",
       "category": "GREEK_POP"
     },
     {
@@ -142,7 +142,7 @@
       "streamUrl": "https://netradio.live24.gr/menta88ath",
       "genre": "Greek Pop",
       "description": "Ελληνική pop",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/menta88.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/menta-88.png",
       "category": "GREEK_POP"
     },
     {
@@ -151,7 +151,7 @@
       "streamUrl": "https://stream.rcs.revma.com/gkfwrhqxbfhvv",
       "genre": "Greek Pop",
       "description": "Ελληνική μουσική",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/500/diesi.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/diesi-1013.png",
       "category": "GREEK_POP"
     },
     {
@@ -160,7 +160,7 @@
       "streamUrl": "https://radiostreaming.ert.gr/ert-deftero",
       "genre": "Greek Music",
       "description": "Ελληνική μουσική — ΕΡΤ",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/el/thumb/7/73/Deytero-logo.svg/500px-Deytero-logo.svg.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/ert-deftero.png",
       "category": "GREEK_POP"
     },
     {
@@ -169,7 +169,7 @@
       "streamUrl": "https://loki.mental-media.gr/proxy/statusf1?mp=/stream:8000/;stream/1",
       "genre": "Greek Pop",
       "description": "Ελληνική μουσική και ενημέρωση",
-      "logoUrl": "https://resources.live24.gr/resources/images/stations/3753356a-ebb0-4ba6-b5b7-633ffce756c1.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/status.png",
       "category": "GREEK_POP"
     },
     {
@@ -178,7 +178,7 @@
       "streamUrl": "https://stream.newageradio.gr/listen/flac_gr/radio.aac",
       "genre": "Greek Hits",
       "description": "Ελληνικές επιτυχίες non-stop",
-      "logoUrl": "https://newageradio.gr/favicon.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/newage-greek-hits.png",
       "category": "GREEK_POP"
     },
     {
@@ -187,7 +187,7 @@
       "streamUrl": "https://netradio.live24.gr/athensdeejay",
       "genre": "Pop / Top 40",
       "description": "Το κορυφαίο μουσικό ραδιόφωνο",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/deejay.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/athens_deejay.png",
       "category": "HITS"
     },
     {
@@ -196,7 +196,7 @@
       "streamUrl": "https://kissfm.live24.gr/kissfmathens",
       "genre": "Pop / Top 40",
       "description": "Διεθνείς επιτυχίες",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/kiss929.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/kiss-929.png",
       "category": "HITS"
     },
     {
@@ -205,7 +205,7 @@
       "streamUrl": "https://mediaserver.mad.tv/stream",
       "genre": "Hits / Dance",
       "description": "Το απόλυτο μουσικό κανάλι",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/madradio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/mad_radio.png",
       "category": "HITS"
     },
     {
@@ -214,7 +214,7 @@
       "streamUrl": "https://netradio.live24.gr/music892",
       "genre": "Pop / Top 40",
       "description": "Ξένες επιτυχίες",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/music892.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/music-892.png",
       "category": "HITS"
     },
     {
@@ -223,7 +223,7 @@
       "streamUrl": "https://imagine897.radioca.st/stream",
       "genre": "Pop / Rock",
       "description": "Διεθνής pop και rock",
-      "logoUrl": "https://www.imagine897.gr/images/IMAGINE897.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/imagine.png",
       "category": "HITS"
     },
     {
@@ -232,7 +232,7 @@
       "streamUrl": "https://eco.onestreaming.com/proxy/cosmoradio/stream",
       "genre": "Pop / Hits",
       "description": "Επιτυχίες από τη Θεσσαλονίκη",
-      "logoUrl": "https://www.cosmoradio.gr/templates/look4website/apple_touch_icon.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/cosmoradio-951.png",
       "category": "HITS"
     },
     {
@@ -241,7 +241,7 @@
       "streamUrl": "https://radiostreaming.ert.gr/radio-80s",
       "genre": "80s / Pop",
       "description": "Επιτυχίες των 80s — ΕΡΤ",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/el/thumb/7/73/Deytero-logo.svg/500px-Deytero-logo.svg.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/ert-80s.png",
       "category": "HITS"
     },
     {
@@ -250,7 +250,7 @@
       "streamUrl": "https://s3.unlimitedradiohosting.com/stream/two-thousand-on-fm",
       "genre": "80s / 90s",
       "description": "Επιτυχίες 80s και 90s",
-      "logoUrl": "https://www.2000stafm.gr/favicon2.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/2000sta-fm.png",
       "category": "HITS"
     },
     {
@@ -259,7 +259,7 @@
       "streamUrl": "https://radio.escape-media.gr:8008/stream",
       "genre": "Pop / Hits",
       "description": "Pop επιτυχίες",
-      "logoUrl": "https://resources.live24.gr/resources/images/stations/1824d5d7-1ecc-4891-8b23-b093e08f3934.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/hit-935.png",
       "category": "HITS"
     },
     {
@@ -268,7 +268,7 @@
       "streamUrl": "https://sh.onweb.gr:7083/stream",
       "genre": "Pop / Dance",
       "description": "Επιτυχίες από την Κέρκυρα",
-      "logoUrl": "https://resources.live24.gr/resources/images/stations/bec6ab25-e799-4958-aae6-6c1fc0dfa0cb.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/corfu-deejay.png",
       "category": "HITS"
     },
     {
@@ -277,7 +277,7 @@
       "streamUrl": "https://netradio.live24.gr/galaxy9292",
       "genre": "Electronic / Dance",
       "description": "Dance και electronic μουσική",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/galaxy92.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/galaxy.png",
       "category": "DANCE"
     },
     {
@@ -286,7 +286,7 @@
       "streamUrl": "https://best.live24.gr/best1222",
       "genre": "Electronic / Dance",
       "description": "Dance μουσική non-stop",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/best926.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/best.png",
       "category": "DANCE"
     },
     {
@@ -295,7 +295,7 @@
       "streamUrl": "https://politismedia-sec.live24.gr/streameepride",
       "genre": "House / Nu Disco",
       "description": "House και electronic",
-      "logoUrl": "https://nitro986.gr/wp-content/uploads/2026/10/cropped-nitro-logo-white-986-centered-1-180x180.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/nitro-986.png",
       "category": "DANCE"
     },
     {
@@ -304,7 +304,7 @@
       "streamUrl": "https://politisradios.live24.gr/streameenitro",
       "genre": "Electronic / Dance",
       "description": "Ηλεκτρονική μουσική non-stop",
-      "logoUrl": "https://streamee.com/wp-content/uploads/2026/07/nitro-non-stop_900X900-4.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/nitro_radio.png",
       "category": "DANCE"
     },
     {
@@ -313,7 +313,7 @@
       "streamUrl": "https://cast.magicstreams.gr/sc/psyndora/stream",
       "genre": "Psytrance",
       "description": "Psytrance non-stop",
-      "logoUrl": "https://www.psyndora.com/images/favicon-192x192.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/psyndora-psytrance.png",
       "category": "DANCE"
     },
     {
@@ -322,7 +322,7 @@
       "streamUrl": "https://cast.streams.ovh:8008/stream",
       "genre": "Trance",
       "description": "Trance από την Αθήνα",
-      "logoUrl": "https://static.wixstatic.com/media/7f073d_ed80ca4374ef48449f0a212faf03c149%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/7f073d_ed80ca4374ef48449f0a212faf03c149%7Emv2.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/trance-athena.png",
       "category": "DANCE"
     },
     {
@@ -331,7 +331,7 @@
       "streamUrl": "https://live.piratefm.net/listen/electronica_vibes/electronica_vibes",
       "genre": "Deep / Progressive House",
       "description": "Progressive και melodic techno",
-      "logoUrl": "https://piratefm.net/electronica-vibes-pirate-radio-gr/wp-content/uploads/2024/10/cropped-electronica.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/electronica-vibes.png",
       "category": "DANCE"
     },
     {
@@ -340,7 +340,7 @@
       "streamUrl": "https://fresh.vanillaradio.com:8028/live",
       "genre": "Deep House",
       "description": "Deep house non-stop",
-      "logoUrl": "https://www.vanillaradio.com/wp-content/uploads/2016/04/vanilla-logo-300x100.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/vanilla-deep.png",
       "category": "DANCE"
     },
     {
@@ -349,7 +349,7 @@
       "streamUrl": "https://radiostreaming.ert.gr/ert-zeppelin",
       "genre": "Rock",
       "description": "Rock μουσική — ΕΡΤ",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Zeppelin_radio_station_logo.svg/500px-Zeppelin_radio_station_logo.svg.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/ert-zeppelin.png",
       "category": "ROCK_ALT"
     },
     {
@@ -358,7 +358,7 @@
       "streamUrl": "https://stream.rcs.revma.com/sm9b1svehkcwv",
       "genre": "Rock",
       "description": "Classic rock και νέα rock",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/rockfm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/rock_fm.png",
       "category": "ROCK_ALT"
     },
     {
@@ -367,7 +367,7 @@
       "streamUrl": "https://netradio.live24.gr/red9630",
       "genre": "Rock / Pop Rock",
       "description": "Rock και pop rock επιτυχίες",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/5/15525.v6.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/red_fm.png",
       "category": "ROCK_ALT"
     },
     {
@@ -376,7 +376,7 @@
       "streamUrl": "https://stream.radiojar.com/cthtwxk5yvduv",
       "genre": "Pop Rock / Alternative",
       "description": "Alternative και pop rock",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/easy972.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/easy.png",
       "category": "ROCK_ALT"
     },
     {
@@ -385,7 +385,7 @@
       "streamUrl": "https://stream.radiojar.com/enlefko877.mp3",
       "genre": "Indie / Alternative",
       "description": "Ανεξάρτητη μουσική σκηνή",
-      "logoUrl": "https://mmo.aiircdn.com/342/5e62318b7f017.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/en_lefko.png",
       "category": "ROCK_ALT"
     },
     {
@@ -394,7 +394,7 @@
       "streamUrl": "https://radio.1055rock.gr:31056/live",
       "genre": "Rock / Metal",
       "description": "Rock από τη Θεσσαλονίκη",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/1055rock.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/rock-1055.png",
       "category": "ROCK_ALT"
     },
     {
@@ -403,7 +403,7 @@
       "streamUrl": "https://netradio.live24.gr/rebel1052",
       "genre": "Classic Rock",
       "description": "Classic rock",
-      "logoUrl": "https://resources.live24.gr/resources/images/stations/df9c5a5d-a3c9-4e93-a193-e5177d0252dd.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/rebel-1052.png",
       "category": "ROCK_ALT"
     },
     {
@@ -412,7 +412,7 @@
       "streamUrl": "https://i4.streams.ovh/sc/bluesrad/stream",
       "genre": "Blues / Rock",
       "description": "Blues μουσική",
-      "logoUrl": "https://cdn-profiles.tunein.com/s255678/images/logod.png?t=637370766610000000",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/blues-radio.png",
       "category": "ROCK_ALT"
     },
     {
@@ -421,7 +421,7 @@
       "streamUrl": "https://s7.yesstreaming.net/stream/8000",
       "genre": "Alternative / Indie",
       "description": "Εναλλακτική μουσική",
-      "logoUrl": "https://www.offradio.gr/wp-content/uploads/2020/09/cropped-site-icon-180x180.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/offradio.png",
       "category": "ROCK_ALT"
     },
     {
@@ -430,7 +430,7 @@
       "streamUrl": "https://neos.win:48282/stream",
       "genre": "Metal",
       "description": "Heavy metal",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/metalzone.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/metal-zone.png",
       "category": "ROCK_ALT"
     },
     {
@@ -439,7 +439,7 @@
       "streamUrl": "https://skai.live24.gr/skai1003",
       "genre": "News / Talk",
       "description": "Ειδήσεις και ενημέρωση",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/skai.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/skai.png",
       "category": "NEWS"
     },
     {
@@ -448,7 +448,7 @@
       "streamUrl": "https://netradio.live24.gr/realfm",
       "genre": "News / Talk",
       "description": "Ειδήσεις και πολιτικός λόγος",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/realfm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/real_fm.png",
       "category": "NEWS"
     },
     {
@@ -457,7 +457,7 @@
       "streamUrl": "https://netradio.live24.gr/athinaradio",
       "genre": "News / Talk",
       "description": "Πολιτική ενημέρωση",
-      "logoUrl": "https://upload.wikimedia.org/wikipedia/el/a/ac/%CE%A0%CE%B1%CF%81%CE%B1%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%AC_FM_logo.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/parapolitika.png",
       "category": "NEWS"
     },
     {
@@ -466,7 +466,7 @@
       "streamUrl": "https://stream.radiojar.com/kokkino-ath.mp3",
       "genre": "News / Politics",
       "description": "Ενημέρωση και πολιτική",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/kokkino.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/sto_kokkino.png",
       "category": "NEWS"
     },
     {
@@ -475,7 +475,7 @@
       "streamUrl": "https://radiostreaming.ert.gr/ert-proto",
       "genre": "News / Public Radio",
       "description": "Ειδήσεις — ΕΡΤ",
-      "logoUrl": "https://resources.live24.gr/resources/images/stations/d2ce0820-9d07-48a2-80d8-4e15c0448d96.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/ert-proto.png",
       "category": "NEWS"
     },
     {
@@ -484,7 +484,7 @@
       "streamUrl": "https://i5.streams.ovh:14030/live",
       "genre": "News / Talk",
       "description": "Ειδήσεις και ενημέρωση",
-      "logoUrl": "https://evdomimera.gr/wp-content/uploads/2024/04/evdomimera.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/seven-news-944.png",
       "category": "NEWS"
     },
     {
@@ -493,7 +493,7 @@
       "streamUrl": "https://athina984.live24.gr/athina984",
       "genre": "News / Municipal",
       "description": "Δημοτικό ραδιόφωνο Αθήνας",
-      "logoUrl": "https://resources.live24.gr/resources/images/stations/10138d0b-ce3f-4eee-8f8c-11ea5b92500e.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/athina-984.png",
       "category": "NEWS"
     },
     {
@@ -502,7 +502,7 @@
       "streamUrl": "https://ice.greekstream.net/focusfm",
       "genre": "News / Talk",
       "description": "Ενημέρωση και μουσική",
-      "logoUrl": "https://www.focusfm.gr/wp-content/uploads/2025/11/logoFocus.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/focus-fm-1036.png",
       "category": "NEWS"
     },
     {
@@ -511,7 +511,7 @@
       "streamUrl": "https://push-int.siliconweb.com/actionlive/actiontv/icecast.audio",
       "genre": "News / Talk",
       "description": "Ειδήσεις Action 24",
-      "logoUrl": "https://resources.live24.gr/resources/images/stations/e3b52bad-8dbf-4347-9ec5-ddda79bbe1a5.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/action-24.png",
       "category": "NEWS"
     },
     {
@@ -520,7 +520,7 @@
       "streamUrl": "https://netradio.live24.gr/flash994thes",
       "genre": "News / Talk",
       "description": "Ειδήσεις από τη Θεσσαλονίκη",
-      "logoUrl": "https://resources.live24.gr/resources/images/stations/369f5b3c-7b1f-46e4-ba43-4d83ffc779ac.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/flash-994.png",
       "category": "NEWS"
     },
     {
@@ -529,7 +529,7 @@
       "streamUrl": "https://netradio.live24.gr/sportfm7712",
       "genre": "Sports",
       "description": "Αθλητικό ραδιόφωνο",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/sportfm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/sport_fm.png",
       "category": "SPORT"
     },
     {
@@ -538,7 +538,7 @@
       "streamUrl": "https://radiostreaming.ert.gr/ert-erasport",
       "genre": "Sports",
       "description": "Αθλητικό ραδιόφωνο — ΕΡΤ",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/ERA_Sport_logo.svg/500px-ERA_Sport_logo.svg.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/era_sport.png",
       "category": "SPORT"
     },
     {
@@ -547,7 +547,7 @@
       "streamUrl": "https://metromedia.live24.gr/metropolis955thess",
       "genre": "Sports / Talk",
       "description": "Αθλητικό ραδιόφωνο Θεσσαλονίκης",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/metropolis.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/metropolis-955.png",
       "category": "SPORT"
     },
     {
@@ -556,7 +556,7 @@
       "streamUrl": "https://ice.greekstream.net/yellow",
       "genre": "Sports / Music",
       "description": "Αθλητικό ραδιόφωνο Θεσσαλονίκης",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/yellowradio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/yellow-radio.png",
       "category": "SPORT"
     },
     {
@@ -565,7 +565,7 @@
       "streamUrl": "https://radio.libero.fm:10750/live",
       "genre": "Sports",
       "description": "Αθλητικό ραδιόφωνο Θεσσαλονίκης",
-      "logoUrl": "https://libero.fm/wp-content/uploads/2022/03/cropped-logo-square-180x180.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/libero-1074.png",
       "category": "SPORT"
     },
     {
@@ -574,7 +574,7 @@
       "streamUrl": "http://s3.onweb.gr:8454/",
       "genre": "Sports",
       "description": "Αθλητικό ραδιόφωνο",
-      "logoUrl": "https://resources.live24.gr/resources/images/stations/622fae82-31ff-47f5-baf1-b3f59e29dfb7.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/super-fm-1043.png",
       "category": "SPORT"
     },
     {
@@ -583,7 +583,7 @@
       "streamUrl": "https://radiostreaming.ert.gr/ert-kosmos",
       "genre": "World / Culture",
       "description": "Παγκόσμια μουσική — ΕΡΤ",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/el/thumb/6/6b/KOSMOS.svg/500px-KOSMOS.svg.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/era_kosmos.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -592,7 +592,7 @@
       "streamUrl": "https://stream.radiojar.com/pepper",
       "genre": "Easy Listening / Smooth",
       "description": "Απαλή μουσική",
-      "logoUrl": "https://www.pepper966.gr/wp-content/uploads/2018/06/logo-pepper.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/pepper.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -601,7 +601,7 @@
       "streamUrl": "https://radiostreaming.ert.gr/ert-webjazz",
       "genre": "Jazz",
       "description": "Jazz — ΕΡΤ",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/el/thumb/6/6b/KOSMOS.svg/500px-KOSMOS.svg.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/ert-kosmos-jazz.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -610,7 +610,7 @@
       "streamUrl": "https://radiostreaming.ert.gr/ert-trito",
       "genre": "Classical / Culture",
       "description": "Κλασική μουσική και πολιτισμός — ΕΡΤ",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/el/thumb/e/ed/TRITO.svg/500px-TRITO.svg.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/ert-trito.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -619,7 +619,7 @@
       "streamUrl": "https://stream.newageradio.gr/listen/jazz/radio.aac",
       "genre": "Jazz",
       "description": "Jazz non-stop",
-      "logoUrl": "https://newageradio.gr/favicon.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/newage-jazz.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -628,7 +628,7 @@
       "streamUrl": "https://smooth.vanillaradio.com:8032/live",
       "genre": "Smooth Jazz / Lounge",
       "description": "Smooth jazz και lounge",
-      "logoUrl": "https://www.vanillaradio.com/wp-content/uploads/2016/06/apple-icon-152x152.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/vanilla-smooth.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -637,7 +637,7 @@
       "streamUrl": "https://cast.magicstreams.gr/sc/psychill/stream",
       "genre": "Chillout",
       "description": "Chillout non-stop",
-      "logoUrl": "https://www.psyndora.com/images/favicon-192x192.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/psyndora-chillout.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -646,7 +646,7 @@
       "streamUrl": "https://ice2.onestreaming.com/akousjazzin",
       "genre": "Jazz",
       "description": "Jazz μουσική",
-      "logoUrl": "https://www.akous.gr/_img/akous_fb.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/akous-jazz-in.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -655,7 +655,7 @@
       "streamUrl": "https://netradio.live24.gr/republicthess",
       "genre": "Chillout / Funk",
       "description": "Chillout και funk από τη Θεσσαλονίκη",
-      "logoUrl": "https://resources.live24.gr/resources/images/stations/548cc5b1-bf78-4b02-8f88-54af327d9916.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/republic-1003.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -664,7 +664,7 @@
       "streamUrl": "https://ice2.onestreaming.com/arionkids",
       "genre": "Kids",
       "description": "Παιδικά τραγούδια",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/arionkids.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/arion-kids.png",
       "category": "KIDS"
     },
     {
@@ -673,7 +673,7 @@
       "streamUrl": "http://sfera.live24.gr/sfera4132",
       "genre": "Kids",
       "description": "Παιδικό πρόγραμμα Sfera",
-      "logoUrl": "https://static.app.sfera.gr/radios/61c052dae643494d49ac04d2/kid-radio-1655793766318.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/sfera-kids.png",
       "category": "KIDS"
     },
     {
@@ -682,7 +682,7 @@
       "streamUrl": "https://air.radioart.com/fGreek_art_for_kids.mp3",
       "genre": "Kids",
       "description": "Ελληνικά παιδικά τραγούδια",
-      "logoUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.radioart.com&size=256",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-kids-gr.png",
       "category": "KIDS"
     },
     {
@@ -691,7 +691,7 @@
       "streamUrl": "http://193.227.111.111:8002/;",
       "genre": "Kids / Family",
       "description": "Οικογενειακό ραδιόφωνο",
-      "logoUrl": "https://www.radiofamily.gr/uploads/2025/10/cropped-favicon-192x192.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/family-fm.png",
       "category": "KIDS"
     },
     {
@@ -700,7 +700,7 @@
       "streamUrl": "https://air.radioart.com/fDisney.mp3",
       "genre": "Kids / Disney",
       "description": "Instrumental μουσική Disney",
-      "logoUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.radioart.com&size=256",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-inspire.png",
       "category": "KIDS"
     },
     {
@@ -709,7 +709,7 @@
       "streamUrl": "https://live3.istoikona.net/proxy/kanali6/stream",
       "genre": "Greek Pop / Cyprus",
       "description": "Ραδιόφωνο από τη Λεμεσό",
-      "logoUrl": "https://kanali6.com.cy/wp-content/uploads/2019/11/kanali6_logo_dark.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/kanali-6.png",
       "category": "CYPRUS"
     },
     {
@@ -718,7 +718,7 @@
       "streamUrl": "https://securestreams3.autopo.st:1417/89FM",
       "genre": "Pop / Hits",
       "description": "Επιτυχίες από την Κύπρο",
-      "logoUrl": "https://kissfm.com.cy/wp-content/uploads/2016/04/Untitled-5.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/kiss-fm-cyprus.png",
       "category": "CYPRUS"
     },
     {
@@ -727,7 +727,7 @@
       "streamUrl": "https://r1.cloudskep.com/radio/diesi/icecast.audio",
       "genre": "Greek Pop / Cyprus",
       "description": "Ελληνική μουσική από την Κύπρο",
-      "logoUrl": "https://cdn.e-radio.gr/logos/cy/big/diesicyprus.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/diesi-cyprus.png",
       "category": "CYPRUS"
     },
     {
@@ -736,7 +736,7 @@
       "streamUrl": "https://securestreams3.autopo.st:1417/sfera",
       "genre": "Greek Pop / Cyprus",
       "description": "Ελληνική μουσική από την Κύπρο",
-      "logoUrl": "https://sfera.com.cy/wp-content/uploads/2016/05/logo-home-retina-3.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/sfera-cyprus.png",
       "category": "CYPRUS"
     },
     {
@@ -745,7 +745,7 @@
       "streamUrl": "https://r1.cloudskep.com/cybcr/cybc1/icecast.audio",
       "genre": "News / Public Radio",
       "description": "Πρώτο Πρόγραμμα ΡΙΚ",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Logo_RIK_2017.svg/500px-Logo_RIK_2017.svg.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/cybc-proto.png",
       "category": "CYPRUS"
     },
     {
@@ -754,7 +754,7 @@
       "streamUrl": "https://r1.cloudskep.com/cybcr/cybc3/icecast.audio",
       "genre": "Greek Music / Public Radio",
       "description": "Τρίτο Πρόγραμμα ΡΙΚ",
-      "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Logo_RIK_2017.svg/500px-Logo_RIK_2017.svg.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/cybc-trito.png",
       "category": "CYPRUS"
     },
     {
@@ -763,7 +763,7 @@
       "streamUrl": "https://stream.radiojar.com/c27wx6pdh8vtv",
       "genre": "Pop / Rock",
       "description": "Διεθνής μουσική από την Κύπρο",
-      "logoUrl": "https://www.mixfmradio.com/apple-touch-icon.png?v=2",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/mix-fm-cyprus.png",
       "category": "CYPRUS"
     },
     {
@@ -772,7 +772,7 @@
       "streamUrl": "https://live3.istoikona.net/proxy/rockfm/stream",
       "genre": "Rock",
       "description": "Rock από την Κύπρο",
-      "logoUrl": "https://cdn.e-radio.gr/logos/cy/big/rockfm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/rock-fm-cyprus.png",
       "category": "CYPRUS"
     },
     {
@@ -781,7 +781,7 @@
       "streamUrl": "https://r1.cloudskep.com/radio3/supersportfm/icecast.audio",
       "genre": "Sports / Cyprus",
       "description": "Αθλητικό ραδιόφωνο Κύπρου",
-      "logoUrl": "https://sport-fm.com.cy/wp-content/uploads/2024/06/cropped-cropped-cropped-logo.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/super-sport-fm.png",
       "category": "CYPRUS"
     },
     {
@@ -790,7 +790,7 @@
       "streamUrl": "https://sportfm-cyprus.live24.gr/sportfm-cyprus",
       "genre": "Sports / Cyprus",
       "description": "Αθλητικό ραδιόφωνο Κύπρου",
-      "logoUrl": "https://cdn.e-radio.gr/logos/cy/big/sportfmcyprus.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/sport-fm-cyprus.png",
       "category": "CYPRUS"
     },
     {
@@ -799,7 +799,7 @@
       "streamUrl": "https://securestreams3.autopo.st:1417/active",
       "genre": "Music / Local News",
       "description": "Μουσική και ενημέρωση από την Κύπρο",
-      "logoUrl": "https://cdn.e-radio.gr/logos/cy/big/activecy23.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/active-1074.png",
       "category": "CYPRUS"
     },
     {
@@ -808,7 +808,7 @@
       "streamUrl": "https://stream1.themediasite.co.uk/8060/stream",
       "genre": "Greek Pop / Cyprus",
       "description": "Ραδιόφωνο από την Κύπρο",
-      "logoUrl": "https://vivafmcyprus.com/wp-content/uploads/2024/05/logo-3.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/viva-fm-cyprus.png",
       "category": "CYPRUS"
     },
     {
@@ -817,7 +817,7 @@
       "streamUrl": "https://azuracast.streams.ovh/listen/radiokyklos/radio.mp3",
       "genre": "Greek Hip-Hop",
       "description": "Μόνο ελληνικό hip hop 24/7",
-      "logoUrl": "https://radiokyklos.gr/navbar-logo.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-kyklos.png",
       "category": "HIPHOP"
     },
     {
@@ -826,7 +826,7 @@
       "streamUrl": "https://s6.e-resellers.gr:8092/;",
       "genre": "Greek Hip-Hop",
       "description": "Ελληνικό και ξένο hip hop",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/polis911.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/polis-911-hiphop.png",
       "category": "HIPHOP"
     },
     {
@@ -835,7 +835,7 @@
       "streamUrl": "https://stream.rcs.revma.com/zp7ndnm6xxcwv",
       "genre": "Urban / Hip-Hop",
       "description": "Urban web ραδιόφωνο του lalala.gr",
-      "logoUrl": "https://lalala.gr/wp-content/uploads/2022/08/small-logo-kartel.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/kartel.png",
       "category": "HIPHOP"
     },
     {
@@ -844,7 +844,7 @@
       "streamUrl": "https://stream.zeno.fm/icaauaghfputv",
       "genre": "Greek Trap",
       "description": "Ελληνικό trap και rap",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/5/123735.v2.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/thalassa-radio-trap.png",
       "category": "HIPHOP"
     },
     {
@@ -853,7 +853,7 @@
       "streamUrl": "https://ice.onestreaming.com/athenspartyrnb",
       "genre": "R&B / Hip-Hop",
       "description": "R&B και hip-hop επιτυχίες",
-      "logoUrl": "https://cdn.onlineradiobox.com/img/l/1/15631.v7.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/athens-party-rnb.png",
       "category": "HIPHOP"
     },
     {
@@ -862,7 +862,7 @@
       "streamUrl": "https://metromedia.live24.gr/zoornbthess",
       "genre": "R&B",
       "description": "R&B από τον Zoo 90.8 Θεσσαλονίκης",
-      "logoUrl": "https://resources.live24.gr/resources/images/stations/bc46997b-856c-46f8-b04f-faae97ccec92.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/zoo-rnb.png",
       "category": "HIPHOP"
     },
     {
@@ -871,7 +871,7 @@
       "streamUrl": "https://n03.rcs.revma.com/n7d6z9ez1duvv",
       "genre": "Kids / Family",
       "description": "Το πρώτο παιδικό ραδιόφωνο στην Ελλάδα",
-      "logoUrl": "https://mmo.aiircdn.com/342/67b8914cb1b71.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/kids-radio-886.png",
       "category": "KIDS"
     },
     {
@@ -880,7 +880,7 @@
       "streamUrl": "http://stream.radiojar.com/aw1w2xfx1vduv",
       "genre": "Greek Pop",
       "description": "Όλη η ελληνική μουσική",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/rythmos.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/rythmos-949.png",
       "category": "GREEK_POP"
     },
     {
@@ -889,7 +889,7 @@
       "streamUrl": "https://netradio.live24.gr/zoo908thess",
       "genre": "Dance / Electronic",
       "description": "Το νούμερο 1 ραδιόφωνο της Θεσσαλονίκης",
-      "logoUrl": "https://cdn.e-radio.gr/logos/gr/big/zoo.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/zoo-908.png",
       "category": "DANCE"
     },
     {
@@ -898,7 +898,7 @@
       "streamUrl": "http://derti.live24.gr/derty1000",
       "genre": "Greek",
       "description": "Greek broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/derti-fm-986.png",
       "category": "LAIKA"
     },
     {
@@ -907,7 +907,7 @@
       "streamUrl": "https://stream.newageradio.gr/listen/flac_gr/radio.mp3",
       "genre": "Greece",
       "description": "Greece broadcaster.",
-      "logoUrl": "https://newageradio.gr/Greek_Hits_1200x1200.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/1st-greek-hits-radio-mp3.png",
       "category": "LAIKA"
     },
     {
@@ -916,7 +916,7 @@
       "streamUrl": "https://streamyourdream.org:8138/stream?.mp3",
       "genre": "Dimotika",
       "description": "Dimotika broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/gnisiosgr.png",
       "category": "LAIKA"
     },
     {
@@ -925,7 +925,7 @@
       "streamUrl": "https://stream.bestgreek.info/bestgreek128",
       "genre": "Entehno",
       "description": "Entehno broadcaster.",
-      "logoUrl": "https://bestgreek.info/logo-bestgreek-512.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/best-greek-128k.png",
       "category": "LAIKA"
     },
     {
@@ -934,7 +934,7 @@
       "streamUrl": "https://stream.bestgreek.info/bestgreek",
       "genre": "Entehno",
       "description": "Entehno broadcaster.",
-      "logoUrl": "https://bestgreek.info/logo-bestgreek-1200.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/best-greek.png",
       "category": "LAIKA"
     },
     {
@@ -943,7 +943,7 @@
       "streamUrl": "http://streaming.myradio1046.fm/myradio1046",
       "genre": "Greek Pop",
       "description": "Greek Pop broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/my-radio-1046.png",
       "category": "GREEK_POP"
     },
     {
@@ -952,7 +952,7 @@
       "streamUrl": "https://rdst.win:59962/stream",
       "genre": "Folk",
       "description": "Folk broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/omega-radio-greek-music.png",
       "category": "GREEK_POP"
     },
     {
@@ -961,7 +961,7 @@
       "streamUrl": "https://stream.radiojar.com/zeqcyyvu48hvv",
       "genre": "Greek Pop",
       "description": "Greek Pop broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/sokfm-1048.png",
       "category": "GREEK_POP"
     },
     {
@@ -970,7 +970,7 @@
       "streamUrl": "https://netradio.live24.gr/924fm-thess",
       "genre": "Greek Pop",
       "description": "Greek Pop broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/karamela-924.png",
       "category": "GREEK_POP"
     },
     {
@@ -979,7 +979,7 @@
       "streamUrl": "http://n13.radiojar.com/t0x7dyqmsuhvv?rj-ttl=5&rj-tok=AAABhH0rD-QAgA2xJnC5B93PWQ",
       "genre": "Greek Pop",
       "description": "Greek Pop broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/99-radio-1.png",
       "category": "GREEK_POP"
     },
     {
@@ -988,7 +988,7 @@
       "streamUrl": "http://eco.onestreaming.com:8222/",
       "genre": "Dance",
       "description": "Dance broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/play-radio.png",
       "category": "HITS"
     },
     {
@@ -997,7 +997,7 @@
       "streamUrl": "http://eco.onestreaming.com:8039/",
       "genre": "Pop",
       "description": "Pop broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/plus-radio.png",
       "category": "HITS"
     },
     {
@@ -1006,7 +1006,7 @@
       "streamUrl": "http://23.81.33.82:24952/stream",
       "genre": "Top 40 Hits",
       "description": "Top 40 Hits broadcaster.",
-      "logoUrl": "https://img.sedoparking.com/templates/logos/sedo_logo.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/hit-radio-greece.png",
       "category": "HITS"
     },
     {
@@ -1015,7 +1015,7 @@
       "streamUrl": "http://air.radioart.com/fRock_and_indie.mp3",
       "genre": "Hits",
       "description": "Hits broadcaster.",
-      "logoUrl": "https://www.radioart.com/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-workout-rock-indie.png",
       "category": "HITS"
     },
     {
@@ -1024,7 +1024,7 @@
       "streamUrl": "http://sp2.streams.ovh:8096/stream?type=http&nocache=176",
       "genre": "Adult Hits & Dance - Adult Hits/Adult",
       "description": "Adult Hits & Dance - Adult Hits/Adult broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/kiss-fm-1004-karditsa.png",
       "category": "HITS"
     },
     {
@@ -1033,7 +1033,7 @@
       "streamUrl": "http://air.radioart.com/fFlamenco.mp3",
       "genre": "Dance",
       "description": "Dance broadcaster.",
-      "logoUrl": "https://www.radioart.com/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-flamenco.png",
       "category": "DANCE"
     },
     {
@@ -1042,7 +1042,7 @@
       "streamUrl": "http://s10.voscast.com:9940/",
       "genre": "Dance",
       "description": "Dance broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/zooradio-908.png",
       "category": "DANCE"
     },
     {
@@ -1051,7 +1051,7 @@
       "streamUrl": "http://stream.melody888.gr:48500/melody.mp3",
       "genre": "Dance",
       "description": "Dance broadcaster.",
-      "logoUrl": "https://melody888.gr/images/fav1.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/melody-888.png",
       "category": "DANCE"
     },
     {
@@ -1060,7 +1060,7 @@
       "streamUrl": "http://air.radioart.com/fSalsa.mp3",
       "genre": "Dance",
       "description": "Dance broadcaster.",
-      "logoUrl": "https://www.radioart.com/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-salsa.png",
       "category": "DANCE"
     },
     {
@@ -1069,7 +1069,7 @@
       "streamUrl": "http://s6.onweb.gr:9240/stream",
       "genre": "Dance",
       "description": "Dance broadcaster.",
-      "logoUrl": "https://nrg924.gr/wp-content/uploads/2020/09/nrg_gif.gif",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/nrg-924.png",
       "category": "DANCE"
     },
     {
@@ -1078,7 +1078,7 @@
       "streamUrl": "https://pueblovista.net/listen/pueblo_vista_fm/standard.mp3",
       "genre": "Ambient",
       "description": "Ambient broadcaster.",
-      "logoUrl": "https://pueblo-vista.com/wp-content/plugins/pueblo-vista-radio/assets/app-icon-512.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/pueblo-vista-radio.png",
       "category": "HIPHOP"
     },
     {
@@ -1087,7 +1087,7 @@
       "streamUrl": "http://i3.streams.ovh:12218/stream?type=http&nocache=328",
       "genre": "Hiphop",
       "description": "Hiphop broadcaster.",
-      "logoUrl": "https://www.facebook.com/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/preveza-dee-jay-934.png",
       "category": "HIPHOP"
     },
     {
@@ -1096,7 +1096,7 @@
       "streamUrl": "https://105fm.espiv.net/listen/105fm/stream.mp3",
       "genre": "Antifa News",
       "description": "Antifa News broadcaster.",
-      "logoUrl": "https://105fm.espivblogs.net/files/2021/03/cropped-12743964_703014563171709_2224467389008393465_n-e1510166020583.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/105fm.png",
       "category": "HIPHOP"
     },
     {
@@ -1105,7 +1105,7 @@
       "streamUrl": "https://centova.gr-net.gr/proxy/iraklisradio/stream",
       "genre": "Diy",
       "description": "Diy broadcaster.",
-      "logoUrl": "https://iraklisradio.gr/ira_radio_logo.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/iraklis-radio.png",
       "category": "HIPHOP"
     },
     {
@@ -1114,7 +1114,7 @@
       "streamUrl": "https://servidor23-3.brlogic.com:7162/live",
       "genre": "Antifa News",
       "description": "Antifa News broadcaster.",
-      "logoUrl": "https://scontent.fath6-1.fna.fbcdn.net/v/t39.99422-6/927575915_1785268555874556_3852964183502411239_n.png?stp=dst-jpg_tt6&cstp=mx1083x1086&ctp=s1083x1086&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=7KnJbBi6lXYQ7kNvwFUhDkh&_nc_oc=AdqC_xAGaurxZjacP_IPjGZaVkrlYmEhO3djFAEg1a_PbPNHRfX6K4Tdonryz7yuuoD0daF0w77yYD2Y9cbgL7qL&_nc_zt=14&_nc_ht=scontent.fath6-1.fna&_nc_gid=zBSsfkZPc7GijyQtuFzvVw&_nc_ss=7b3a8&oh=00_AQUpxETNfLZMh1SJMiETm3JFAStfmRElHtdfQzSm29a8MA&oe=6B1928B7",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/1431am.png",
       "category": "HIPHOP"
     },
     {
@@ -1123,7 +1123,7 @@
       "streamUrl": "http://live.radiokiss.gr/kissfm1006hq.mp3",
       "genre": "00S",
       "description": "00S broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/kiss-fm-1006.png",
       "category": "ROCK_ALT"
     },
     {
@@ -1132,7 +1132,7 @@
       "streamUrl": "https://stream.radiojar.com/cthtwxk5yvduv.mp3",
       "genre": "Alternative",
       "description": "Alternative broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/easy-fm-972.png",
       "category": "ROCK_ALT"
     },
     {
@@ -1141,7 +1141,7 @@
       "streamUrl": "http://radio.1055rock.gr:30000/1055",
       "genre": "Rock",
       "description": "Rock broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/1055-rock.png",
       "category": "ROCK_ALT"
     },
     {
@@ -1150,7 +1150,7 @@
       "streamUrl": "http://live.rockmelodic-radio.com:8124/stream",
       "genre": "Aor",
       "description": "Aor broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/rock-melodic-radio.png",
       "category": "ROCK_ALT"
     },
     {
@@ -1159,7 +1159,7 @@
       "streamUrl": "http://n0e.radiojar.com/083wqknmsuhvv?rj-ttl=5&rj-tok=AAABhHgFMdoAMjpYSw5BtqF9Zg",
       "genre": "Oldies",
       "description": "Oldies broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/rainbow-89.png",
       "category": "ROCK_ALT"
     },
     {
@@ -1168,7 +1168,7 @@
       "streamUrl": "http://stream.radiojar.com/kokkino-ath.mp3",
       "genre": "Greek",
       "description": "Greek broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/stokokkino.png",
       "category": "NEWS"
     },
     {
@@ -1177,7 +1177,7 @@
       "streamUrl": "http://stream.radiojar.com/xcdg6yggzfeuv",
       "genre": "Greek",
       "description": "Greek broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/alpha-989.png",
       "category": "NEWS"
     },
     {
@@ -1186,7 +1186,7 @@
       "streamUrl": "https://sp3.streams.ovh/8052/stream",
       "genre": "News",
       "description": "News broadcaster.",
-      "logoUrl": "https://www.kavalanews.gr/sites/default/files/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/kavala-news.png",
       "category": "NEWS"
     },
     {
@@ -1195,7 +1195,7 @@
       "streamUrl": "https://n01.radiojar.com/g4tyehk5yvduv.mp3",
       "genre": "Folklore",
       "description": "Folklore broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/rythmos-fmgr.png",
       "category": "NEWS"
     },
     {
@@ -1204,7 +1204,7 @@
       "streamUrl": "http://s6.onweb.gr:8092/;stream.nsv&type=mp3",
       "genre": "News",
       "description": "News broadcaster.",
-      "logoUrl": "https://metropolis972.gr/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/metropolis-972.png",
       "category": "NEWS"
     },
     {
@@ -1213,7 +1213,7 @@
       "streamUrl": "http://radio.lancom.gr:8014/stream6",
       "genre": "Music",
       "description": "Music broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/city-of-primo-1061.png",
       "category": "SPORT"
     },
     {
@@ -1222,7 +1222,7 @@
       "streamUrl": "http://95.216.13.28:18018/melwdos",
       "genre": "Folk",
       "description": "Folk broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/blue-heart-1051.png",
       "category": "SPORT"
     },
     {
@@ -1231,7 +1231,7 @@
       "streamUrl": "http://onairmediagroup.live24.gr/goalfm1051xanthi",
       "genre": "Pop",
       "description": "Pop broadcaster.",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/goal-1051.png",
       "category": "SPORT"
     },
     {
@@ -1240,7 +1240,7 @@
       "streamUrl": "https://stream.ellada943.gr:10308/live.ogg",
       "genre": "Sports Talk",
       "description": "Sports Talk broadcaster.",
-      "logoUrl": "https://onradio.gr/wp-content/uploads/2021/09/Ellada-Sports-FM-94.3.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/ellada-sports-943-fm.png",
       "category": "SPORT"
     },
     {
@@ -1249,7 +1249,7 @@
       "streamUrl": "http://sportfm.live24.gr/sportfm7712?344b685e2518b0370f0d731432f51438",
       "genre": "Sports News",
       "description": "Sports News broadcaster.",
-      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfG0ysBMrdjgVftkVZ_ITk5GU65pUDbD48O1xP5MSoQg&s=10",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/6sport-fm-946.png",
       "category": "SPORT"
     },
     {
@@ -1258,7 +1258,7 @@
       "streamUrl": "http://air.radioart.com/fJazz_for_sleep.mp3",
       "genre": "Jazz",
       "description": "Jazz broadcaster.",
-      "logoUrl": "https://d1iyh67kzf6t3o.cloudfront.net/images/channels/131_jazz_for_sl-600x400.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-jazz-for-sleep.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -1267,7 +1267,7 @@
       "streamUrl": "http://air.radioart.com/fSaxophone_jazz.mp3",
       "genre": "Jazz",
       "description": "Jazz broadcaster.",
-      "logoUrl": "https://www.radioart.com/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-saxophone-jazz.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -1276,7 +1276,7 @@
       "streamUrl": "https://live.radioart.com/fGuitar_jazz.mp3",
       "genre": "Guitar",
       "description": "Guitar broadcaster.",
-      "logoUrl": "https://www.radioart.com/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-guitar-jazz.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -1285,7 +1285,7 @@
       "streamUrl": "http://air-tunein.radioart.com/fBosa_nova.mp3",
       "genre": "Bossa Nova",
       "description": "Bossa Nova broadcaster.",
-      "logoUrl": "https://cdn-profiles.tunein.com/s290986/images/logoq.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-bossa-nova.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -1294,7 +1294,7 @@
       "streamUrl": "http://air-tunein.radioart.com/fBig_bands.mp3",
       "genre": "Big Bands",
       "description": "Big Bands broadcaster.",
-      "logoUrl": "https://cdn-profiles.tunein.com/s247251/images/logoq.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-big-bands.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -1303,7 +1303,7 @@
       "streamUrl": "https://s2.e-resellers.gr/proxy/poliskids/stream/;",
       "genre": "Kids",
       "description": "Kids broadcaster.",
-      "logoUrl": "https://akoustakalytera.gr/polis911/wp-content/uploads/2017/01/polis-logo-pedika.webp",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/polis-911-heykids.png",
       "category": "KIDS"
     },
     {
@@ -1312,7 +1312,7 @@
       "streamUrl": "http://air.radioart.com/fGreek_art_for_kids.mp3",
       "genre": "Children",
       "description": "Children broadcaster.",
-      "logoUrl": "https://www.radioart.com/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-greek-art-for-kids.png",
       "category": "KIDS"
     },
     {
@@ -1321,7 +1321,7 @@
       "streamUrl": "https://radyo1.radyo-dinle.tc/8256/stream",
       "genre": "Kktc",
       "description": "Kktc broadcaster.",
-      "logoUrl": "https://api.enerjiplay.com/uploads/images/file-1779347508013-389877087.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/capital-radio.png",
       "category": "CYPRUS"
     },
     {
@@ -1330,7 +1330,7 @@
       "streamUrl": "https://radyo1.radyo-dinle.tc/8210/stream",
       "genre": "Kktc",
       "description": "Kktc broadcaster.",
-      "logoUrl": "https://api.enerjiplay.com/uploads/images/file-1779347661585-346247390.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/capital-turk.png",
       "category": "CYPRUS"
     },
     {
@@ -1339,7 +1339,7 @@
       "streamUrl": "https://radyo.playfm.com.tr/listen/playfm/playfm.mp3",
       "genre": "Kktc",
       "description": "Kktc broadcaster.",
-      "logoUrl": "https://api.enerjiplay.com/uploads/images/file-1779347545583-640839459.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/play-fm.png",
       "category": "CYPRUS"
     },
     {
@@ -1348,7 +1348,7 @@
       "streamUrl": "https://stream.netradyom.com/listen/radyojuke/radio.mp3",
       "genre": "Kktc",
       "description": "Kktc broadcaster.",
-      "logoUrl": "https://api.enerjiplay.com/uploads/images/file-1779347445479-770896593.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radyo-juke.png",
       "category": "CYPRUS"
     },
     {
@@ -1357,7 +1357,7 @@
       "streamUrl": "https://eu8.fastcast4u.com/proxy/omigmusic/stream",
       "genre": "Ai Music",
       "description": "Ai Music radio station (GR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/omig-music.png",
       "category": "LAIKA"
     },
     {
@@ -1366,7 +1366,7 @@
       "streamUrl": "https://stream.radioportal.gr/radioportal",
       "genre": "Greece",
       "description": "Greece radio station (GR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/ellinikos-radioportalgr.png",
       "category": "LAIKA"
     },
     {
@@ -1375,7 +1375,7 @@
       "streamUrl": "http://netradio.live24.gr/dromos2",
       "genre": "Greek Music",
       "description": "Greek Music radio station (GR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/898-fm.png",
       "category": "GREEK_POP"
     },
     {
@@ -1384,7 +1384,7 @@
       "streamUrl": "https://webinternetradios.eu:59339/",
       "genre": "Greek Pop",
       "description": "Greek Pop radio station (GR).",
-      "logoUrl": "https://cbox.im/i/sX67t.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/rempetissa.png",
       "category": "GREEK_POP"
     },
     {
@@ -1393,7 +1393,7 @@
       "streamUrl": "https://smartstream.link/powershots",
       "genre": "Adult Hits",
       "description": "Adult Hits radio station (GR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/skglobenet-powershots.png",
       "category": "HITS"
     },
     {
@@ -1402,7 +1402,7 @@
       "streamUrl": "http://radiogold.live24.gr/radiogold?",
       "genre": "Classic Hits Pop Rock",
       "description": "Classic Hits Pop Rock radio station (GR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-gold-1033-fm-greece.png",
       "category": "HITS"
     },
     {
@@ -1411,7 +1411,7 @@
       "streamUrl": "http://air.radioart.com/fTango.mp3",
       "genre": "Dance",
       "description": "Dance radio station (GR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-tango.png",
       "category": "DANCE"
     },
     {
@@ -1420,7 +1420,7 @@
       "streamUrl": "http://air.radioart.com/fLatin_jazz.mp3",
       "genre": "Dance",
       "description": "Dance radio station (GR).",
-      "logoUrl": "https://www.radioart.com/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-latin-jazz.png",
       "category": "DANCE"
     },
     {
@@ -1429,7 +1429,7 @@
       "streamUrl": "http://eu4.fastcast4u.com:5248/;stream.mp3",
       "genre": "80S",
       "description": "80S radio station (GR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/stone-radio.png",
       "category": "ROCK_ALT"
     },
     {
@@ -1438,7 +1438,7 @@
       "streamUrl": "http://air-tunein.radioart.com/fFolk_and_soft_rock.mp3",
       "genre": "Soft Rock",
       "description": "Soft Rock radio station (GR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-folk-and-soft-rock.png",
       "category": "ROCK_ALT"
     },
     {
@@ -1447,7 +1447,7 @@
       "streamUrl": "https://n0e.radiojar.com/xcdg6yggzfeuv?rj-ttl=5&rj-tok=AAABeGu7-YMAAjbbx7O97iNbyw",
       "genre": "Music",
       "description": "Music radio station (GR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/alpha-989-athens.png",
       "category": "NEWS"
     },
     {
@@ -1456,7 +1456,7 @@
       "streamUrl": "http://i.streams.ovh:9519/stream?type=http&nocache=5",
       "genre": "Music",
       "description": "Music radio station (GR).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/skai-patras.png",
       "category": "NEWS"
     },
     {
@@ -1465,7 +1465,7 @@
       "streamUrl": "https://radio.libero.fm:10770/live?178383342258",
       "genre": "Sports News",
       "description": "Sports News radio station (GR).",
-      "logoUrl": "https://cdn-profiles.tunein.com/s78742/images/logog.png?t=1",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/8libero-1074-fm.png",
       "category": "SPORT"
     },
     {
@@ -1474,7 +1474,7 @@
       "streamUrl": "https://sp1.32bit.gr/8006/stream",
       "genre": "Music",
       "description": "Music radio station (GR).",
-      "logoUrl": "https://resources.live24.gr/resources/images/stations/425674c5-0c24-4335-a2fa-0f491bd51e85.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-1048.png",
       "category": "SPORT"
     },
     {
@@ -1483,7 +1483,7 @@
       "streamUrl": "https://live.radioart.com/fMellow_piano_jazz.mp3",
       "genre": "Jazz",
       "description": "Jazz radio station (GR).",
-      "logoUrl": "https://www.radioart.com/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-mellow-piano-jazz.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -1492,7 +1492,7 @@
       "streamUrl": "https://live.radioart.com/fJazz_piano.mp3",
       "genre": "Instrumental",
       "description": "Instrumental radio station (GR).",
-      "logoUrl": "https://www.radioart.com/favicon.ico",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-jazz-piano.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -1501,7 +1501,7 @@
       "streamUrl": "http://n05.radiojar.com/3h7ncy1y9vzuv?rj-ttl=5&rj-tok=AAABeKgazAUAdnYvDVxAK843MA",
       "genre": "Children",
       "description": "Children radio station (GR).",
-      "logoUrl": "https://static.wixstatic.com/media/b8e749_5d09e2b8655244028af1d59e241d308b%7emv2.jpg/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/b8e749_5d09e2b8655244028af1d59e241d308b%7emv2.jpg",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/bobos-family.png",
       "category": "KIDS"
     },
     {
@@ -1510,7 +1510,7 @@
       "streamUrl": "http://r1.cloudskep.com/cybcr/cybc3/icecast.audio",
       "genre": "Cyprus",
       "description": "Cyprus radio station (CY).",
-      "logoUrl": "https://control.divio.com/static/favicon.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/trito-live.png",
       "category": "CYPRUS"
     },
     {
@@ -1519,7 +1519,7 @@
       "streamUrl": "http://95.217.120.122/",
       "genre": "International",
       "description": "International radio station (CY).",
-      "logoUrl": "",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/zucca-radio.png",
       "category": "CYPRUS"
     }
   ]
