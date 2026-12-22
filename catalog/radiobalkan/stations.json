@@ -72,7 +72,7 @@
       "streamUrl": "https://live.kissfm.ro/magic.lite",
       "logo": "logos/ro-magic-fm-relax.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-magic-fm-relax.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "RO",
       "city": "RO",
       "bitrate": 80
@@ -127,7 +127,7 @@
       "streamUrl": "https://dc.digi.live.kissfm.ro/kissnchill",
       "logo": "logos/ro-kiss-chill.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-kiss-chill.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "RO",
       "city": "RO",
       "bitrate": 128
@@ -259,7 +259,7 @@
       "streamUrl": "https://radioendirect.net/stream/125928",
       "logo": "logos/ro-pro-fm-sta-ia-cluj-napoca-99-8.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-pro-fm-sta-ia-cluj-napoca-99-8.png",
-      "category": "POP",
+      "category": "DANCE",
       "country": "RO",
       "city": "RO",
       "bitrate": 0
@@ -292,7 +292,7 @@
       "streamUrl": "https://live.radionoise.ro:9100/stream",
       "logo": "logos/ro-radio-noise-romania.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-noise-romania.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "București",
       "bitrate": 128
@@ -303,7 +303,7 @@
       "streamUrl": "https://hiphoplive.radionoise.ro:9110/stream",
       "logo": "logos/ro-radio-noise-hiphip.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-noise-hiphip.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "București",
       "bitrate": 128
@@ -347,7 +347,7 @@
       "streamUrl": "https://spacefm.live/listen/spacefm_deluxe/space-deluxe192",
       "logo": "logos/ro-spacefm-romania-spacefm-deluxe.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-spacefm-romania-spacefm-deluxe.png",
-      "category": "ROCK",
+      "category": "CHILL",
       "country": "RO",
       "city": "RO",
       "bitrate": 192
@@ -391,7 +391,7 @@
       "streamUrl": "https://stream.zeno.fm/ubbhw7w46mhuv",
       "logo": "logos/ro-relaxro.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-relaxro.png",
-      "category": "DANCE",
+      "category": "CHILL",
       "country": "RO",
       "city": "RO",
       "bitrate": 128
@@ -402,7 +402,7 @@
       "streamUrl": "https://stream.zeno.fm/zt84vax7ptzuv",
       "logo": "logos/ro-stil-mix-manele-107-9-mhz-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-stil-mix-manele-107-9-mhz-fm.png",
-      "category": "FOLK",
+      "category": "DANCE",
       "country": "RO",
       "city": "RO",
       "bitrate": 128
@@ -468,7 +468,7 @@
       "streamUrl": "https://welove90slive.radionoise.ro:9090/stream",
       "logo": "logos/ro-radio-noise-we-love-90s.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-noise-we-love-90s.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "RO",
       "city": "București",
       "bitrate": 128
@@ -479,7 +479,7 @@
       "streamUrl": "https://lovelive.radionoise.ro:9070/stream",
       "logo": "logos/ro-radio-noise-love.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-noise-love.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "RO",
       "city": "București",
       "bitrate": 128
@@ -490,7 +490,7 @@
       "streamUrl": "https://retro.spacefm.live/listen/spacefm_retro/retro128",
       "logo": "logos/ro-spacefm-romania-spacefm-retro.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-spacefm-romania-spacefm-retro.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "RO",
       "city": "RO",
       "bitrate": 128
@@ -501,7 +501,7 @@
       "streamUrl": "https://mixlive.radionoise.ro:9190/stream",
       "logo": "logos/ro-radio-noise-mix.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-noise-mix.png",
-      "category": "OTHER",
+      "category": "DANCE",
       "country": "RO",
       "city": "București",
       "bitrate": 128
@@ -512,7 +512,7 @@
       "streamUrl": "https://welove80slive.radionoise.ro:9080/stream",
       "logo": "logos/ro-radio-noise-we-love-80s.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-noise-we-love-80s.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "RO",
       "city": "București",
       "bitrate": 128
@@ -556,7 +556,7 @@
       "streamUrl": "https://rtsradio-live.morescreens.com/RTS_2_002/playlist.m3u8",
       "logo": "logos/rs-radio-beograd-2-link-2.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-beograd-2-link-2.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -567,7 +567,7 @@
       "streamUrl": "https://e3.radiomorava.rs/radio/8000/radiomorava128.mp3",
       "logo": "logos/rs-radio-morava.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-morava.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -589,7 +589,7 @@
       "streamUrl": "https://naxidigital-blues128ssl.streaming.rs:8312/;stream.nsv",
       "logo": "logos/rs-naxi-blues.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-naxi-blues.png",
-      "category": "ROCK",
+      "category": "CHILL",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -611,7 +611,7 @@
       "streamUrl": "https://sslstream.okradio.net/;?type=http&nocache=8804",
       "logo": "logos/rs-ok-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-ok-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -655,7 +655,7 @@
       "streamUrl": "https://eu4.fastcast4u.com/proxy/svidakov?mp=/1",
       "logo": "logos/rs-moj-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-moj-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -688,7 +688,7 @@
       "streamUrl": "https://radio3-64ssl.streaming.rs:9212/;*.mp3",
       "logo": "logos/rs-radio-in-beograd.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-in-beograd.png",
-      "category": "FOLK",
+      "category": "NEWS",
       "country": "RS",
       "city": "Beograd",
       "bitrate": 64
@@ -765,7 +765,7 @@
       "streamUrl": "https://radio.su-data.com/listen/su-data/radio.mp3",
       "logo": "logos/rs-su-data-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-su-data-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "RS",
       "bitrate": 192
@@ -787,7 +787,7 @@
       "streamUrl": "https://naxidigital-chillwave128ssl.streaming.rs:8322/;stream.nsv",
       "logo": "logos/rs-naxi-chillwave.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-naxi-chillwave.png",
-      "category": "POP",
+      "category": "CHILL",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -820,7 +820,7 @@
       "streamUrl": "https://stream.radios.rs:9010/stream",
       "logo": "logos/rs-radio-s-mix.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-s-mix.png",
-      "category": "FOLK",
+      "category": "DANCE",
       "country": "RS",
       "city": "RS",
       "bitrate": 32
@@ -864,7 +864,7 @@
       "streamUrl": "https://stream.radios.rs:9030/;",
       "logo": "logos/rs-radio-s3-trap-and-rap.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-s3-trap-and-rap.png",
-      "category": "FOLK",
+      "category": "HIPHOP",
       "country": "RS",
       "city": "RS",
       "bitrate": 64
@@ -875,7 +875,7 @@
       "streamUrl": "https://stream.radios.rs:9030/stream",
       "logo": "logos/rs-radio-s-trap-rap.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-s-trap-rap.png",
-      "category": "POP",
+      "category": "HIPHOP",
       "country": "RS",
       "city": "RS",
       "bitrate": 64
@@ -897,7 +897,7 @@
       "streamUrl": "https://stream.radios.rs:9056/stream",
       "logo": "logos/rs-radio-s-pop-ballads.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-s-pop-ballads.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "RS",
       "city": "RS",
       "bitrate": 64
@@ -919,7 +919,7 @@
       "streamUrl": "https://stream.radios.rs:9066/stream",
       "logo": "logos/rs-radio-s-chill.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-s-chill.png",
-      "category": "ROCK",
+      "category": "CHILL",
       "country": "RS",
       "city": "RS",
       "bitrate": 64
@@ -941,7 +941,7 @@
       "streamUrl": "https://stream.radios.rs:9062/stream",
       "logo": "logos/rs-radio-s-lounge.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-s-lounge.png",
-      "category": "DANCE",
+      "category": "CHILL",
       "country": "RS",
       "city": "RS",
       "bitrate": 64
@@ -952,7 +952,7 @@
       "streamUrl": "https://stream.radios.rs:9076/stream",
       "logo": "logos/rs-radio-s-jazz.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-s-jazz.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "RS",
       "city": "RS",
       "bitrate": 64
@@ -996,7 +996,7 @@
       "streamUrl": "https://stream.radios.rs:9074/stream",
       "logo": "logos/rs-radio-s-classic.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-s-classic.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "RS",
       "city": "RS",
       "bitrate": 64
@@ -1018,7 +1018,7 @@
       "streamUrl": "https://53be5ef2d13aa.streamlock.net/asmedia/radio_s_cafe/playlist.m3u8",
       "logo": "logos/rs-radio-s-cafe.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-s-cafe.png",
-      "category": "POP",
+      "category": "CHILL",
       "country": "RS",
       "city": "RS",
       "bitrate": 43
@@ -1029,7 +1029,7 @@
       "streamUrl": "https://stream.radios.rs:9072/stream",
       "logo": "logos/rs-radio-s-modern-classic.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-s-modern-classic.png",
-      "category": "ROCK",
+      "category": "CHILL",
       "country": "RS",
       "city": "RS",
       "bitrate": 64
@@ -1095,7 +1095,7 @@
       "streamUrl": "https://centova.dukahosting.com/proxy/021kafe/stream",
       "logo": "logos/rs-021-caffe.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-021-caffe.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -1117,7 +1117,7 @@
       "streamUrl": "https://play.global.audio/vanillahi.aac",
       "logo": "logos/bg-vanilla.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-vanilla.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "Sofia (stolitsa)",
       "bitrate": 160
@@ -1161,7 +1161,7 @@
       "streamUrl": "https://play.global.audio/nova.opus",
       "logo": "logos/bg-radio-nova-bulgaria.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-nova-bulgaria.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 0
@@ -1194,7 +1194,7 @@
       "streamUrl": "https://eu1.reliastream.com/proxy/metroxmas?mp=/MCR",
       "logo": "logos/bg-metro-urban-hits.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-metro-urban-hits.png",
-      "category": "POP",
+      "category": "HIPHOP",
       "country": "BG",
       "city": "BG",
       "bitrate": 128
@@ -1205,7 +1205,7 @@
       "streamUrl": "https://radio.g-tunes.app/christmas.mp3",
       "logo": "logos/bg-christmas-soul-jazz-g-tunes.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-christmas-soul-jazz-g-tunes.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "BG",
       "city": "Sofia",
       "bitrate": 128
@@ -1249,7 +1249,7 @@
       "streamUrl": "https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8",
       "logo": "logos/bg-103-0-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-103-0-fm.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 41
@@ -1260,7 +1260,7 @@
       "streamUrl": "https://ssl22.radyotelekom.com/8136/stream",
       "logo": "logos/bg-radio-kesarevo.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-kesarevo.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 128
@@ -1271,7 +1271,7 @@
       "streamUrl": "https://www.radiozara.bg/play",
       "logo": "logos/bg-radio-zara.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-zara.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 256
@@ -1282,7 +1282,7 @@
       "streamUrl": "https://eilo.org/streamer.php?ch=ambient",
       "logo": "logos/bg-eilo-ambient-chill-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-ambient-chill-radio.png",
-      "category": "DANCE",
+      "category": "CHILL",
       "country": "BG",
       "city": "BG",
       "bitrate": 128
@@ -1293,7 +1293,7 @@
       "streamUrl": "https://eu1.reliastream.com/proxy/metroplusc?mp=/MLR2K",
       "logo": "logos/bg-metro-love-00s.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-metro-love-00s.png",
-      "category": "POP",
+      "category": "CHILL",
       "country": "BG",
       "city": "BG",
       "bitrate": 64
@@ -1304,7 +1304,7 @@
       "streamUrl": "https://radio.jump.bg/proxy/feedyyy02?mp=/MLR70S",
       "logo": "logos/bg-metro-love-xmas-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-metro-love-xmas-radio.png",
-      "category": "FOLK",
+      "category": "CHILL",
       "country": "BG",
       "city": "Sofia",
       "bitrate": 128
@@ -1370,7 +1370,7 @@
       "streamUrl": "https://a10.asurahosting.com:7600/radio.mp3",
       "logo": "logos/bg-darik-nostalgie.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-darik-nostalgie.png",
-      "category": "NEWS",
+      "category": "OLDIES",
       "country": "BG",
       "city": "BG",
       "bitrate": 192
@@ -1381,7 +1381,7 @@
       "streamUrl": "https://xn--80abuj1a.xn--90ae/live-radio",
       "logo": "logos/bg-8ca58626.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-8ca58626.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 0
@@ -1403,7 +1403,7 @@
       "streamUrl": "https://live.easyradio.bg/192?type=.mp3",
       "logo": "logos/bg-easy-radio-bg.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-easy-radio-bg.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 192
@@ -1414,7 +1414,7 @@
       "streamUrl": "https://sunny-beachradio.stream.laut.fm/sunny-beachradio",
       "logo": "logos/bg-sunny-beach-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-sunny-beach-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 128
@@ -1425,7 +1425,7 @@
       "streamUrl": "https://play.global.audio/radio1-koledahi.aac",
       "logo": "logos/bg-dbf30a45.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-dbf30a45.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "Sofia",
       "bitrate": 128
@@ -1436,7 +1436,7 @@
       "streamUrl": "https://stream.sweetradio.online:8001/HD",
       "logo": "logos/bg-rosen-dimitrov.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-rosen-dimitrov.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 320
@@ -1469,7 +1469,7 @@
       "streamUrl": "https://play.global.audio/cityrabhi.aac",
       "logo": "logos/bg-city-hiphop-r-b.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-city-hiphop-r-b.png",
-      "category": "POP",
+      "category": "HIPHOP",
       "country": "BG",
       "city": "Sofia (stolitsa)",
       "bitrate": 128
@@ -1480,7 +1480,7 @@
       "streamUrl": "https://c30.radioboss.fm:8758/live",
       "logo": "logos/bg-easyradio-bg-flac.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-easyradio-bg-flac.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 128
@@ -1524,7 +1524,7 @@
       "streamUrl": "https://eu1.reliastream.com/proxy/love80?mp=/MLR80S",
       "logo": "logos/bg-metro-love-80s.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-metro-love-80s.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "BG",
       "city": "BG",
       "bitrate": 128
@@ -1546,7 +1546,7 @@
       "streamUrl": "https://live.katrafm.com/",
       "logo": "logos/bg-katra-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-katra-fm.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 192
@@ -1590,7 +1590,7 @@
       "streamUrl": "https://listen.radiofolkmix.com/folkmixios",
       "logo": "logos/bg-folk-mix.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-folk-mix.png",
-      "category": "FOLK",
+      "category": "DANCE",
       "country": "BG",
       "city": "BG",
       "bitrate": 256
@@ -1623,7 +1623,7 @@
       "streamUrl": "https://radio.palamarka.com/listen/fusion7/radio.mp3",
       "logo": "logos/bg-fusion7.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-fusion7.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "Pleven",
       "bitrate": 192
@@ -1634,7 +1634,7 @@
       "streamUrl": "https://radio.jump.bg/proxy/radio12/stream",
       "logo": "logos/bg-radio-zorana-sofia.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-zorana-sofia.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 256
@@ -1645,7 +1645,7 @@
       "streamUrl": "https://streamer2.atlantis.bg:8443/dolcevita",
       "logo": "logos/bg-radio-dolce-vita.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-dolce-vita.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 128
@@ -1700,7 +1700,7 @@
       "streamUrl": "https://c5.hostingcentar.com/streams/topradio/",
       "logo": "logos/hr-top-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-top-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 96
@@ -1711,7 +1711,7 @@
       "streamUrl": "https://listen.radioking.com/radio/626884/stream/689212",
       "logo": "logos/hr-drama-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-drama-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -1733,7 +1733,7 @@
       "streamUrl": "https://cmr-hosting.com:7001/;stream/1",
       "logo": "logos/hr-club-music-radio-folk.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-club-music-radio-folk.png",
-      "category": "FOLK",
+      "category": "DANCE",
       "country": "HR",
       "city": "HR",
       "bitrate": 320
@@ -1788,7 +1788,7 @@
       "streamUrl": "https://cf.widecastcdn.live/Z07ww1NUNl/live.m3u8",
       "logo": "logos/hr-radio-rojc.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-rojc.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -1810,7 +1810,7 @@
       "streamUrl": "https://audio.alter-media.hr:7025/stream",
       "logo": "logos/hr-radio-zlatar.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-zlatar.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "Krapinsko-zagorska županija",
       "bitrate": 320
@@ -1854,7 +1854,7 @@
       "streamUrl": "https://streaming.icv.hr/8002/stream",
       "logo": "logos/hr-icv-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-icv-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "Virovitičko-podravska županija",
       "bitrate": 320
@@ -1865,7 +1865,7 @@
       "streamUrl": "https://audio.alter-media.hr:7019/stream",
       "logo": "logos/hr-radio-upanja.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-upanja.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 320
@@ -1876,7 +1876,7 @@
       "streamUrl": "https://klfmorgborg.radioca.st/stream?type=http&nocache=1089",
       "logo": "logos/hr-klfm-org.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-klfm-org.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "Splitsko-dalmatinska županija",
       "bitrate": 192
@@ -1898,7 +1898,7 @@
       "streamUrl": "https://azuracast.myautodj.com/listen/radio_zagora/radio.mp3",
       "logo": "logos/hr-radio-zagora.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-zagora.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 320
@@ -1909,7 +1909,7 @@
       "streamUrl": "https://audio.radio-banovina.hr/9018/stream",
       "logo": "logos/hr-radio-borovo.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-borovo.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 320
@@ -1920,7 +1920,7 @@
       "streamUrl": "https://azuracast.novi-net.net/radio/8010/radiomax.aac",
       "logo": "logos/hr-radio-max.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-max.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "Varaždinska županija",
       "bitrate": 128
@@ -1942,7 +1942,7 @@
       "streamUrl": "https://cast3.asurahosting.com/proxy/igor/stream",
       "logo": "logos/hr-live-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-live-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 192
@@ -1953,7 +1953,7 @@
       "streamUrl": "https://a1.asurahosting.com/listen/radio_slatina/radio.mp3",
       "logo": "logos/hr-raido-slatina.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-raido-slatina.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -1964,7 +1964,7 @@
       "streamUrl": "https://stream.zeno.fm/u3zka7gtyhhvv",
       "logo": "logos/hr-btb-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-btb-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 192
@@ -1997,7 +1997,7 @@
       "streamUrl": "https://sonic.brziserver.com/8002/stream",
       "logo": "logos/hr-radio-glas-podravine.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-glas-podravine.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 192
@@ -2008,7 +2008,7 @@
       "streamUrl": "https://sonic.brzioblak.eu/8002/stream",
       "logo": "logos/hr-radio-gospi.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-gospi.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 192
@@ -2041,7 +2041,7 @@
       "streamUrl": "https://stream3.dns69it.com/*.mp3",
       "logo": "logos/hr-radio-mreznica.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-mreznica.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -2052,7 +2052,7 @@
       "streamUrl": "https://stream1.dns69it.com/stream.mp3",
       "logo": "logos/hr-trend.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-trend.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -2063,7 +2063,7 @@
       "streamUrl": "https://s8.iqstreaming.com:8038/stream",
       "logo": "logos/hr-radio-nasice.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-nasice.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "Osječko-baranjska županija",
       "bitrate": 56
@@ -2074,7 +2074,7 @@
       "streamUrl": "https://server4p.com/8010/stream/",
       "logo": "logos/hr-radio-iskrica.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-iskrica.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 320
@@ -2085,7 +2085,7 @@
       "streamUrl": "https://chopin.bizmusic.net/radio/8030/radio.mp3",
       "logo": "logos/hr-radio-megaton.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-megaton.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 320
@@ -2107,7 +2107,7 @@
       "streamUrl": "https://stream.zeno.fm/1e9hdff8yy7uv",
       "logo": "logos/hr-kristov-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-kristov-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -2140,7 +2140,7 @@
       "streamUrl": "https://stream.zeno.fm/k5a6yoyw6eltv",
       "logo": "logos/hr-radio-cvoksi.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-cvoksi.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -2151,7 +2151,7 @@
       "streamUrl": "https://audio.alter-media.hr:7016/stream",
       "logo": "logos/hr-radio-kampus.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-kampus.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -2173,7 +2173,7 @@
       "streamUrl": "https://ec2s.crolive.com.hr:2665/stream",
       "logo": "logos/hr-poslovni-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-poslovni-fm.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -2195,7 +2195,7 @@
       "streamUrl": "https://s8.iqstreaming.com:8032/stream",
       "logo": "logos/hr-radio-donji-miholjac.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-donji-miholjac.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 64
@@ -2206,7 +2206,7 @@
       "streamUrl": "https://team-data.ba:9032//;",
       "logo": "logos/ba-radio-m-cafe.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-m-cafe.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -2217,7 +2217,7 @@
       "streamUrl": "https://otv.ovh/live_radio/orv/icecast.audio",
       "logo": "logos/ba-radio-valentino-orv-life.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-valentino-orv-life.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -2239,7 +2239,7 @@
       "streamUrl": "https://stream.rsgmedia.ba/listen/radio_mix/radio.mp3",
       "logo": "logos/ba-radio-mix.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-mix.png",
-      "category": "OTHER",
+      "category": "DANCE",
       "country": "BA",
       "city": "BA",
       "bitrate": 192
@@ -2250,7 +2250,7 @@
       "streamUrl": "https://stream.rsgmedia.ba/listen/radio_stari_grad/radio.mp3",
       "logo": "logos/ba-rsg-sarajevo.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-rsg-sarajevo.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 192
@@ -2261,7 +2261,7 @@
       "streamUrl": "https://radio.laktasiturizam.org/live",
       "logo": "logos/ba-radio-laktasi.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-laktasi.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "Republika Srpska",
       "bitrate": 320
@@ -2283,7 +2283,7 @@
       "streamUrl": "https://radiousk2.radioca.st/;",
       "logo": "logos/ba-radio-usk-2.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-usk-2.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -2327,7 +2327,7 @@
       "streamUrl": "https://radiousk.radioca.st/stream/",
       "logo": "logos/ba-radio-usk-1.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-usk-1.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 24
@@ -2338,7 +2338,7 @@
       "streamUrl": "https://radio.dukahosting.com:7002/",
       "logo": "logos/ba-radio-trebinje.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-trebinje.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 48
@@ -2349,7 +2349,7 @@
       "streamUrl": "https://stream.leftor.com/proxy/obicanin/stream/;stream.mp3",
       "logo": "logos/ba-obi-an-radio-mostar.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-obi-an-radio-mostar.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -2360,7 +2360,7 @@
       "streamUrl": "https://zpilipov-geckohost.radioca.st/stream",
       "logo": "logos/ba-radio-bosanski-brod.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-bosanski-brod.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 192
@@ -2459,7 +2459,7 @@
       "streamUrl": "https://stream1.srvnetplus.com:18039/radio/8020/radio.mp3?type=.mp3/*.mp3",
       "logo": "logos/ba-kraji-ki-radio-dubica.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-kraji-ki-radio-dubica.png",
-      "category": "OTHER",
+      "category": "FOLK",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -2481,7 +2481,7 @@
       "streamUrl": "https://sonicpanel.vmakerhost.com/8192/stream",
       "logo": "logos/ba-radio-breza.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-breza.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -2492,7 +2492,7 @@
       "streamUrl": "https://stream-162.zeno.fm/qggihjl4mgcvv",
       "logo": "logos/ba-radio-bosna.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-bosna.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "Federacija Bosne i Hercegovine",
       "bitrate": 128
@@ -2503,7 +2503,7 @@
       "streamUrl": "https://slusaj.off.ba/radio/8000/robot",
       "logo": "logos/ba-robot-hit-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-robot-hit-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -2525,7 +2525,7 @@
       "streamUrl": "https://stream1.srvnetplus.com:18157/stream",
       "logo": "logos/ba-rama.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-rama.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -2536,7 +2536,7 @@
       "streamUrl": "https://stream.master-dizajn.com/8030/stream",
       "logo": "logos/ba-onyx.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-onyx.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -2569,7 +2569,7 @@
       "streamUrl": "https://radio.dukahosting.com/8020/stream",
       "logo": "logos/ba-radio-osvit.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-osvit.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "Republika Srpska",
       "bitrate": 128
@@ -2580,7 +2580,7 @@
       "streamUrl": "https://r.name.ba:7115/stream",
       "logo": "logos/ba-radio-rujnica-zavidovici.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-rujnica-zavidovici.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -2591,7 +2591,7 @@
       "streamUrl": "http://176.9.113.180:8084/stream",
       "logo": "logos/ba-radio-merak.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-merak.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -2602,7 +2602,7 @@
       "streamUrl": "https://ssl.surfmusic.de/s.php?s=http://188.40.62.20:8004/stream?1707015516",
       "logo": "logos/ba-kalman-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-kalman-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 0
@@ -2624,7 +2624,7 @@
       "streamUrl": "https://patrisamato.com/listen/live/radio.mp3",
       "logo": "logos/ba-patrisamato-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-patrisamato-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "Federacija Bosne i Hercegovine",
       "bitrate": 0
@@ -2657,7 +2657,7 @@
       "streamUrl": "http://centova.dukahosting.com:2022/stream",
       "logo": "logos/ba-balkan-hip-hop-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-balkan-hip-hop-radio.png",
-      "category": "FOLK",
+      "category": "HIPHOP",
       "country": "BA",
       "city": "Republika Srpska",
       "bitrate": 128
@@ -2668,7 +2668,7 @@
       "streamUrl": "http://radio.pa-hosting.de:1040/",
       "logo": "logos/ba-radio-grude.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-grude.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 192
@@ -2690,7 +2690,7 @@
       "streamUrl": "https://s3.free-shoutcast.com/stream/18156",
       "logo": "logos/ba-radio-bugojno.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-bugojno.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -2723,7 +2723,7 @@
       "streamUrl": "http://s8.iqstreaming.com:8016/",
       "logo": "logos/ba-radio-apljina.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-apljina.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 96
@@ -2734,7 +2734,7 @@
       "streamUrl": "http://cast2.name.ba:9054/",
       "logo": "logos/ba-radio-d-ungla-doboj-2.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-d-ungla-doboj-2.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -2767,7 +2767,7 @@
       "streamUrl": "https://a8.asurahosting.com:8570/radio.mp3",
       "logo": "logos/al-windowradio-de.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-windowradio-de.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "AL",
       "city": "Shkodër",
       "bitrate": 640
@@ -2811,7 +2811,7 @@
       "streamUrl": "https://live.tiranajazzradio.com:8443/stream",
       "logo": "logos/al-tirana-jazz-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-tirana-jazz-radio.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "AL",
       "city": "AL",
       "bitrate": 128
@@ -2965,7 +2965,7 @@
       "streamUrl": "https://live.top-media.al/mmr",
       "logo": "logos/al-my-music-radio-tirana-97-3-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-my-music-radio-tirana-97-3-fm.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "AL",
       "city": "AL",
       "bitrate": 128
@@ -3009,7 +3009,7 @@
       "streamUrl": "https://play.primeradio.al/primegold",
       "logo": "logos/al-prime-gold.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-prime-gold.png",
-      "category": "ROCK",
+      "category": "OLDIES",
       "country": "AL",
       "city": "Tiranë",
       "bitrate": 256
@@ -3020,7 +3020,7 @@
       "streamUrl": "https://sophiecafferadio.live/sophie.mp3",
       "logo": "logos/al-sophie-caffe-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-sophie-caffe-radio.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "AL",
       "city": "AL",
       "bitrate": 0
@@ -3064,7 +3064,7 @@
       "streamUrl": "https://cp1.sednastream.com/proxy/radioshqip/stream",
       "logo": "logos/al-club-fm-shqip.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-club-fm-shqip.png",
-      "category": "FOLK",
+      "category": "DANCE",
       "country": "AL",
       "city": "Tiranë",
       "bitrate": 128
@@ -3086,7 +3086,7 @@
       "streamUrl": "https://live.topgold.al/topgold",
       "logo": "logos/al-top-gold-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-top-gold-radio.png",
-      "category": "OTHER",
+      "category": "OLDIES",
       "country": "AL",
       "city": "AL",
       "bitrate": 128
@@ -3174,7 +3174,7 @@
       "streamUrl": "https://s2.stationplaylist.com:9280/listen.aac",
       "logo": "logos/al-radio-logos.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-radio-logos.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "AL",
       "city": "AL",
       "bitrate": 64
@@ -3207,7 +3207,7 @@
       "streamUrl": "https://fire.doscast.com:8064/stream",
       "logo": "logos/al-radio-aksa.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-radio-aksa.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "AL",
       "city": "AL",
       "bitrate": 128
@@ -3273,7 +3273,7 @@
       "streamUrl": "https://dreamsiteradiocp2.com/proxy/rmalbania2?mp=%2Fstream.mp3%3Fver%3D118223",
       "logo": "logos/al-radio-maria.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-radio-maria.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "AL",
       "city": "AL",
       "bitrate": 64
@@ -3339,7 +3339,7 @@
       "streamUrl": "https://radio.ambiland.space/spatial.mp3?src=radio-browser",
       "logo": "logos/si-ambiland-spatial.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-ambiland-spatial.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -3350,7 +3350,7 @@
       "streamUrl": "https://radio.ambiland.space/live.mp3?src=radio-browser",
       "logo": "logos/si-ambiland.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-ambiland.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -3361,7 +3361,7 @@
       "streamUrl": "https://live.radio.si/BestFM",
       "logo": "logos/si-best-fm-ljubljana.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-best-fm-ljubljana.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 0
@@ -3372,7 +3372,7 @@
       "streamUrl": "https://stream.nextmedia.si/proxy/rocks_3?mp=/stream",
       "logo": "logos/si-rock-radio-classics-slo.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-rock-radio-classics-slo.png",
-      "category": "ROCK",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -3394,7 +3394,7 @@
       "streamUrl": "https://vmi1571066.contaboserver.net:8000/radio.mp3",
       "logo": "logos/si-infire.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-infire.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "Maribor",
       "bitrate": 192
@@ -3405,7 +3405,7 @@
       "streamUrl": "https://live.radio.si/ognjisce.mp3",
       "logo": "logos/si-radio-ognji-e.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-ognji-e.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "SI",
       "city": "SI",
       "bitrate": 192
@@ -3416,7 +3416,7 @@
       "streamUrl": "https://strm.radionula.com/channel2",
       "logo": "logos/si-radio-nula-organic.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-nula-organic.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 0
@@ -3438,7 +3438,7 @@
       "streamUrl": "https://mp3.rtvslo.si/prvi",
       "logo": "logos/si-radio-slovenija-1.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-slovenija-1.png",
-      "category": "POP",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 192
@@ -3449,7 +3449,7 @@
       "streamUrl": "https://mp3.rtvslo.si/mmr",
       "logo": "logos/si-radio-mmr.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-mmr.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 192
@@ -3460,7 +3460,7 @@
       "streamUrl": "https://mp3.rtvslo.si/ars",
       "logo": "logos/si-radio-ars.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-ars.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 192
@@ -3471,7 +3471,7 @@
       "streamUrl": "https://stream.nextmedia.si/proxy/rocks_3?mp=/rock?uid=rrweb",
       "logo": "logos/si-rock-radio-classics.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-rock-radio-classics.png",
-      "category": "ROCK",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -3515,7 +3515,7 @@
       "streamUrl": "https://stream.nextmedia.si/proxy/rocks_1?mp=/stream",
       "logo": "logos/si-rock-radio-best-ballads-slo.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-rock-radio-best-ballads-slo.png",
-      "category": "ROCK",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -3570,7 +3570,7 @@
       "streamUrl": "https://stream.nextmedia.si/proxy/frajer_1?mp=/frajer?uid=frjweb;",
       "logo": "logos/si-frajer-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-frajer-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -3592,7 +3592,7 @@
       "streamUrl": "https://kruljo.radiostudent.si:8001/hiq",
       "logo": "logos/si-radio-student.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-student.png",
-      "category": "POP",
+      "category": "NEWS",
       "country": "SI",
       "city": "SI",
       "bitrate": 256
@@ -3603,7 +3603,7 @@
       "streamUrl": "https://stream.nextmedia.si/proxy/rockr1_1?mp=/rock",
       "logo": "logos/si-rock-radio-slovenia.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-rock-radio-slovenia.png",
-      "category": "ROCK",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -3625,7 +3625,7 @@
       "streamUrl": "https://listen.radioking.com/radio/84823/stream/123070",
       "logo": "logos/si-radio-mir-slovenija.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-mir-slovenija.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -3636,7 +3636,7 @@
       "streamUrl": "https://jurepeterka.radioca.st/stream",
       "logo": "logos/si-zeleni-val.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-zeleni-val.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "Ljubljana",
       "bitrate": 320
@@ -3658,7 +3658,7 @@
       "streamUrl": "https://live.radio1.si/Radio80",
       "logo": "logos/si-radio1.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio1.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 320
@@ -3680,7 +3680,7 @@
       "streamUrl": "https://mp3.rtvslo.si/rmb",
       "logo": "logos/si-radio-maribor.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-maribor.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "SI",
       "city": "SI",
       "bitrate": 192
@@ -3702,7 +3702,7 @@
       "streamUrl": "https://stream.exit.si/live",
       "logo": "logos/si-radio-capris.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-capris.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 192
@@ -3724,7 +3724,7 @@
       "streamUrl": "https://radio.sonicpanel.ro/8142/stream",
       "logo": "logos/si-street-soul-music.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-street-soul-music.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -3746,7 +3746,7 @@
       "streamUrl": "https://live.radio.si/Maxi",
       "logo": "logos/si-toti-maxi.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-toti-maxi.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 0
@@ -3757,7 +3757,7 @@
       "streamUrl": "https://solid55.streamupsolutions.com/proxy/jtnpkssu/stream",
       "logo": "logos/si-radio-put-srece.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-put-srece.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -3779,7 +3779,7 @@
       "streamUrl": "https://stream.radiojar.com/a62vxp5uvueuv",
       "logo": "logos/si-radio-bre-ice-eu.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-bre-ice-eu.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 0
@@ -3790,7 +3790,7 @@
       "streamUrl": "https://altair.streamerr.co/stream/primorskival",
       "logo": "logos/si-primorski-val.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-primorski-val.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "Cerkno",
       "bitrate": 192
@@ -3812,7 +3812,7 @@
       "streamUrl": "https://live.radio.si/Fantasy",
       "logo": "logos/si-radio-fantasy.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-fantasy.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 0
@@ -3823,7 +3823,7 @@
       "streamUrl": "https://live.radio.si/Ptuj",
       "logo": "logos/si-radio-ptuj.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-ptuj.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -3834,7 +3834,7 @@
       "streamUrl": "https://jurepeterka.radioca.st/",
       "logo": "logos/si-radio-zeleni.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-zeleni.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 320
@@ -3845,7 +3845,7 @@
       "streamUrl": "https://stream.rgl.si/Celje",
       "logo": "logos/si-radio-celje.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-celje.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 0
@@ -3867,7 +3867,7 @@
       "streamUrl": "https://radio.jazzfm.mk/listen/jazzfm/live",
       "logo": "logos/mk-jazz-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-jazz-fm.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "MK",
       "city": "MK",
       "bitrate": 320
@@ -3955,7 +3955,7 @@
       "streamUrl": "https://radiostream.neotel.mk/stereolab",
       "logo": "logos/mk-stereolab-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-stereolab-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 320
@@ -3988,7 +3988,7 @@
       "streamUrl": "https://s3.free-shoutcast.com/stream/18032",
       "logo": "logos/mk-radio-rosa.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-radio-rosa.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 128
@@ -3999,7 +3999,7 @@
       "streamUrl": "https://radiostar.pro/stream/narodna.php",
       "logo": "logos/mk-star-radio-urban-folk-skopje-m.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-star-radio-urban-folk-skopje-m.png",
-      "category": "FOLK",
+      "category": "HIPHOP",
       "country": "MK",
       "city": "MK",
       "bitrate": 256
@@ -4021,7 +4021,7 @@
       "streamUrl": "https://eu10.fastcast4u.com/vinkradio",
       "logo": "logos/mk-vink-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-vink-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 320
@@ -4054,7 +4054,7 @@
       "streamUrl": "https://fms.off.net.mk:8000/antenna5.stream",
       "logo": "logos/mk-antenna-5.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-antenna-5.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 192
@@ -4065,7 +4065,7 @@
       "streamUrl": "https://fms.off.net.mk:8000/jon.stream",
       "logo": "logos/mk-jon-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-jon-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 256
@@ -4109,7 +4109,7 @@
       "streamUrl": "https://radiofortuna.ipradio.mk/;*.mp3",
       "logo": "logos/mk-radio-fortuna-96-8-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-radio-fortuna-96-8-fm.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 128
@@ -4131,7 +4131,7 @@
       "streamUrl": "https://s2.free-shoutcast.com/stream/18058",
       "logo": "logos/mk-time-fm-gevgelija.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-time-fm-gevgelija.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 128
@@ -4197,7 +4197,7 @@
       "streamUrl": "https://radiostream.neotel.mk/justmusicradio",
       "logo": "logos/mk-just-music-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-just-music-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 256
@@ -4230,7 +4230,7 @@
       "streamUrl": "http://radiostream.neotel.mk/kanal103",
       "logo": "logos/mk-103.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-103.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 256
@@ -4241,7 +4241,7 @@
       "streamUrl": "http://dreamsiteradiocp.com:8118/stream",
       "logo": "logos/mk-radio-maria-macedonia.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-radio-maria-macedonia.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "MK",
       "city": "MK",
       "bitrate": 32
@@ -4252,7 +4252,7 @@
       "streamUrl": "http://radiostream.neotel.mk/samomk",
       "logo": "logos/mk-samomk.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-samomk.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 256
@@ -4274,7 +4274,7 @@
       "streamUrl": "https://fms.off.net.mk:8000/mof.stream",
       "logo": "logos/mk-radio-mof.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-radio-mof.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 0
@@ -4285,7 +4285,7 @@
       "streamUrl": "https://radiovmro.radioca.st/;*.mp3",
       "logo": "logos/mk-radio-vmro-1.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-radio-vmro-1.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 128
@@ -4296,7 +4296,7 @@
       "streamUrl": "http://iandonov.radioca.st/;stream/1",
       "logo": "logos/mk-bum-kumanovo.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-bum-kumanovo.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 128
@@ -4307,7 +4307,7 @@
       "streamUrl": "https://radiocnd.mms.mk/proxy/offnet/stream",
       "logo": "logos/mk-radio-kanal-77-skopje-macedoni.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-radio-kanal-77-skopje-macedoni.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 128
@@ -4318,7 +4318,7 @@
       "streamUrl": "http://server.webnetradio.net:5490/stream?",
       "logo": "logos/mk-radio-bravo-smooth-jazz-mix-ra.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-radio-bravo-smooth-jazz-mix-ra.png",
-      "category": "OTHER",
+      "category": "DANCE",
       "country": "MK",
       "city": "MK",
       "bitrate": 128
@@ -4329,7 +4329,7 @@
       "streamUrl": "http://liferadio.ddns.net:8000/;",
       "logo": "logos/mk-life-radio-89-1-macedonia.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-life-radio-89-1-macedonia.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 192
@@ -4340,7 +4340,7 @@
       "streamUrl": "https://securestreams4.autopo.st:1668/stream",
       "logo": "logos/mk-urban-fm-90-8-skopje.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-urban-fm-90-8-skopje.png",
-      "category": "POP",
+      "category": "HIPHOP",
       "country": "MK",
       "city": "MK",
       "bitrate": 128
@@ -4351,7 +4351,7 @@
       "streamUrl": "https://worldradio.online/proxy/?q=http://liferadio.ddns.net:8000/stream&plugin_id=13399&site_id=14630760",
       "logo": "logos/mk-life-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-life-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 192
@@ -4384,7 +4384,7 @@
       "streamUrl": "https://visual.shoutca.st:8122/stream",
       "logo": "logos/mk-radiobar.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-radiobar.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "MK",
       "city": "MK",
       "bitrate": 320
@@ -4406,7 +4406,7 @@
       "streamUrl": "http://quasar.shoutca.st:8018/",
       "logo": "logos/xk-radio-kosova-e-lire.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/xk-radio-kosova-e-lire.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "XK",
       "city": "XK",
       "bitrate": 80
@@ -4417,7 +4417,7 @@
       "streamUrl": "http://radio.1dhe1.com:8090/stream",
       "logo": "logos/xk-radio-z-ri-i-shtimes.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/xk-radio-z-ri-i-shtimes.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "XK",
       "city": "XK",
       "bitrate": 48
@@ -4428,7 +4428,7 @@
       "streamUrl": "https://a8.asurahosting.com:6920/radio.mp3",
       "logo": "logos/xk-radyo-hisar.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/xk-radyo-hisar.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "XK",
       "city": "XK",
       "bitrate": 320
@@ -4439,7 +4439,7 @@
       "streamUrl": "http://82.114.72.2:8098/;stream.mp3",
       "logo": "logos/xk-rtk-radio-kosova-2.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/xk-rtk-radio-kosova-2.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "XK",
       "city": "XK",
       "bitrate": 128
@@ -4461,7 +4461,7 @@
       "streamUrl": "http://82.114.72.2:8098/",
       "logo": "logos/xk-radio-kosova-2.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/xk-radio-kosova-2.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "XK",
       "city": "XK",
       "bitrate": 128
@@ -4472,7 +4472,7 @@
       "streamUrl": "http://s4.radio.co/sd1d1904dc/listen",
       "logo": "logos/xk-klan-kosova-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/xk-klan-kosova-fm.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "XK",
       "city": "XK",
       "bitrate": 192
@@ -4483,7 +4483,7 @@
       "streamUrl": "http://82.114.72.2:8088/;.mp3",
       "logo": "logos/xk-rtk-radio-kosova-1.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/xk-rtk-radio-kosova-1.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "XK",
       "city": "XK",
       "bitrate": 128
@@ -4505,7 +4505,7 @@
       "streamUrl": "https://stream.glamradio.fm:8443/glamradio",
       "logo": "logos/xk-glam-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/xk-glam-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "XK",
       "city": "XK",
       "bitrate": 192
@@ -4516,7 +4516,7 @@
       "streamUrl": "http://82.114.72.2:8088/",
       "logo": "logos/xk-radio-kosova-1.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/xk-radio-kosova-1.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "XK",
       "city": "XK",
       "bitrate": 128
@@ -4527,7 +4527,7 @@
       "streamUrl": "https://cast2.my-control-panel.com/proxy/radiopl1/stream",
       "logo": "logos/xk-radio-plus.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/xk-radio-plus.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "XK",
       "city": "XK",
       "bitrate": 128
@@ -4538,7 +4538,7 @@
       "streamUrl": "http://cfm.albaservers.com:8010/",
       "logo": "logos/xk-92-1-capital-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/xk-92-1-capital-fm.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "XK",
       "city": "XK",
       "bitrate": 48
@@ -4560,7 +4560,7 @@
       "streamUrl": "https://radioservis.me/radio/8070/radiofatih?1702660538716",
       "logo": "logos/me-radio-fatih.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-radio-fatih.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4582,7 +4582,7 @@
       "streamUrl": "https://eu2.fastcast4u.com/proxy/mic0?mp=%2F1",
       "logo": "logos/me-drs.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-drs.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 96
@@ -4604,7 +4604,7 @@
       "streamUrl": "https://halo.streamerr.co/listen/cirilica/radio.mp3",
       "logo": "logos/me-radio-irilica.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-radio-irilica.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4637,7 +4637,7 @@
       "streamUrl": "https://radio.dukahosting.com/8008/stream",
       "logo": "logos/me-radio-tivat.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-radio-tivat.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4659,7 +4659,7 @@
       "streamUrl": "https://radio.elmag.me/el.mp3",
       "logo": "logos/me-el-radio-podgorica.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-el-radio-podgorica.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4714,7 +4714,7 @@
       "streamUrl": "https://radio.elmag.me/elmag.mp3",
       "logo": "logos/me-elmag-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-elmag-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4736,7 +4736,7 @@
       "streamUrl": "https://radio.elmag.me/love.mp3",
       "logo": "logos/me-radio-elmag-love.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-radio-elmag-love.png",
-      "category": "POP",
+      "category": "CHILL",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4791,7 +4791,7 @@
       "streamUrl": "https://streaming.tdiradio.com/radiololame.mp3",
       "logo": "logos/me-radio-lola.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-radio-lola.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4802,7 +4802,7 @@
       "streamUrl": "https://r.name.ba:7324/",
       "logo": "logos/me-bum-radio-podgorica.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-bum-radio-podgorica.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4813,7 +4813,7 @@
       "streamUrl": "https://stream.iradio.pro/proxy/radioberane?mp=/stream;",
       "logo": "logos/me-radio-berane.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-radio-berane.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4824,7 +4824,7 @@
       "streamUrl": "http://136.243.134.202:8122/stream",
       "logo": "logos/me-radio-bijelo-polje.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-radio-bijelo-polje.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4835,7 +4835,7 @@
       "streamUrl": "https://radio.elmag.me/cafe.mp3",
       "logo": "logos/me-radio-elmag-caffe.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-radio-elmag-caffe.png",
-      "category": "ROCK",
+      "category": "CHILL",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4846,7 +4846,7 @@
       "streamUrl": "https://r.name.ba:7316/",
       "logo": "logos/me-radio-renome.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-radio-renome.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4868,7 +4868,7 @@
       "streamUrl": "http://radioservis.me:8050/radioskadar",
       "logo": "logos/me-skadar.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-skadar.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 320
@@ -4901,7 +4901,7 @@
       "streamUrl": "http://s2.voscast.com:10354/",
       "logo": "logos/me-radio-herceg-novi.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-radio-herceg-novi.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "Herceg-Novi",
       "bitrate": 32
@@ -4912,7 +4912,7 @@
       "streamUrl": "http://5.189.179.77:8000/stream",
       "logo": "logos/me-reggaeneracija-montenegro.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-reggaeneracija-montenegro.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 320
@@ -4945,7 +4945,7 @@
       "streamUrl": "https://stream.playradio.me:8443/play-me.mp3",
       "logo": "logos/me-play-radio-montenegro.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-play-radio-montenegro.png",
-      "category": "ROCK",
+      "category": "DANCE",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4967,7 +4967,7 @@
       "streamUrl": "https://stream.playradio.me:8443/balkan.mp3",
       "logo": "logos/me-play-radio-mne-balkan.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-play-radio-mne-balkan.png",
-      "category": "FOLK",
+      "category": "DANCE",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4978,7 +4978,7 @@
       "streamUrl": "https://stream.playradio.me:8443/urban.mp3",
       "logo": "logos/me-play-radio-mne-urban.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-play-radio-mne-urban.png",
-      "category": "DANCE",
+      "category": "HIPHOP",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -4989,7 +4989,7 @@
       "streamUrl": "https://stream.playradio.me:8443/party.mp3",
       "logo": "logos/me-play-radio-mne-party.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-play-radio-mne-party.png",
-      "category": "ROCK",
+      "category": "DANCE",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -5022,7 +5022,7 @@
       "streamUrl": "https://stream.playradio.me:8443/rock.mp3",
       "logo": "logos/me-play-radio-mne-rock.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-play-radio-mne-rock.png",
-      "category": "ROCK",
+      "category": "DANCE",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -5044,7 +5044,7 @@
       "streamUrl": "https://radio.elmag.me/arena.mp3",
       "logo": "logos/me-arena-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-arena-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 128
@@ -5121,7 +5121,7 @@
       "streamUrl": "https://air.broadcastinggroup.ro:5443/MegaHit",
       "logo": "logos/ro-megahit.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-megahit.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "RO",
       "bitrate": 128
@@ -5165,7 +5165,7 @@
       "streamUrl": "https://dc.digi.live.kissfm.ro/magiclove",
       "logo": "logos/ro-magic-fm-love.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-magic-fm-love.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "RO",
       "city": "RO",
       "bitrate": 128
@@ -5176,7 +5176,7 @@
       "streamUrl": "https://s11.ssl-stream.com:8807/stream",
       "logo": "logos/ro-90s-3nergy.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-90s-3nergy.png",
-      "category": "ROCK",
+      "category": "OLDIES",
       "country": "RO",
       "city": "RO",
       "bitrate": 192
@@ -5209,7 +5209,7 @@
       "streamUrl": "https://live.oneviberadio.eu:8012/stream",
       "logo": "logos/ro-one-vibe-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-one-vibe-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "RO",
       "bitrate": 320
@@ -5275,7 +5275,7 @@
       "streamUrl": "https://sonicssl.namehost.ro/8008/stream",
       "logo": "logos/ro-radio-chat-romania.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-chat-romania.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "RO",
       "bitrate": 128
@@ -5330,7 +5330,7 @@
       "streamUrl": "https://dc.digi.live.kissfm.ro/magic-jazz",
       "logo": "logos/ro-magic-fm-jazz.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-magic-fm-jazz.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "RO",
       "city": "RO",
       "bitrate": 128
@@ -5341,7 +5341,7 @@
       "streamUrl": "https://astreaming.edi.ro:8443/EuropaFM_aac",
       "logo": "logos/ro-europa-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-europa-fm.png",
-      "category": "POP",
+      "category": "NEWS",
       "country": "RO",
       "city": "RO",
       "bitrate": 64
@@ -5352,7 +5352,7 @@
       "streamUrl": "https://edge126.rcs-rds.ro/digifm/digi24fm.mp3",
       "logo": "logos/ro-digi-24-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-digi-24-fm.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "RO",
       "bitrate": 0
@@ -5374,7 +5374,7 @@
       "streamUrl": "https://discolive.radionoise.ro:9020/stream",
       "logo": "logos/ro-radio-noise-disco.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-noise-disco.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "București",
       "bitrate": 128
@@ -5396,7 +5396,7 @@
       "streamUrl": "https://2010slive.radionoise.ro:9124/stream",
       "logo": "logos/ro-radio-noise-2010s.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-noise-2010s.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "București",
       "bitrate": 128
@@ -5418,7 +5418,7 @@
       "streamUrl": "https://latinolive.radionoise.ro:9104/stream",
       "logo": "logos/ro-radio-noise-latino.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-noise-latino.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "București",
       "bitrate": 128
@@ -5484,7 +5484,7 @@
       "streamUrl": "https://undergroundlive.radionoise.ro:9114/stream",
       "logo": "logos/ro-radio-noise-underground.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-noise-underground.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "București",
       "bitrate": 128
@@ -5495,7 +5495,7 @@
       "streamUrl": "https://sonicpanel.streaming10.net:10974/",
       "logo": "logos/ro-mega-hit-romania.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-mega-hit-romania.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "RO",
       "bitrate": 72
@@ -5506,7 +5506,7 @@
       "streamUrl": "https://ssl.omegahost.ro:10958/;",
       "logo": "logos/ro-sonic-rom-nia.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-sonic-rom-nia.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "RO",
       "bitrate": 128
@@ -5517,7 +5517,7 @@
       "streamUrl": "https://www.ortodoxradio.ro:8000/stream48",
       "logo": "logos/ro-manastirea-putna.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-manastirea-putna.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "RO",
       "bitrate": 64
@@ -5528,7 +5528,7 @@
       "streamUrl": "https://live.magicfm.ro/magicfm.aacp",
       "logo": "logos/ro-magic-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-magic-fm.png",
-      "category": "KIDS",
+      "category": "OLDIES",
       "country": "RO",
       "city": "RO",
       "bitrate": 80
@@ -5616,7 +5616,7 @@
       "streamUrl": "https://stream.zeno.fm/b6q4dy0h6ehvv",
       "logo": "logos/ro-bluefm-romania.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-bluefm-romania.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "RO",
       "bitrate": 320
@@ -5627,7 +5627,7 @@
       "streamUrl": "https://asculta.radioexcentric.com/8060/stream",
       "logo": "logos/ro-radio-excentric-romania.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-excentric-romania.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RO",
       "city": "RO",
       "bitrate": 320
@@ -5671,7 +5671,7 @@
       "streamUrl": "https://naxidigital-love128ssl.streaming.rs:8102/;",
       "logo": "logos/rs-naxi-love-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-naxi-love-radio.png",
-      "category": "POP",
+      "category": "CHILL",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -5682,7 +5682,7 @@
       "streamUrl": "https://radio.mugadavanje.rs/listen/mugadavanje/mugadavanje",
       "logo": "logos/rs-mugadavanje.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-mugadavanje.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "RS",
       "bitrate": 192
@@ -5693,7 +5693,7 @@
       "streamUrl": "https://stream.iradio.pro/proxy/radiofruskagora?mp=/stream",
       "logo": "logos/rs-radio-fruska-gora.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-fruska-gora.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -5704,7 +5704,7 @@
       "streamUrl": "https://radio.mugadavanje.rs/listen/dharmar_goa/dharmar",
       "logo": "logos/rs-dharmar-goa.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-dharmar-goa.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "RS",
       "bitrate": 192
@@ -5737,7 +5737,7 @@
       "streamUrl": "https://radio.dukahosting.com:7001/",
       "logo": "logos/rs-radio-futog.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-futog.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -5759,7 +5759,7 @@
       "streamUrl": "https://radiotri-128.streaming.rs:9302/;stream.mp3",
       "logo": "logos/rs-radio-tri.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-tri.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -5825,7 +5825,7 @@
       "streamUrl": "https://streaming.shoutcast.com/radioistocnik-",
       "logo": "logos/rs-radio-istocnik.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-istocnik.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "RS",
       "city": "Kolubarski okrug",
       "bitrate": 0
@@ -5891,7 +5891,7 @@
       "streamUrl": "https://naxidigital-jazz128ssl.streaming.rs:8172/;stream.nsv",
       "logo": "logos/rs-naxi-jazz-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-naxi-jazz-radio.png",
-      "category": "POP",
+      "category": "CHILL",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -5935,7 +5935,7 @@
       "streamUrl": "https://srv.mediastriming.com/8444/stream",
       "logo": "logos/rs-radio-patrola-021.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-patrola-021.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -5946,7 +5946,7 @@
       "streamUrl": "https://s9.yesstreaming.net:7080/",
       "logo": "logos/rs-radio-grand.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-grand.png",
-      "category": "OTHER",
+      "category": "FOLK",
       "country": "RS",
       "city": "RS",
       "bitrate": 192
@@ -5979,7 +5979,7 @@
       "streamUrl": "https://streaming.karolina.rs/karolina.mp3",
       "logo": "logos/rs-radio-karolina.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-karolina.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "RS",
       "bitrate": 0
@@ -6001,7 +6001,7 @@
       "streamUrl": "https://prvionairuzice-masterasfm.radioca.st/stream",
       "logo": "logos/rs-prvi-radio-u-ice.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-prvi-radio-u-ice.png",
-      "category": "ROCK",
+      "category": "NEWS",
       "country": "RS",
       "city": "Zlatiborski okrug",
       "bitrate": 128
@@ -6034,7 +6034,7 @@
       "streamUrl": "https://stream.it4radio.com/listen/spa105/radio.mp3",
       "logo": "logos/rs-spa-105.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-spa-105.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "RS",
       "city": "Vojvodina",
       "bitrate": 192
@@ -6045,7 +6045,7 @@
       "streamUrl": "https://stream.zeno.fm/abn3hm6w768uv",
       "logo": "logos/rs-kiss-fm-ex-yu.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-kiss-fm-ex-yu.png",
-      "category": "ROCK",
+      "category": "DANCE",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -6067,7 +6067,7 @@
       "streamUrl": "https://zeleniradio.zelenidogovor.org/listen/zeleni_radio/radio.mp3",
       "logo": "logos/rs-zeleni-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-zeleni-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "RS",
       "bitrate": 0
@@ -6111,7 +6111,7 @@
       "streamUrl": "https://bumbum.nlnet.rs:8443/bumbum?download=false",
       "logo": "logos/rs-bum-bum-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-bum-bum-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "Beograd",
       "bitrate": 48
@@ -6122,7 +6122,7 @@
       "streamUrl": "https://prvionairsubotica-masterasfm.radioca.st/stream",
       "logo": "logos/rs-prvi-radio-subotica.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-prvi-radio-subotica.png",
-      "category": "ROCK",
+      "category": "NEWS",
       "country": "RS",
       "city": "Severnobački okrug",
       "bitrate": 128
@@ -6133,7 +6133,7 @@
       "streamUrl": "https://streaming.tdiradio.com/radiojat.mp3",
       "logo": "logos/rs-radio-jat.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-jat.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "RS",
       "bitrate": 0
@@ -6155,7 +6155,7 @@
       "streamUrl": "https://naxidigital-gold128ssl.streaming.rs:8062/;stream.nsv",
       "logo": "logos/rs-naxi-gold-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-naxi-gold-radio.png",
-      "category": "POP",
+      "category": "OLDIES",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -6166,7 +6166,7 @@
       "streamUrl": "https://radio.nisville.com/listen/live/live",
       "logo": "logos/rs-nisville-online-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-nisville-online-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "RS",
       "city": "RS",
       "bitrate": 128
@@ -6221,7 +6221,7 @@
       "streamUrl": "https://mht.hopto.org:8444/stream/1",
       "logo": "logos/bg-mht-radio-petrich.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-mht-radio-petrich.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 256
@@ -6254,7 +6254,7 @@
       "streamUrl": "https://play.radiomaxxfm.com/deluxe-high",
       "logo": "logos/bg-deluxe-radio-bulgaria-hq.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-deluxe-radio-bulgaria-hq.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "Sofia (stolitsa)",
       "bitrate": 192
@@ -6287,7 +6287,7 @@
       "streamUrl": "https://eu1.reliastream.com/proxy/love80?mp=/MLR90S",
       "logo": "logos/bg-metro-love-90s-plus.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-metro-love-90s-plus.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "BG",
       "city": "BG",
       "bitrate": 128
@@ -6309,7 +6309,7 @@
       "streamUrl": "https://radio.rn-tv.com:8000/stream/1/",
       "logo": "logos/bg-radio-maia.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-maia.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "Burgas",
       "bitrate": 320
@@ -6320,7 +6320,7 @@
       "streamUrl": "https://eu1.reliastream.com/proxy/service?mp=/service",
       "logo": "logos/bg-metro-love-hits.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-metro-love-hits.png",
-      "category": "POP",
+      "category": "CHILL",
       "country": "BG",
       "city": "BG",
       "bitrate": 128
@@ -6353,7 +6353,7 @@
       "streamUrl": "https://s10.webradio-hosting.com/proxy/fredradiobg/stream",
       "logo": "logos/bg-fred-film-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-fred-film-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 128
@@ -6375,7 +6375,7 @@
       "streamUrl": "https://stream.artberry.eu/public/stream8434/index.m3u8",
       "logo": "logos/bg-art-berry-music.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-art-berry-music.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 0
@@ -6408,7 +6408,7 @@
       "streamUrl": "https://radio.jump.bg:7181/live",
       "logo": "logos/bg-braille-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-braille-fm.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 192
@@ -6485,7 +6485,7 @@
       "streamUrl": "https://c30.radioboss.fm:8758/autodj",
       "logo": "logos/bg-easy-radio-flac.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-easy-radio-flac.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 1536
@@ -6551,7 +6551,7 @@
       "streamUrl": "https://radio.vidinlan.com/mp3",
       "logo": "logos/bg-radio-lagoshevtsi.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-lagoshevtsi.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "Vidin",
       "bitrate": 0
@@ -6584,7 +6584,7 @@
       "streamUrl": "https://play.global.audio/bgradio128",
       "logo": "logos/bg-radio-bgradio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-bgradio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 128
@@ -6617,7 +6617,7 @@
       "streamUrl": "https://streams.badrockradio.net/classic-rock?station=badrock-classic-rock",
       "logo": "logos/bg-badrock-classic-rock.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-badrock-classic-rock.png",
-      "category": "ROCK",
+      "category": "CHILL",
       "country": "BG",
       "city": "BG",
       "bitrate": 320
@@ -6639,7 +6639,7 @@
       "streamUrl": "https://listen.radioking.com/radio/490082/stream/546899",
       "logo": "logos/bg-radio-contact.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-contact.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 128
@@ -6683,7 +6683,7 @@
       "streamUrl": "https://cdn.bweb.bg/radio/classic-fm.mp3",
       "logo": "logos/bg-classic-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-classic-fm.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "BG",
       "city": "BG",
       "bitrate": 0
@@ -6694,7 +6694,7 @@
       "streamUrl": "https://play.global.audio/testbhi.aac",
       "logo": "logos/bg-3177000c.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-3177000c.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BG",
       "city": "BG",
       "bitrate": 96
@@ -6727,7 +6727,7 @@
       "streamUrl": "https://cdn.bweb.bg/radio/jazz-fm.mp3",
       "logo": "logos/bg-jazz-fm-sofia.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-jazz-fm-sofia.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "BG",
       "city": "BG",
       "bitrate": 0
@@ -6749,7 +6749,7 @@
       "streamUrl": "https://cast6.asurahosting.com/proxy/iliyan12/stream.mp3",
       "logo": "logos/bg-radio-party-mix.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-party-mix.png",
-      "category": "FOLK",
+      "category": "DANCE",
       "country": "BG",
       "city": "Sofia (stolitsa)",
       "bitrate": 128
@@ -6760,7 +6760,7 @@
       "streamUrl": "https://radio-stream.cmc.com.hr:9011/live",
       "logo": "logos/hr-cmc-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-cmc-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 0
@@ -6782,7 +6782,7 @@
       "streamUrl": "https://c8.hostingcentar.com/streams/radiokorzo/",
       "logo": "logos/hr-radio-korzo.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-korzo.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 256
@@ -6815,7 +6815,7 @@
       "streamUrl": "https://stream.yammat.fm/listen/soul_sayer/radio.mp3",
       "logo": "logos/hr-yammat-fm-soul-sayer.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-yammat-fm-soul-sayer.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "HR",
       "city": "Grad Zagreb",
       "bitrate": 192
@@ -6826,7 +6826,7 @@
       "streamUrl": "https://stream.yammat.fm/listen/romantic_rebels__pop_waves/radio.mp3",
       "logo": "logos/hr-yammat-fm-romantic-rebels-pop.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-yammat-fm-romantic-rebels-pop.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "HR",
       "city": "Grad Zagreb",
       "bitrate": 192
@@ -6903,7 +6903,7 @@
       "streamUrl": "https://stream.yammat.fm/listen/street_spitta/radio.mp3",
       "logo": "logos/hr-yammat-fm-street-spitta.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-yammat-fm-street-spitta.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "Grad Zagreb",
       "bitrate": 320
@@ -6969,7 +6969,7 @@
       "streamUrl": "https://audio.social3.hr/listen/antena_love/radio.mp3",
       "logo": "logos/hr-antena-love.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-antena-love.png",
-      "category": "POP",
+      "category": "CHILL",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -7013,7 +7013,7 @@
       "streamUrl": "https://streams.radio.co/s1b59a32d7/listen",
       "logo": "logos/hr-radio-ka-tela.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-ka-tela.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -7024,7 +7024,7 @@
       "streamUrl": "https://stream.yammat.fm/radio/8000/yammat.mp3",
       "logo": "logos/hr-yammat-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-yammat-fm.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 320
@@ -7035,7 +7035,7 @@
       "streamUrl": "https://audio.social3.hr/listen/happy_fest/stream?9763",
       "logo": "logos/hr-happy-fest.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-happy-fest.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -7079,7 +7079,7 @@
       "streamUrl": "https://s8.iqstreaming.com:2020/stream/rvg",
       "logo": "logos/hr-radio-velika-gorica.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-velika-gorica.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "Zagrebačka županija",
       "bitrate": 192
@@ -7090,7 +7090,7 @@
       "streamUrl": "https://ec2s.crolive.com.hr:2535/stream",
       "logo": "logos/hr-alfa-bbr.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-alfa-bbr.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -7101,7 +7101,7 @@
       "streamUrl": "https://ec2s.crolive.com.hr:2415/stream",
       "logo": "logos/hr-radio-drni-89-0-mhz.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-drni-89-0-mhz.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "Šibensko-kninska županija",
       "bitrate": 256
@@ -7134,7 +7134,7 @@
       "streamUrl": "https://ec2s.crolive.com.hr/RadioKoprivnica?t=1793293979587",
       "logo": "logos/hr-radio-koprivnica.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-koprivnica.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -7145,7 +7145,7 @@
       "streamUrl": "https://ec2s.crolive.com.hr:2265/stream",
       "logo": "logos/hr-radio-vallis-aurea.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-vallis-aurea.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -7167,7 +7167,7 @@
       "streamUrl": "https://dreamsiteradiocp2.com/proxy/rmcroatia?mp=/stream",
       "logo": "logos/hr-radio-marija-hrvatska.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-marija-hrvatska.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 96
@@ -7178,7 +7178,7 @@
       "streamUrl": "https://mcp1.mydataknox.com:8020/live.mp3",
       "logo": "logos/hr-radio-daruvar.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-daruvar.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 256
@@ -7200,7 +7200,7 @@
       "streamUrl": "https://shoutcast.pondi.hr:9000/;stream/1",
       "logo": "logos/hr-radio-dalmacija.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-dalmacija.png",
-      "category": "OTHER",
+      "category": "FOLK",
       "country": "HR",
       "city": "Splitsko-dalmatinska županija",
       "bitrate": 72
@@ -7244,7 +7244,7 @@
       "streamUrl": "https://s8.iqstreaming.com:8014/stream",
       "logo": "logos/hr-radio-otok-krk.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-otok-krk.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 128
@@ -7255,7 +7255,7 @@
       "streamUrl": "https://radio.dvb.digital/listen/dvb.digital/hq.mp3",
       "logo": "logos/hr-dvb-digital.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-dvb-digital.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "HR",
       "bitrate": 320
@@ -7266,7 +7266,7 @@
       "streamUrl": "https://audio.social3.hr/listen/top_exyu/stream?8298",
       "logo": "logos/hr-top-radio-yugo.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-top-radio-yugo.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "HR",
       "city": "Grad Zagreb",
       "bitrate": 128
@@ -7332,7 +7332,7 @@
       "streamUrl": "http://dreamsiteradiocp.com:8034/",
       "logo": "logos/ba-radio-marija.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-marija.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 64
@@ -7354,7 +7354,7 @@
       "streamUrl": "http://5.189.168.133:8020/stream/2/;",
       "logo": "logos/ba-radio-zenit-caffe.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-zenit-caffe.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7365,7 +7365,7 @@
       "streamUrl": "http://cast2.name.ba:8085/stream",
       "logo": "logos/ba-radio-da-extra.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-da-extra.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "Republika Srpska",
       "bitrate": 128
@@ -7409,7 +7409,7 @@
       "streamUrl": "http://dreamsiteradiocp.com:8034/stream",
       "logo": "logos/ba-radio-maria-bosnia.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-maria-bosnia.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "BA",
       "city": "BA",
       "bitrate": 64
@@ -7431,7 +7431,7 @@
       "streamUrl": "https://s8.iqstreaming.com:8044/stream",
       "logo": "logos/ba-radio-ljubu-ki.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-ljubu-ki.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 96
@@ -7464,7 +7464,7 @@
       "streamUrl": "http://cast2.name.ba:8006/",
       "logo": "logos/ba-radio-d-ungla-doboj-3.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-d-ungla-doboj-3.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7475,7 +7475,7 @@
       "streamUrl": "http://5.9.13.39:8075/stream",
       "logo": "logos/ba-radio-biha-caffe.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-biha-caffe.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7519,7 +7519,7 @@
       "streamUrl": "https://r.name.ba:7115/stream.mp3",
       "logo": "logos/ba-rujnica.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-rujnica.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7530,7 +7530,7 @@
       "streamUrl": "http://rvk2021.radioca.st:8206/stream",
       "logo": "logos/ba-rvk.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-rvk.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 192
@@ -7541,7 +7541,7 @@
       "streamUrl": "http://big3.bigportal.ba:8100/big3?1548653014620",
       "logo": "logos/ba-big-3.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-big-3.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "Republika Srpska",
       "bitrate": 36
@@ -7574,7 +7574,7 @@
       "streamUrl": "https://stream-47.zeno.fm/7wbvyq20qg0uv",
       "logo": "logos/ba-radio-dee.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-dee.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 192
@@ -7585,7 +7585,7 @@
       "streamUrl": "https://stream.zeno.fm/f39fzp6gc18uv",
       "logo": "logos/ba-radio-epa.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-epa.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7596,7 +7596,7 @@
       "streamUrl": "http://www.team-data.ba:8030/stream/",
       "logo": "logos/ba-radio-m.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-m.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7607,7 +7607,7 @@
       "streamUrl": "http://big2.bigportal.ba:8100/big2",
       "logo": "logos/ba-big.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-big.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 36
@@ -7618,7 +7618,7 @@
       "streamUrl": "http://hydra.shoutca.st:8249/stream/",
       "logo": "logos/ba-bihac.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-bihac.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7629,7 +7629,7 @@
       "streamUrl": "https://big2.bigportal.ba:8080/big2",
       "logo": "logos/ba-big-radio-2-banja-luka.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-big-radio-2-banja-luka.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "Republika Srpska",
       "bitrate": 36
@@ -7651,7 +7651,7 @@
       "streamUrl": "http://eu3.fastcast4u.com:5762/stream",
       "logo": "logos/ba-islamski-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-islamski-radio.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "BA",
       "city": "BA",
       "bitrate": 96
@@ -7662,7 +7662,7 @@
       "streamUrl": "http://178.33.135.244:21648/stream",
       "logo": "logos/ba-mega-mix.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-mega-mix.png",
-      "category": "OTHER",
+      "category": "DANCE",
       "country": "BA",
       "city": "BA",
       "bitrate": 64
@@ -7684,7 +7684,7 @@
       "streamUrl": "http://dreamsiteradiocp2.com:8076/",
       "logo": "logos/ba-radio-maria.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-maria.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "BA",
       "city": "BA",
       "bitrate": 64
@@ -7695,7 +7695,7 @@
       "streamUrl": "https://stream-152.zeno.fm/4qe0awx37wquv?zs=LaZXevHRRP2c8j2V0O-NOA",
       "logo": "logos/ba-radioaktivan.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radioaktivan.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7706,7 +7706,7 @@
       "streamUrl": "http://stream1.srvnetplus.com:8051/stream.nsv",
       "logo": "logos/ba-kraji-ki-radio-kne-polje.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-kraji-ki-radio-kne-polje.png",
-      "category": "OTHER",
+      "category": "FOLK",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7717,7 +7717,7 @@
       "streamUrl": "https://ec2s.crolive.com.hr:1515/stream",
       "logo": "logos/ba-radio-busova-a-101-9-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-busova-a-101-9-fm.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7728,7 +7728,7 @@
       "streamUrl": "http://radiobihaclive.radioca.st:8249/stream",
       "logo": "logos/ba-radio-biha.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-biha.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7739,7 +7739,7 @@
       "streamUrl": "http://188.40.62.20:8034/stream",
       "logo": "logos/ba-rtv-doboj.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-rtv-doboj.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7750,7 +7750,7 @@
       "streamUrl": "http://158.69.119.6:8085/&type=mp3",
       "logo": "logos/ba-das-extra-radio-bijeljina.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-das-extra-radio-bijeljina.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7761,7 +7761,7 @@
       "streamUrl": "http://ip.bijeljina.rs:9996/stream",
       "logo": "logos/ba-055.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-055.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7805,7 +7805,7 @@
       "streamUrl": "http://mirm.live/mir.mp3",
       "logo": "logos/ba-radiopostaja-mir-me-ugorje.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radiopostaja-mir-me-ugorje.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "BA",
       "city": "Federacija Bosne i Hercegovine",
       "bitrate": 192
@@ -7816,7 +7816,7 @@
       "streamUrl": "http://opportunity.shoutca.st:8038/",
       "logo": "logos/ba-radio-veseli-bosanac.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-veseli-bosanac.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7827,7 +7827,7 @@
       "streamUrl": "https://stream-179.zeno.fm/3xufu087fc9uv",
       "logo": "logos/ba-ritmo.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-ritmo.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -7860,7 +7860,7 @@
       "streamUrl": "https://listen.radioking.com/radio/261226/stream/306193",
       "logo": "logos/al-casino.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-casino.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "AL",
       "city": "AL",
       "bitrate": 128
@@ -7893,7 +7893,7 @@
       "streamUrl": "https://streams.radiomast.io/346318d3-5312-4a69-8f80-64d75640fd35",
       "logo": "logos/al-chill-albania.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-chill-albania.png",
-      "category": "NEWS",
+      "category": "CHILL",
       "country": "AL",
       "city": "Shkodër",
       "bitrate": 128
@@ -7904,7 +7904,7 @@
       "streamUrl": "https://cp1.sednastream.com/proxy/radioone94?mp=/stream",
       "logo": "logos/al-radio-one-tirana-95-2-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-radio-one-tirana-95-2-fm.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "AL",
       "city": "AL",
       "bitrate": 128
@@ -7937,7 +7937,7 @@
       "streamUrl": "https://radio.albania360.net/listen/albania_360_radio/radio.mp3",
       "logo": "logos/al-albania-360-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-albania-360-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "AL",
       "city": "AL",
       "bitrate": 192
@@ -7948,7 +7948,7 @@
       "streamUrl": "https://eu8.fastcast4u.com/proxy/chillradio?mp=/1",
       "logo": "logos/al-chill-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-chill-radio.png",
-      "category": "DANCE",
+      "category": "CHILL",
       "country": "AL",
       "city": "Tiranë",
       "bitrate": 96
@@ -7981,7 +7981,7 @@
       "streamUrl": "http://dreamsiteradiocp2.com:8028/stream",
       "logo": "logos/al-radio-maria-albania.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-radio-maria-albania.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "AL",
       "city": "AL",
       "bitrate": 64
@@ -8047,7 +8047,7 @@
       "streamUrl": "https://stream.radiocast.cc/listen/radio_cerma/radio.mp3",
       "logo": "logos/al-radio-qyteza-cerme-sektor.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-radio-qyteza-cerme-sektor.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "AL",
       "city": "AL",
       "bitrate": 128
@@ -8069,7 +8069,7 @@
       "streamUrl": "https://stream.zeno.fm/y6uk7h9uhkhvv",
       "logo": "logos/al-best-lounge-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-best-lounge-radio.png",
-      "category": "DANCE",
+      "category": "CHILL",
       "country": "AL",
       "city": "Tiranë",
       "bitrate": 128
@@ -8080,7 +8080,7 @@
       "streamUrl": "https://stream.zeno.fm/ubzj8twgccstv",
       "logo": "logos/al-radio-thesaret.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-radio-thesaret.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "AL",
       "city": "Tiranë",
       "bitrate": 128
@@ -8157,7 +8157,7 @@
       "streamUrl": "https://broadcast.shoutcheap.com/proxy/alban/stream",
       "logo": "logos/al-alfa-omega-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-alfa-omega-radio.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "AL",
       "city": "Tiranë",
       "bitrate": 192
@@ -8190,7 +8190,7 @@
       "streamUrl": "https://stream.zeno.fm/7vdpuvp57zhvv",
       "logo": "logos/al-arnisa-radio-hd.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-arnisa-radio-hd.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "AL",
       "city": "AL",
       "bitrate": 128
@@ -8212,7 +8212,7 @@
       "streamUrl": "http://79.106.48.2:8000/radiotirana2",
       "logo": "logos/al-radio-tirana-2.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-radio-tirana-2.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "AL",
       "city": "AL",
       "bitrate": 170
@@ -8223,7 +8223,7 @@
       "streamUrl": "http://46.183.121.48:8000/mcn",
       "logo": "logos/al-mcn-radio-tirana-103-1-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-mcn-radio-tirana-103-1-fm.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "AL",
       "city": "AL",
       "bitrate": 320
@@ -8234,7 +8234,7 @@
       "streamUrl": "https://stream.zeno.fm/5mhd9qdksg8uv",
       "logo": "logos/al-mango-hd-radio-albania.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-mango-hd-radio-albania.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "AL",
       "city": "AL",
       "bitrate": 128
@@ -8245,7 +8245,7 @@
       "streamUrl": "https://sonicpanel.totalstreaming.net:8016/stream",
       "logo": "logos/al-radio-tradita.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-radio-tradita.png",
-      "category": "OTHER",
+      "category": "FOLK",
       "country": "AL",
       "city": "AL",
       "bitrate": 128
@@ -8278,7 +8278,7 @@
       "streamUrl": "https://streaming.radio.co/sd71de59b3/listen",
       "logo": "logos/al-phish-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-phish-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "AL",
       "city": "AL",
       "bitrate": 192
@@ -8289,7 +8289,7 @@
       "streamUrl": "http://79.106.48.2:8000/radiotiranaklasik1",
       "logo": "logos/al-radio-tirana-klasik.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-radio-tirana-klasik.png",
-      "category": "NEWS",
+      "category": "CHILL",
       "country": "AL",
       "city": "Tiranë",
       "bitrate": 128
@@ -8300,7 +8300,7 @@
       "streamUrl": "http://79.106.48.2:8000/radiotirana1",
       "logo": "logos/al-radio-tirana-1.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-radio-tirana-1.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "AL",
       "city": "Tiranë",
       "bitrate": 170
@@ -8366,7 +8366,7 @@
       "streamUrl": "http://79.106.48.2:8000/radiotiranajazz",
       "logo": "logos/al-radio-tirana-jazz.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-radio-tirana-jazz.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "AL",
       "city": "Tiranë",
       "bitrate": 96
@@ -8399,7 +8399,7 @@
       "streamUrl": "https://radio.gisslive.com:8254/stream",
       "logo": "logos/al-ipda-ca-ete.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-ipda-ca-ete.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "AL",
       "city": "AL",
       "bitrate": 48
@@ -8421,7 +8421,7 @@
       "streamUrl": "https://solid33.streamupsolutions.com/proxy/vtmpasiq?mp=/stream",
       "logo": "logos/si-univox.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-univox.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 320
@@ -8465,7 +8465,7 @@
       "streamUrl": "https://listen.radioking.com/radio/284119/stream/330022",
       "logo": "logos/si-radio-klopotec.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-klopotec.png",
-      "category": "OTHER",
+      "category": "FOLK",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -8476,7 +8476,7 @@
       "streamUrl": "https://strm.radionula.com/lounge",
       "logo": "logos/si-radio-nula-beatz.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-nula-beatz.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 0
@@ -8498,7 +8498,7 @@
       "streamUrl": "http://mp3.rtvslo.si/rsi",
       "logo": "logos/si-radio-si-radio-slovenija-inter.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-si-radio-slovenija-inter.png",
-      "category": "NEWS",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 192
@@ -8520,7 +8520,7 @@
       "streamUrl": "http://mp3.rtvslo.si/rakp",
       "logo": "logos/si-radio-koper.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-koper.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "SI",
       "city": "SI",
       "bitrate": 192
@@ -8531,7 +8531,7 @@
       "streamUrl": "http://stream3.radiocenter.si:8064/;stream/1",
       "logo": "logos/si-hitradio-center-80-s.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-hitradio-center-80-s.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -8542,7 +8542,7 @@
       "streamUrl": "http://stream3.radiocenter.si:8000/center",
       "logo": "logos/si-hitradio-center.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-hitradio-center.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -8553,7 +8553,7 @@
       "streamUrl": "https://live.radio.si/Koroski",
       "logo": "logos/si-koro-ki-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-koro-ki-radio.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 0
@@ -8564,7 +8564,7 @@
       "streamUrl": "https://live.radio.si/Maxi?t=1722577989752",
       "logo": "logos/si-radio-maxi.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-maxi.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 0
@@ -8597,7 +8597,7 @@
       "streamUrl": "https://live.radio1.si/Radio1",
       "logo": "logos/si-radio-1-maribor-107-9mhz.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-1-maribor-107-9mhz.png",
-      "category": "POP",
+      "category": "NEWS",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -8608,7 +8608,7 @@
       "streamUrl": "http://stream02.exit.si:8000/DALMACIJA?",
       "logo": "logos/si-radio-capris-dalmacija.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-capris-dalmacija.png",
-      "category": "OTHER",
+      "category": "FOLK",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -8619,7 +8619,7 @@
       "streamUrl": "https://strm.radionula.com/classics",
       "logo": "logos/si-radio-nula-classics.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-nula-classics.png",
-      "category": "OLDIES",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 0
@@ -8641,7 +8641,7 @@
       "streamUrl": "http://mp3.rtvslo.si/mmr",
       "logo": "logos/si-muravid-ki-magyar-r-di.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-muravid-ki-magyar-r-di.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 192
@@ -8652,7 +8652,7 @@
       "streamUrl": "http://stream02.exit.si:8000/ITA?",
       "logo": "logos/si-radio-capris-italia.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-capris-italia.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -8674,7 +8674,7 @@
       "streamUrl": "http://stream3.radiocenter.si:8200/;stream/1",
       "logo": "logos/si-hitradio-center-latin.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-hitradio-center-latin.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -8685,7 +8685,7 @@
       "streamUrl": "https://s5.radio.co/s5f6124412/listen",
       "logo": "logos/si-radio-jugoslavija.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-jugoslavija.png",
-      "category": "OTHER",
+      "category": "ROCK",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -8707,7 +8707,7 @@
       "streamUrl": "http://stream3.radiocenter.si:8066/;stream/1",
       "logo": "logos/si-hitradio-center-megamix.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-hitradio-center-megamix.png",
-      "category": "OTHER",
+      "category": "DANCE",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -8740,7 +8740,7 @@
       "streamUrl": "http://mp3.rtvslo.si/ars",
       "logo": "logos/si-ars-tretji-program.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-ars-tretji-program.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 192
@@ -8751,7 +8751,7 @@
       "streamUrl": "http://stream02.exit.si:8000/80?",
       "logo": "logos/si-radio-capris-80.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-capris-80.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -8762,7 +8762,7 @@
       "streamUrl": "http://82.149.22.34:8000/CityMp364mono.mp3",
       "logo": "logos/si-radio-city-maribor-100-6-fm.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-city-maribor-100-6-fm.png",
-      "category": "POP",
+      "category": "NEWS",
       "country": "SI",
       "city": "SI",
       "bitrate": 0
@@ -8773,7 +8773,7 @@
       "streamUrl": "http://live.radio2.si/Radio2?1448457274706.mo3",
       "logo": "logos/si-radio-2.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-2.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 320
@@ -8784,7 +8784,7 @@
       "streamUrl": "https://stream.murskival.si/",
       "logo": "logos/si-radio-murski-val.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-murski-val.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -8806,7 +8806,7 @@
       "streamUrl": "http://stream3.radiocenter.si:9020/;stream/1",
       "logo": "logos/si-hitradio-center-top-100.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-hitradio-center-top-100.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -8839,7 +8839,7 @@
       "streamUrl": "http://live.radiotriglav.si/Triglav",
       "logo": "logos/si-radio-triglav.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-triglav.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 256
@@ -8872,7 +8872,7 @@
       "streamUrl": "http://86.61.68.81:8000/;stream.nsv&type=mp3",
       "logo": "logos/si-radio-prlek.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-prlek.png",
-      "category": "OTHER",
+      "category": "FOLK",
       "country": "SI",
       "city": "SI",
       "bitrate": 0
@@ -8883,7 +8883,7 @@
       "streamUrl": "http://stream02.exit.si:8000/LOVE?",
       "logo": "logos/si-radio-capris-love.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-capris-love.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -8905,7 +8905,7 @@
       "streamUrl": "http://stream3.radiocenter.si:8060/;stream/1",
       "logo": "logos/si-hitradio-center-love.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-hitradio-center-love.png",
-      "category": "OTHER",
+      "category": "CHILL",
       "country": "SI",
       "city": "SI",
       "bitrate": 128
@@ -8927,7 +8927,7 @@
       "streamUrl": "http://live.radio.si/VeseljakPumpa",
       "logo": "logos/si-radio-veseljak-pumpa.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-veseljak-pumpa.png",
-      "category": "OTHER",
+      "category": "DANCE",
       "country": "SI",
       "city": "SI",
       "bitrate": 0
@@ -8938,7 +8938,7 @@
       "streamUrl": "http://mp3.rtvslo.si:8000/val202",
       "logo": "logos/si-val202.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-val202.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "SI",
       "city": "SI",
       "bitrate": 192
@@ -8949,7 +8949,7 @@
       "streamUrl": "http://live.ognjisce.si/ognjisce.mp3",
       "logo": "logos/si-radio-ognji-e-mp3-stream.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-ognji-e-mp3-stream.png",
-      "category": "OTHER",
+      "category": "NEWS",
       "country": "SI",
       "city": "SI",
       "bitrate": 192
@@ -8960,7 +8960,7 @@
       "streamUrl": "http://online.radioroks.ua/RadioROKS_Ballads_HD",
       "logo": "logos/mk-keco-rock-ballads.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-keco-rock-ballads.png",
-      "category": "ROCK",
+      "category": "CHILL",
       "country": "MK",
       "city": "MK",
       "bitrate": 320
@@ -8982,10 +8982,945 @@
       "streamUrl": "https://montenegro.radioantennaweb.com/Antivari",
       "logo": "logos/me-aw-antivari.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-aw-antivari.png",
-      "category": "OTHER",
+      "category": "POP",
       "country": "ME",
       "city": "ME",
       "bitrate": 320
+    },
+    {
+      "id": "ro-impact-tv-dance",
+      "name": "IMPACT TV DANCE",
+      "streamUrl": "https://online.tvimpact.live/hls/dancetv.m3u8",
+      "logo": "logos/ro-impact-tv-dance.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-impact-tv-dance.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 0
+    },
+    {
+      "id": "ro-cri-ma-radio-24-7",
+      "name": "CRI.MA RADIO 24/7",
+      "streamUrl": "https://radio.crimamusic.com/stream",
+      "logo": "logos/ro-cri-ma-radio-24-7.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-cri-ma-radio-24-7.png",
+      "category": "HIPHOP",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 192
+    },
+    {
+      "id": "rs-radio-s",
+      "name": "Radio S",
+      "streamUrl": "https://53be5ef2d13aa.streamlock.net/asmedia/radios/playlist.m3u8",
+      "logo": "logos/rs-radio-s.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-s.png",
+      "category": "DANCE",
+      "country": "RS",
+      "city": "RS",
+      "bitrate": 43
+    },
+    {
+      "id": "ro-trance-energy",
+      "name": "Trance Energy",
+      "streamUrl": "https://fra-pioneer01.dedicateware.com:2990/stream",
+      "logo": "logos/ro-trance-energy.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-trance-energy.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 320
+    },
+    {
+      "id": "ro-radio-any-beauty-style",
+      "name": "Radio Any Beauty Style",
+      "streamUrl": "https://radio.anybeautystyle.ro/listen/anybeautystyle/radio.mp3",
+      "logo": "logos/ro-radio-any-beauty-style.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-any-beauty-style.png",
+      "category": "HIPHOP",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 192
+    },
+    {
+      "id": "ro-magic-party-mix",
+      "name": "Magic Party Mix",
+      "streamUrl": "https://live.magicfm.ro/magic.party.mix",
+      "logo": "logos/ro-magic-party-mix.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-magic-party-mix.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 80
+    },
+    {
+      "id": "ro-deep-house-energy",
+      "name": "Deep House Energy",
+      "streamUrl": "https://fra-pioneer01.dedicateware.com:2930/stream",
+      "logo": "logos/ro-deep-house-energy.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-deep-house-energy.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 320
+    },
+    {
+      "id": "ro-radio-xtream-romania-br-ila",
+      "name": "Radio Xtream Romania - Brăila",
+      "streamUrl": "https://asculta.radioxtream.com/8022/stream",
+      "logo": "logos/ro-radio-xtream-romania-br-ila.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-xtream-romania-br-ila.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 128
+    },
+    {
+      "id": "ro-radio-underland",
+      "name": "Radio Underland",
+      "streamUrl": "https://radio.underland.team/listen/radio_underland/radio.mp3",
+      "logo": "logos/ro-radio-underland.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-underland.png",
+      "category": "HIPHOP",
+      "country": "RO",
+      "city": "Neamț",
+      "bitrate": 192
+    },
+    {
+      "id": "ro-radio-boom-house-music-buz-u-r",
+      "name": "Radio BOOM House Music -Buzău, Rm. Sarat 102,3 FM",
+      "streamUrl": "https://stream.radioboom.ro:8530/radio.mp3",
+      "logo": "logos/ro-radio-boom-house-music-buz-u-r.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-boom-house-music-buz-u-r.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 320
+    },
+    {
+      "id": "ro-vibe-fm-rom-nia",
+      "name": "Vibe FM România",
+      "streamUrl": "https://live.radiovibefm.eu/8052/stream",
+      "logo": "logos/ro-vibe-fm-rom-nia.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-vibe-fm-rom-nia.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 320
+    },
+    {
+      "id": "ro-orion-fm-fete-ti-91-7-fm",
+      "name": "Orion FM -Fetești 91,7 FM",
+      "streamUrl": "https://sonic2-rbx.cloud-center.ro/8070/stream",
+      "logo": "logos/ro-orion-fm-fete-ti-91-7-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-orion-fm-fete-ti-91-7-fm.png",
+      "category": "HIPHOP",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 128
+    },
+    {
+      "id": "ro-radio-space-90",
+      "name": "Radio Space '90",
+      "streamUrl": "https://stream.radiospace90.com:8000/stream",
+      "logo": "logos/ro-radio-space-90.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-space-90.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "București",
+      "bitrate": 320
+    },
+    {
+      "id": "ro-you-fm-rom-nia",
+      "name": "YOU FM România",
+      "streamUrl": "https://sonic2-rbx.cloud-center.ro/8034/stream",
+      "logo": "logos/ro-you-fm-rom-nia.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-you-fm-rom-nia.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 320
+    },
+    {
+      "id": "rs-radio-s-2000-e",
+      "name": "Radio S 2000-e",
+      "streamUrl": "https://stream.radios.rs:9052/stream",
+      "logo": "logos/rs-radio-s-2000-e.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-s-2000-e.png",
+      "category": "DANCE",
+      "country": "RS",
+      "city": "RS",
+      "bitrate": 64
+    },
+    {
+      "id": "ro-mfm-dance-muntenia-fm-albe-tii",
+      "name": "MFM Dance (Muntenia FM) - Albeștii de Argeș 105,7 FM",
+      "streamUrl": "https://ssl.radios.show/8012/stream",
+      "logo": "logos/ro-mfm-dance-muntenia-fm-albe-tii.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-mfm-dance-muntenia-fm-albe-tii.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 192
+    },
+    {
+      "id": "rs-radio-s-dance",
+      "name": "Radio S Dance",
+      "streamUrl": "https://stream.radios.rs:9014/stream",
+      "logo": "logos/rs-radio-s-dance.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-s-dance.png",
+      "category": "DANCE",
+      "country": "RS",
+      "city": "RS",
+      "bitrate": 32
+    },
+    {
+      "id": "rs-radio-3",
+      "name": "Radio 3",
+      "streamUrl": "http://radio3-128.streaming.rs:9200/",
+      "logo": "logos/rs-radio-3.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-3.png",
+      "category": "DANCE",
+      "country": "RS",
+      "city": "RS",
+      "bitrate": 128
+    },
+    {
+      "id": "rs-naxi-fitness",
+      "name": "Naxi Fitness",
+      "streamUrl": "https://naxidigital-fitness128ssl.streaming.rs:8292/;stream.nsv",
+      "logo": "logos/rs-naxi-fitness.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-naxi-fitness.png",
+      "category": "DANCE",
+      "country": "RS",
+      "city": "RS",
+      "bitrate": 128
+    },
+    {
+      "id": "rs-radio-studio-b",
+      "name": "Radio Studio B",
+      "streamUrl": "http://radio.studiob.rs:8004/",
+      "logo": "logos/rs-radio-studio-b.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-studio-b.png",
+      "category": "HIPHOP",
+      "country": "RS",
+      "city": "RS",
+      "bitrate": 128
+    },
+    {
+      "id": "bg-city-hiphop-rab",
+      "name": "City HipHop RaB",
+      "streamUrl": "https://play.global.audio/cityrab.aac",
+      "logo": "logos/bg-city-hiphop-rab.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-city-hiphop-rab.png",
+      "category": "HIPHOP",
+      "country": "BG",
+      "city": "Sofia (stolitsa)",
+      "bitrate": 48
+    },
+    {
+      "id": "ro-xtend-radio",
+      "name": "Xtend Radio",
+      "streamUrl": "https://live.xtendradio.ro/mp3",
+      "logo": "logos/ro-xtend-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-xtend-radio.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 128
+    },
+    {
+      "id": "rs-pyramid-radio",
+      "name": "Pyramid Radio",
+      "streamUrl": "https://a5.asurahosting.com:7540/radio.mp3",
+      "logo": "logos/rs-pyramid-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-pyramid-radio.png",
+      "category": "DANCE",
+      "country": "RS",
+      "city": "RS",
+      "bitrate": 192
+    },
+    {
+      "id": "rs-radio-s4",
+      "name": "Radio S4",
+      "streamUrl": "https://stream.radios.rs:9006/;",
+      "logo": "logos/rs-radio-s4.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-s4.png",
+      "category": "DANCE",
+      "country": "RS",
+      "city": "RS",
+      "bitrate": 64
+    },
+    {
+      "id": "bg-petipolk-radio",
+      "name": "PetiPolk Radio",
+      "streamUrl": "https://cast4.my-control-panel.com/proxy/anatoli1/stream",
+      "logo": "logos/bg-petipolk-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-petipolk-radio.png",
+      "category": "HIPHOP",
+      "country": "BG",
+      "city": "Shumen",
+      "bitrate": 192
+    },
+    {
+      "id": "rs-play-radio-urban",
+      "name": "Play Radio Urban",
+      "streamUrl": "https://stream.playradio.rs:8443/urban.mp3",
+      "logo": "logos/rs-play-radio-urban.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-play-radio-urban.png",
+      "category": "HIPHOP",
+      "country": "RS",
+      "city": "RS",
+      "bitrate": 128
+    },
+    {
+      "id": "ro-center-deejay-bra-ov-dj-radio",
+      "name": "Center Deejay Brașov -DJ Radio Romania",
+      "streamUrl": "https://djradio.ro/stream",
+      "logo": "logos/ro-center-deejay-bra-ov-dj-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-center-deejay-bra-ov-dj-radio.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 64
+    },
+    {
+      "id": "bg-radio-rashi-online",
+      "name": "Radio Rashi online",
+      "streamUrl": "https://s2.free-shoutcast.com/stream/18214",
+      "logo": "logos/bg-radio-rashi-online.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-rashi-online.png",
+      "category": "HIPHOP",
+      "country": "BG",
+      "city": "BG",
+      "bitrate": 128
+    },
+    {
+      "id": "rs-play-radio-balkan",
+      "name": "Play Radio Balkan",
+      "streamUrl": "https://stream.playradio.rs:8443/balkan.mp3",
+      "logo": "logos/rs-play-radio-balkan.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-play-radio-balkan.png",
+      "category": "HIPHOP",
+      "country": "RS",
+      "city": "RS",
+      "bitrate": 128
+    },
+    {
+      "id": "ro-citywave-radio",
+      "name": "CityWave Radio",
+      "streamUrl": "https://live.citywaveradio.com:9000/stream",
+      "logo": "logos/ro-citywave-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-citywave-radio.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 128
+    },
+    {
+      "id": "rs-radio-luna-u-ice",
+      "name": "Radio Luna Užice",
+      "streamUrl": "http://radiomedia1.yunethosting.net:8000/stream",
+      "logo": "logos/rs-radio-luna-u-ice.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-radio-luna-u-ice.png",
+      "category": "DANCE",
+      "country": "RS",
+      "city": "Zlatiborski okrug",
+      "bitrate": 128
+    },
+    {
+      "id": "bg-radio-atlantic",
+      "name": "Radio Atlantic",
+      "streamUrl": "https://c32.radioboss.fm:8853/stream",
+      "logo": "logos/bg-radio-atlantic.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-atlantic.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "Plovdiv",
+      "bitrate": 128
+    },
+    {
+      "id": "ro-radio-alpin-romania",
+      "name": "Radio Alpin Romania",
+      "streamUrl": "https://asculta.ascultatare.ro/8042/stream",
+      "logo": "logos/ro-radio-alpin-romania.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-alpin-romania.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 128
+    },
+    {
+      "id": "ro-radio-palimaru-boto-ani",
+      "name": "Radio Palimaru -Botoșani",
+      "streamUrl": "https://stream.zeno.fm/ucv7qkghkf9uv",
+      "logo": "logos/ro-radio-palimaru-boto-ani.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-palimaru-boto-ani.png",
+      "category": "HIPHOP",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 128
+    },
+    {
+      "id": "ro-dejavumusic-mg-kollyma",
+      "name": "DejaVuMusic -MG Kollyma",
+      "streamUrl": "https://stream.zeno.fm/yrs7fychej9vv",
+      "logo": "logos/ro-dejavumusic-mg-kollyma.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-dejavumusic-mg-kollyma.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 128
+    },
+    {
+      "id": "ro-black-rhino-radio",
+      "name": "Black Rhino Radio",
+      "streamUrl": "https://blackrhinoradio.out.airtime.pro/blackrhinoradio_a",
+      "logo": "logos/ro-black-rhino-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-black-rhino-radio.png",
+      "category": "HIPHOP",
+      "country": "RO",
+      "city": "București",
+      "bitrate": 192
+    },
+    {
+      "id": "bg-hit-fm-bulgaria",
+      "name": "Hit FM Bulgaria",
+      "streamUrl": "https://play.hitfmbg.com/hitfm-high",
+      "logo": "logos/bg-hit-fm-bulgaria.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-hit-fm-bulgaria.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "BG",
+      "bitrate": 192
+    },
+    {
+      "id": "ro-oneradio-oradea",
+      "name": "OneRadio -Oradea",
+      "streamUrl": "https://stream.zeno.fm/a0yocewsxm0uv",
+      "logo": "logos/ro-oneradio-oradea.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-oneradio-oradea.png",
+      "category": "HIPHOP",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 128
+    },
+    {
+      "id": "ro-ade-fm",
+      "name": "Ade FM",
+      "streamUrl": "https://stream.zeno.fm/nqjp3rems2rvv",
+      "logo": "logos/ro-ade-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-ade-fm.png",
+      "category": "HIPHOP",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 128
+    },
+    {
+      "id": "ro-vibes-on-wax-radio",
+      "name": "Vibes On Wax Radio",
+      "streamUrl": "https://stream.zeno.fm/0mcewk7n5a0uv",
+      "logo": "logos/ro-vibes-on-wax-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-vibes-on-wax-radio.png",
+      "category": "HIPHOP",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 128
+    },
+    {
+      "id": "bg-note-fm",
+      "name": "Note FM",
+      "streamUrl": "https://sc.mpbnl.nl/notefm.mp3",
+      "logo": "logos/bg-note-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-note-fm.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "Varna",
+      "bitrate": 384
+    },
+    {
+      "id": "ro-ade-fm-radio",
+      "name": "Ade FM Radio",
+      "streamUrl": "https://stream.zeno.fm/rshamge8mgntv",
+      "logo": "logos/ro-ade-fm-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-ade-fm-radio.png",
+      "category": "HIPHOP",
+      "country": "RO",
+      "city": "RO",
+      "bitrate": 128
+    },
+    {
+      "id": "rs-kiss-club-fm",
+      "name": "Kiss Club FM",
+      "streamUrl": "https://stream.zeno.fm/572ugg75ztzuv",
+      "logo": "logos/rs-kiss-club-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-kiss-club-fm.png",
+      "category": "DANCE",
+      "country": "RS",
+      "city": "RS",
+      "bitrate": 128
+    },
+    {
+      "id": "ro-extravaganza-radio",
+      "name": "Extravaganza Radio",
+      "streamUrl": "https://s3.radio.co/s1492c0564/listen",
+      "logo": "logos/ro-extravaganza-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-extravaganza-radio.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "București",
+      "bitrate": 320
+    },
+    {
+      "id": "rs-xddance-eurodance-radio",
+      "name": "XDDance eurodance radio",
+      "streamUrl": "http://94.241.171.205:8000/stream",
+      "logo": "logos/rs-xddance-eurodance-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-xddance-eurodance-radio.png",
+      "category": "DANCE",
+      "country": "RS",
+      "city": "RS",
+      "bitrate": 192
+    },
+    {
+      "id": "bg-energy-nrj-bulgaria-90s-only-o",
+      "name": "Energy NRJ Bulgaria 90s Only (ogg)",
+      "streamUrl": "http://play.global.audio/energy-90s.ogg",
+      "logo": "logos/bg-energy-nrj-bulgaria-90s-only-o.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-energy-nrj-bulgaria-90s-only-o.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "Sofia (stolitsa)",
+      "bitrate": 0
+    },
+    {
+      "id": "bg-39b80a84",
+      "name": "Авторадио",
+      "streamUrl": "http://play.global.audio/avtoradio.opus",
+      "logo": "logos/bg-39b80a84.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-39b80a84.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "BG",
+      "bitrate": 0
+    },
+    {
+      "id": "bg-energy-nrj-bulgaria",
+      "name": "Energy NRJ Bulgaria",
+      "streamUrl": "http://play.global.audio/nrj128",
+      "logo": "logos/bg-energy-nrj-bulgaria.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-energy-nrj-bulgaria.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "Sofia (stolitsa)",
+      "bitrate": 128
+    },
+    {
+      "id": "ro-virgin-radio-romania",
+      "name": "Virgin Radio Romania",
+      "streamUrl": "https://astreaming.edi.ro:8443/VirginRadio_aac",
+      "logo": "logos/ro-virgin-radio-romania.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-virgin-radio-romania.png",
+      "category": "HIPHOP",
+      "country": "RO",
+      "city": "București",
+      "bitrate": 128
+    },
+    {
+      "id": "rs-tdi-radio",
+      "name": "TDI Radio",
+      "streamUrl": "http://streaming.tdiradio.com:8000/tdiradio",
+      "logo": "logos/rs-tdi-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-tdi-radio.png",
+      "category": "DANCE",
+      "country": "RS",
+      "city": "Beograd",
+      "bitrate": 0
+    },
+    {
+      "id": "bg-house-music-radio",
+      "name": "House Music Radio",
+      "streamUrl": "https://home.radionrg.com/hls/housemusic/live.m3u8",
+      "logo": "logos/bg-house-music-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-house-music-radio.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "Sofia",
+      "bitrate": 140
+    },
+    {
+      "id": "bg-energy-nrj-bulgaria-90s-only",
+      "name": "Energy NRJ Bulgaria 90s Only",
+      "streamUrl": "http://play.global.audio/energy-90s",
+      "logo": "logos/bg-energy-nrj-bulgaria-90s-only.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-energy-nrj-bulgaria-90s-only.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "Sofia (stolitsa)",
+      "bitrate": 128
+    },
+    {
+      "id": "bg-291c8206",
+      "name": "Радио Севтополис",
+      "streamUrl": "https://radio.jump.bg/proxy/radio123/",
+      "logo": "logos/bg-291c8206.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-291c8206.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "Stara Zagora",
+      "bitrate": 128
+    },
+    {
+      "id": "bg-radio-city",
+      "name": "Radio City",
+      "streamUrl": "http://play.global.audio/city128",
+      "logo": "logos/bg-radio-city.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-city.png",
+      "category": "HIPHOP",
+      "country": "BG",
+      "city": "Sofia (stolitsa)",
+      "bitrate": 128
+    },
+    {
+      "id": "bg-city-radio",
+      "name": "City Radio",
+      "streamUrl": "http://play.global.audio/cityhi.aac",
+      "logo": "logos/bg-city-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-city-radio.png",
+      "category": "HIPHOP",
+      "country": "BG",
+      "city": "Sofia",
+      "bitrate": 128
+    },
+    {
+      "id": "bg-nova",
+      "name": "Nova",
+      "streamUrl": "http://stream.metacast.eu/nova.ogg",
+      "logo": "logos/bg-nova.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-nova.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "Sofia",
+      "bitrate": 0
+    },
+    {
+      "id": "bg-opus",
+      "name": "БГ радио (opus)",
+      "streamUrl": "http://stream.radioreklama.bg/bgradio.opus",
+      "logo": "logos/bg-opus.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-opus.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "BG",
+      "bitrate": 0
+    },
+    {
+      "id": "ro-nostalgia-radio",
+      "name": "Nostalgia Radio",
+      "streamUrl": "https://live.radionostalgia.ro:8443/nostalgia.aac",
+      "logo": "logos/ro-nostalgia-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-nostalgia-radio.png",
+      "category": "DANCE",
+      "country": "RO",
+      "city": "București",
+      "bitrate": 64
+    },
+    {
+      "id": "hr-karlovac-grill-mix-radio",
+      "name": "Karlovac Grill Mix radio",
+      "streamUrl": "http://s8.iqstreaming.com:8006/stream",
+      "logo": "logos/hr-karlovac-grill-mix-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-karlovac-grill-mix-radio.png",
+      "category": "DANCE",
+      "country": "HR",
+      "city": "Karlovačka županija",
+      "bitrate": 128
+    },
+    {
+      "id": "bg-eilo-mixotic-radio",
+      "name": "EILO Mixotic Radio",
+      "streamUrl": "https://eilo.org/streamer.php?ch=mixotic",
+      "logo": "logos/bg-eilo-mixotic-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-mixotic-radio.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "BG",
+      "bitrate": 128
+    },
+    {
+      "id": "hr-karlovac-now-dance-90-s-radio",
+      "name": "Karlovac NOW Dance 90's radio",
+      "streamUrl": "http://s8.iqstreaming.com:8010/stream",
+      "logo": "logos/hr-karlovac-now-dance-90-s-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-karlovac-now-dance-90-s-radio.png",
+      "category": "DANCE",
+      "country": "HR",
+      "city": "Karlovačka županija",
+      "bitrate": 128
+    },
+    {
+      "id": "bg-eilo-dubstep-radio",
+      "name": "EILO Dubstep Radio",
+      "streamUrl": "https://eilo.org/streamer.php?ch=dubstep",
+      "logo": "logos/bg-eilo-dubstep-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-dubstep-radio.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "BG",
+      "bitrate": 128
+    },
+    {
+      "id": "bg-eilo-hard-techno-radio",
+      "name": "EILO Hard Techno Radio",
+      "streamUrl": "https://eilo.org/streamer.php?ch=hard",
+      "logo": "logos/bg-eilo-hard-techno-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-hard-techno-radio.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "BG",
+      "bitrate": 128
+    },
+    {
+      "id": "ro-urban-fm",
+      "name": "Urban FM",
+      "streamUrl": "https://urbanfm.ro:8777/live",
+      "logo": "logos/ro-urban-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-urban-fm.png",
+      "category": "HIPHOP",
+      "country": "RO",
+      "city": "București",
+      "bitrate": 64
+    },
+    {
+      "id": "bg-eilo-house-radio",
+      "name": "EILO House Radio",
+      "streamUrl": "https://eilo.org/streamer.php?ch=house",
+      "logo": "logos/bg-eilo-house-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-house-radio.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "BG",
+      "bitrate": 128
+    },
+    {
+      "id": "bg-eilo-earth-beat-radio",
+      "name": "EILO Earth & Beat Radio",
+      "streamUrl": "https://eilo.org/streamer.php?ch=earthbeat",
+      "logo": "logos/bg-eilo-earth-beat-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-earth-beat-radio.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "BG",
+      "bitrate": 128
+    },
+    {
+      "id": "hr-radio-deejay-hr",
+      "name": "Radio Deejay HR",
+      "streamUrl": "http://live.deejay.hr:7002/;",
+      "logo": "logos/hr-radio-deejay-hr.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-deejay-hr.png",
+      "category": "DANCE",
+      "country": "HR",
+      "city": "Grad Zagreb",
+      "bitrate": 192
+    },
+    {
+      "id": "bg-eilo-psychedelic-radio",
+      "name": "EILO Psychedelic Radio",
+      "streamUrl": "https://eilo.org/streamer.php?ch=psychedelic",
+      "logo": "logos/bg-eilo-psychedelic-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-psychedelic-radio.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "BG",
+      "bitrate": 128
+    },
+    {
+      "id": "bg-eilo-drum-bass-radio",
+      "name": "EILO Drum & Bass Radio",
+      "streamUrl": "https://eilo.org/streamer.php?ch=drum",
+      "logo": "logos/bg-eilo-drum-bass-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-drum-bass-radio.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "BG",
+      "bitrate": 128
+    },
+    {
+      "id": "ba-radio-ba-urban",
+      "name": "Radio BA Urban",
+      "streamUrl": "http://radioba.ba:8000/Radio_BA_Urban",
+      "logo": "logos/ba-radio-ba-urban.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-ba-urban.png",
+      "category": "HIPHOP",
+      "country": "BA",
+      "city": "Federacija Bosne i Hercegovine",
+      "bitrate": 128
+    },
+    {
+      "id": "hr-crash",
+      "name": "CRASH",
+      "streamUrl": "http://live.radiocrash.net/",
+      "logo": "logos/hr-crash.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-crash.png",
+      "category": "DANCE",
+      "country": "HR",
+      "city": "HR",
+      "bitrate": 256
+    },
+    {
+      "id": "hr-radio-techno-zagreb",
+      "name": "Radio Techno Zagreb",
+      "streamUrl": "http://mercury.reliastream.com:8085/stream.mp3",
+      "logo": "logos/hr-radio-techno-zagreb.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-techno-zagreb.png",
+      "category": "DANCE",
+      "country": "HR",
+      "city": "HR",
+      "bitrate": 96
+    },
+    {
+      "id": "bg-arhea-org",
+      "name": "ARHEA ORG",
+      "streamUrl": "http://stream.zeno.fm/na6nbx6qqwzuv",
+      "logo": "logos/bg-arhea-org.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-arhea-org.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "Sofia (stolitsa)",
+      "bitrate": 32
+    },
+    {
+      "id": "hr-radio-techno-dance-kneginec",
+      "name": "Radio Techno Dance Kneginec",
+      "streamUrl": "http://stream.zeno.fm/8d2pyzm5wp8uv",
+      "logo": "logos/hr-radio-techno-dance-kneginec.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-techno-dance-kneginec.png",
+      "category": "DANCE",
+      "country": "HR",
+      "city": "HR",
+      "bitrate": 128
+    },
+    {
+      "id": "hr-cro-international-dj-radio",
+      "name": "Cro International DJ Radio",
+      "streamUrl": "http://stream.zeno.fm/t47dykadrchvv",
+      "logo": "logos/hr-cro-international-dj-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-cro-international-dj-radio.png",
+      "category": "DANCE",
+      "country": "HR",
+      "city": "HR",
+      "bitrate": 128
+    },
+    {
+      "id": "si-radio-sloven-c",
+      "name": "Radio Sloven'c",
+      "streamUrl": "http://89.142.192.172/live",
+      "logo": "logos/si-radio-sloven-c.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-sloven-c.png",
+      "category": "DANCE",
+      "country": "SI",
+      "city": "SI",
+      "bitrate": 192
+    },
+    {
+      "id": "rs-polymia-radio",
+      "name": "Polymia Radio",
+      "streamUrl": "https://radio.ndnlmusic.com/stream",
+      "logo": "logos/rs-polymia-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-polymia-radio.png",
+      "category": "DANCE",
+      "country": "RS",
+      "city": "Vojvodina",
+      "bitrate": 0
+    },
+    {
+      "id": "si-radio-salomon",
+      "name": "Radio Salomon",
+      "streamUrl": "http://84.52.138.44/Salomon",
+      "logo": "logos/si-radio-salomon.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-salomon.png",
+      "category": "HIPHOP",
+      "country": "SI",
+      "city": "SI",
+      "bitrate": 128
+    },
+    {
+      "id": "rs-psychedelic-travel-radio",
+      "name": "Psychedelic Travel Radio",
+      "streamUrl": "https://e20.yesstreaming.net:6148/stream",
+      "logo": "logos/rs-psychedelic-travel-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-psychedelic-travel-radio.png",
+      "category": "DANCE",
+      "country": "RS",
+      "city": "RS",
+      "bitrate": 0
+    },
+    {
+      "id": "bg-muzaica-radio",
+      "name": "Muzaica Radio",
+      "streamUrl": "https://radio.muzaica.fm:9000/stream",
+      "logo": "logos/bg-muzaica-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-muzaica-radio.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "BG",
+      "bitrate": 128
+    },
+    {
+      "id": "bg-radio-energy-nrj-bulgaria",
+      "name": "Radio Energy NRJ Bulgaria",
+      "streamUrl": "https://29003.live.streamtheworld.com/RADIO_ENERGYAAC_L.aac?dist=WEBSITEBG&dist=DESKTOP",
+      "logo": "logos/bg-radio-energy-nrj-bulgaria.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-energy-nrj-bulgaria.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "BG",
+      "bitrate": 48
+    },
+    {
+      "id": "bg-radio-nova-101-7",
+      "name": "Radio Nova 101.7",
+      "streamUrl": "https://29053.live.streamtheworld.com/RADIO_NOVAAAC_L_SC?dist=DESKTOP",
+      "logo": "logos/bg-radio-nova-101-7.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-nova-101-7.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "BG",
+      "bitrate": 48
+    },
+    {
+      "id": "bg-bg-estrada",
+      "name": "Bg Estrada",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/BG_ESTRADAAAC_L.aac?dist=onlineradiobox",
+      "logo": "logos/bg-bg-estrada.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-bg-estrada.png",
+      "category": "DANCE",
+      "country": "BG",
+      "city": "Sofia",
+      "bitrate": 48
+    },
+    {
+      "id": "al-latitude-tirana-radio",
+      "name": "Latitude Tirana Radio",
+      "streamUrl": "https://listen.openstream.co/6588/audio",
+      "logo": "logos/al-latitude-tirana-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-latitude-tirana-radio.png",
+      "category": "DANCE",
+      "country": "AL",
+      "city": "Tiranë",
+      "bitrate": 128
+    },
+    {
+      "id": "si-radio-nula-classics-2",
+      "name": "Radio Nula Classics",
+      "streamUrl": "http://streaming.radionula.com:8800/classics",
+      "logo": "logos/si-radio-nula-classics-2.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-nula-classics-2.png",
+      "category": "HIPHOP",
+      "country": "SI",
+      "city": "SI",
+      "bitrate": 0
     }
   ]
 }
