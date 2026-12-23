@@ -1,0 +1,1625 @@
+{
+  "version": 1,
+  "stations": [
+    {
+      "id": "pl-rmf-fm",
+      "name": "RMF FM",
+      "streamUrl": "http://195.150.20.9/RMFFM48",
+      "genre": "pop",
+      "description": "Małopolskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-rmf-fm.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-357",
+      "name": "Radio 357",
+      "streamUrl": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
+      "genre": "adult contemporary",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-357.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-vox-fm",
+      "name": "VOX FM",
+      "streamUrl": "http://ic1.smcdn.pl/3990-1.mp3",
+      "genre": "Disco Polo",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-vox-fm.png",
+      "category": "DISCO_POLO"
+    },
+    {
+      "id": "pl-radio-zet",
+      "name": "Radio ZET",
+      "streamUrl": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx?audio=5",
+      "genre": "misc",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-zet.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radioparty-pl-vocal-trance",
+      "name": "Radioparty.pl Vocal Trance",
+      "streamUrl": "http://s2.radioparty.pl:8025/vocaltrance",
+      "genre": "party,vocal trance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radioparty-pl-vocal-trance.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-wnet",
+      "name": "Radio Wnet",
+      "streamUrl": "http://audio.radiownet.pl:8000/stream",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-wnet.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radioparty-pl",
+      "name": "Radioparty.pl",
+      "streamUrl": "http://s7.radioparty.pl:8000/",
+      "genre": "Dance",
+      "description": "Małopolskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radioparty-pl.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-kiss-fm-poland",
+      "name": "Kiss FM Poland",
+      "streamUrl": "https://streaming.g-news.pl:8090/kissfm",
+      "genre": "dance,hits,oldies",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-kiss-fm-poland.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-rmf-fm-polska",
+      "name": "Rmf Fm Polska",
+      "streamUrl": "https://rs101-krk-cyfronet.rmfstream.pl/RMFFM48",
+      "genre": "Pop",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-rmf-fm-polska.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-antyradio",
+      "name": "Antyradio",
+      "streamUrl": "https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx",
+      "genre": "Rock",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-antyradio.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-smoothjazz-com-pl",
+      "name": "SmoothJazz.com.pl",
+      "streamUrl": "https://bcast.vigormultimedia.com:48888/sjcompl320mp3",
+      "genre": "smooth jazz",
+      "description": "Pomorskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-smoothjazz-com-pl.png",
+      "category": "CHILL"
+    },
+    {
+      "id": "pl-radio-plus",
+      "name": "Radio Plus",
+      "streamUrl": "https://pl02.cdn.eurozet.pl/plu-waw.mp3?redirected=02",
+      "genre": "News",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-plus.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-polskie-radio-tr-jka",
+      "name": "Polskie Radio Trójka",
+      "streamUrl": "https://stream13.polskieradio.pl/pr3/pr3.sdp/chunklist_w476233979.m3u8",
+      "genre": "Rock",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-polskie-radio-tr-jka.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-pr-tr-jka",
+      "name": "PR TRÓJKA",
+      "streamUrl": "https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8",
+      "genre": "public",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-pr-tr-jka.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-radio-nowy-wiat",
+      "name": "Radio Nowy Świat",
+      "streamUrl": "https://go-audio.toya.net.pl/63214",
+      "genre": "adult contemporary",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-nowy-wiat.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-radio-zet-2000",
+      "name": "Radio ZET - 2000",
+      "streamUrl": "https://zt04.cdn.eurozet.pl/ZET200.mp3",
+      "genre": "decades",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-zet-2000.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radiofest",
+      "name": "RadioFEST",
+      "streamUrl": "https://play.radiofest.pl:8443/fest",
+      "genre": "hits,pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radiofest.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-eska-gor-ca-20",
+      "name": "ESKA - Gorąca 20",
+      "streamUrl": "https://waw.ic.smcdn.pl/6130-1.mp3",
+      "genre": "dance,pop,pop music,rock",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-eska-gor-ca-20.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-zloteprzeboje",
+      "name": "Zloteprzeboje",
+      "streamUrl": "https://radiostream.pl/tuba8904-1.mp3",
+      "genre": "Oldies",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-zloteprzeboje.png",
+      "category": "OLDIES"
+    },
+    {
+      "id": "pl-anty-radio",
+      "name": "Anty Radio",
+      "streamUrl": "https://an.cdn.eurozet.pl/ant-web.mp3?t=1713710188361",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-anty-radio.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-rmf24-pl",
+      "name": "Radio RMF24.pl",
+      "streamUrl": "https://rs202-krk-cyfronet.rmfstream.pl/RMF24?aw_0_req.gdpr=false&aw_0_req.userConsentV2=&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=true",
+      "genre": "classic rock,information,news,pop,pop ro",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-rmf24-pl.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-radio-party-kana-g-wny",
+      "name": "Radio Party - Kanał Główny",
+      "streamUrl": "https://s2.radioparty.pl:8015/stream?nocache=4171",
+      "genre": "electronic,party,rap",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-party-kana-g-wny.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "pl-pr-kierowc-w",
+      "name": "PR KIEROWCÓW",
+      "streamUrl": "https://stream10.polskieradio.pl/prk/rdk.sdp/playlist.m3u8",
+      "genre": "info music",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-pr-kierowc-w.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-antyradio-hard",
+      "name": "Antyradio Hard",
+      "streamUrl": "https://an05.cdn.eurozet.pl/ANTHAR.mp3",
+      "genre": "hard rock,rock",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-antyradio-hard.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-radio-zet-na-wi-ta",
+      "name": "Radio ZET na Święta",
+      "streamUrl": "https://zt06.cdn.eurozet.pl/ZETSWI.mp3",
+      "genre": "christmas,polish",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-zet-na-wi-ta.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-chilli-zet",
+      "name": "Chilli ZET",
+      "streamUrl": "https://n-4-1.dcs.redcdn.pl/sc/o2/Eurozet/live/chillizet.livx",
+      "genre": "Chill",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-chilli-zet.png",
+      "category": "CHILL"
+    },
+    {
+      "id": "pl-357",
+      "name": "357",
+      "streamUrl": "https://n-11-26.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
+      "genre": "Rock",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-357.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-eska-rock-teraz-polski-rock-no",
+      "name": "Eska ROCK - Teraz Polski Rock - No Ads",
+      "streamUrl": "https://liveradio.timesa.pl/6090-1-noad.aac/playlist.m3u8",
+      "genre": "polish,polski rock,rock",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-eska-rock-teraz-polski-rock-no.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-eska2-kielce",
+      "name": "ESKA2 Kielce",
+      "streamUrl": "https://ic2.smcdn.pl/1050-1.mp3",
+      "genre": "central-europe,pl,poland",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-eska2-kielce.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-hit-107-6-fm",
+      "name": "Radio HIT 107.6 FM",
+      "streamUrl": "https://mpc.my-control-panel.eu/stream/radiohit",
+      "genre": "dance,hits,local news,polish music,pop,r",
+      "description": "Kujawsko-Pomorskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-hit-107-6-fm.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-meloradio-tarnobrzeg",
+      "name": "Meloradio Tarnobrzeg",
+      "streamUrl": "https://ml.cdn.eurozet.pl/mel-trb.mp3",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-meloradio-tarnobrzeg.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-meloradio-kielce",
+      "name": "Meloradio Kielce",
+      "streamUrl": "https://ml03.cdn.eurozet.pl/mel-klc.mp3",
+      "genre": "contemporary hit radio,dance",
+      "description": "Świętokrzyskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-meloradio-kielce.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-discoparty-pl-disco-impreza",
+      "name": "DiscoParty.pl - Disco Impreza",
+      "streamUrl": "https://s3.slotex.pl/shoutcast/7046/stream?sid=1",
+      "genre": "Dance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-discoparty-pl-disco-impreza.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-gda-sk",
+      "name": "Radio Gdańsk",
+      "streamUrl": "https://stream.task.gda.pl:8443/rg1",
+      "genre": "News",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-gda-sk.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-vox-fm-polska",
+      "name": "VOX FM Polska",
+      "streamUrl": "https://ic2.smcdn.pl/3990-1.mp3",
+      "genre": "Disco Polo",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-vox-fm-polska.png",
+      "category": "DISCO_POLO"
+    },
+    {
+      "id": "pl-radio-zawiercie",
+      "name": "RADIO ZAWIERCIE",
+      "streamUrl": "https://ssl-1.radiohost.pl:9078/live",
+      "genre": "pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-zawiercie.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-yanosik-edm",
+      "name": "Radio Yanosik EDM",
+      "streamUrl": "https://stream.rcs.revma.com/s4exa6c6y33vv",
+      "genre": "edm",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-yanosik-edm.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-yanosik-rock",
+      "name": "Radio Yanosik Rock",
+      "streamUrl": "https://n02-eu2.rcs.revma.com/yghk77gym5uvv/2_7h3d99eogivj02/playlist.m3u8",
+      "genre": "classic rock,hard rock,pop rock,rock",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-yanosik-rock.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-radio-eska-kra-nik",
+      "name": "Radio Eska Kraśnik",
+      "streamUrl": "https://ic1.smcdn.pl/2360-1.mp3",
+      "genre": "Dance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-eska-kra-nik.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-yanosik",
+      "name": "Radio Yanosik",
+      "streamUrl": "https://stream.rcs.revma.com/7vhveccrnquvv",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-yanosik.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-red7-kana-edm",
+      "name": "Red7 - Kanał EDM",
+      "streamUrl": "https://s.red7.pl/edm256",
+      "genre": "deep house,dj,house,muzyka klubowa,polsk",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-red7-kana-edm.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-leliwa",
+      "name": "Radio Leliwa",
+      "streamUrl": "https://streaming.g-news.pl:8050/leliwa?1605899747",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-leliwa.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-disco-party-disco-imprez",
+      "name": "Radio Disco Party - Disco Impreza",
+      "streamUrl": "https://s3.slotex.pl/shoutcast/7046/stream",
+      "genre": "90s,dance,disco",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-disco-party-disco-imprez.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-punk-radio-underground",
+      "name": "Punk Radio Underground",
+      "streamUrl": "https://s1.slotex.pl/shoutcast/7604/stream?sid=1;",
+      "genre": "Rock",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-punk-radio-underground.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-radiocmp3-eu-electronic-dance",
+      "name": "RadioCmp3.eu - Electronic Dance Music | Kanal EDM",
+      "streamUrl": "https://s.radiocmp3.eu/edm256",
+      "genre": "club,dance,edm,electro house,electronic",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radiocmp3-eu-electronic-dance.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-italo4you",
+      "name": "Italo4you",
+      "streamUrl": "https://ssl-1.radiohost.pl:8018/stream",
+      "genre": "80s,italo dance,italo disco",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-italo4you.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-eska-2-stalowa-wola",
+      "name": "Eska 2 Stalowa Wola",
+      "streamUrl": "https://waw.ic.smcdn.pl/1370-1.mp3",
+      "genre": "Dance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-eska-2-stalowa-wola.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-bielsko",
+      "name": "Radio Bielsko",
+      "streamUrl": "https://stream.rcs.revma.com/062uq3z3kwzuv",
+      "genre": "dance,local news,local radio,polish,poli",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-bielsko.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-piekary-88-7fm",
+      "name": "Radio Piekary 88.7FM",
+      "streamUrl": "https://n21a-eu.rcs.revma.com/0rg0mztk33bwv?rj-ttl=5&rj-tok=AAABnDF1SJoAi5xp4z8vj4ZXKA",
+      "genre": "Pop",
+      "description": "Śląskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-piekary-88-7fm.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-republika",
+      "name": "Radio Republika",
+      "streamUrl": "https://ssl-1.radiotvrepublika.pl:12698/stream",
+      "genre": "news,news talk,politics,talk",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-republika.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-meloradio-wroc-aw",
+      "name": "Meloradio Wrocław",
+      "streamUrl": "https://ml.cdn.eurozet.pl/mel-wro.mp3",
+      "genre": "News",
+      "description": "Dolnośląskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-meloradio-wroc-aw.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-radio-eska-warszawa",
+      "name": "Radio Eska Warszawa",
+      "streamUrl": "https://waw.ic.smcdn.pl/2380-1.mp3",
+      "genre": "Dance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-eska-warszawa.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-danismania-dj-radio",
+      "name": "DanisMania DJ Radio",
+      "streamUrl": "https://s1.slotex.pl/shoutcast/7512/stream",
+      "genre": "edm",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-danismania-dj-radio.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-akademickie-radio-centrum-lubl",
+      "name": "Akademickie Radio Centrum (Lublin)",
+      "streamUrl": "https://radio.centrum.fm/live",
+      "genre": "rock",
+      "description": "Lubelskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-akademickie-radio-centrum-lubl.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-4you-fm",
+      "name": "4YOU.fm",
+      "streamUrl": "https://myradio24.org/2455",
+      "genre": "chillout,dance,edm,electronic,house,lofi",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-4you-fm.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-zlote-przeboje-wroclaw",
+      "name": "Radio Zlote Przeboje Wroclaw",
+      "streamUrl": "https://radiostream.pl/tuba8940-1.mp3",
+      "genre": "misc",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-zlote-przeboje-wroclaw.png",
+      "category": "OLDIES"
+    },
+    {
+      "id": "pl-chilli-zet-covers",
+      "name": "Chilli ZET Covers",
+      "streamUrl": "https://ch02.cdn.eurozet.pl/CHICOV.mp3",
+      "genre": "covers",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-chilli-zet-covers.png",
+      "category": "CHILL"
+    },
+    {
+      "id": "pl-radio-freee",
+      "name": "Radio Freee",
+      "streamUrl": "https://streaming.radio.lublin.pl:8843/radiofreee",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-freee.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-rmf-top-1000",
+      "name": "RMF Top 1000",
+      "streamUrl": "https://rs103-krk.rmfstream.pl/rmf_top10",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-rmf-top-1000.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-rmf-classic-rock",
+      "name": "RMF Classic Rock",
+      "streamUrl": "https://rs201-krk.rmfstream.pl/rmf_classic_rock",
+      "genre": "classic rock,hard rock,heavy metal,rock",
+      "description": "Małopolskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-rmf-classic-rock.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-radio-zet-na-rower-om",
+      "name": "Radio Zet na Rower -om",
+      "streamUrl": "https://zt06.cdn.eurozet.pl/ZETNAR.mp3?t=1709720397160?redirected=06",
+      "genre": "dance,hits,pop,top40",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-zet-na-rower-om.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-futrzak-fm-320kbps",
+      "name": "FUTRZAK.FM - 320kbps",
+      "streamUrl": "https://audio.futrzak.fm/futrzakfm-320",
+      "genre": "edm,electronic",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-futrzak-fm-320kbps.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-cyberstacja-pl",
+      "name": "CYBERStacja.PL",
+      "streamUrl": "https://sc.cyberstacja.pl:8000/radio.mp3",
+      "genre": "dance,edm,electronic,house,techno,trance",
+      "description": "Dolnośląskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-cyberstacja-pl.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-red7-pl",
+      "name": "Red7.pl",
+      "streamUrl": "https://s.red7.pl/stream256",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-red7-pl.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-mirage-italo-dance",
+      "name": "Radio Mirage - Italo Dance",
+      "streamUrl": "https://ssl-1.radiohost.pl:9569/stream",
+      "genre": "Dance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-mirage-italo-dance.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-niepokalan-w",
+      "name": "Radio Niepokalanów",
+      "streamUrl": "https://stream.rcs.revma.com/p1ty3x8nh72vv",
+      "genre": "muzyka,religia,religion",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-niepokalan-w.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-eska2-nowy-s-cz",
+      "name": "ESKA2 Nowy Sącz",
+      "streamUrl": "https://ic2.smcdn.pl/1290-1.mp3",
+      "genre": "central-europe,pl,poland",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-eska2-nowy-s-cz.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-polskie-radio-czw-rka",
+      "name": "Polskie Radio Czwórka",
+      "streamUrl": "https://stream14.polskieradio.pl/pr4/pr4.sdp/playlist.m3u8",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-polskie-radio-czw-rka.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-hop-radio-house-of-poland",
+      "name": "HOP RADIO – House of Poland",
+      "streamUrl": "https://radio.houseofpoland.org/listen/hop/radio.mp3",
+      "genre": "bachata,dance,hip hop,latin,pop,r&b,regg",
+      "description": "Podlaskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-hop-radio-house-of-poland.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "pl-radio-kielce",
+      "name": "Radio Kielce",
+      "streamUrl": "https://streaming.g-news.pl:8030/rk2",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-kielce.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-zet-128",
+      "name": "Radio ZET 128",
+      "streamUrl": "https://n-11-21.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx?audio=5",
+      "genre": "top hits",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-zet-128.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-24dubstep-pl-dropzone-radio",
+      "name": "24Dubstep.pl || DropZone Radio",
+      "streamUrl": "https://stream.24dubstep.pl/radio/8000/mp3_normal",
+      "genre": "dnb,drill,dubstep,edm,hardstyle,riddim,t",
+      "description": "Pomorskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-24dubstep-pl-dropzone-radio.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "pl-tomasz",
+      "name": "Tomasz",
+      "streamUrl": "https://cast.gossdhosting.com/listen/homilie24/radio.mp3",
+      "genre": "catholic,religion,sermons,spirituality,t",
+      "description": "Podkarpackie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-tomasz.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-polskie-radio-chopin",
+      "name": "Polskie Radio - Chopin",
+      "streamUrl": "https://stream85.polskieradio.pl/live/rytm.sdp/playlist.m3u8",
+      "genre": "central-europe,pl,poland",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-polskie-radio-chopin.png",
+      "category": "CHILL"
+    },
+    {
+      "id": "pl-eska-summer-city",
+      "name": "ESKA - Summer City",
+      "streamUrl": "https://waw.ic.smcdn.pl/6120-1.mp3",
+      "genre": "dance,pop,pop dance,pop music",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-eska-summer-city.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-eska-rock",
+      "name": "ESKA ROCK",
+      "streamUrl": "https://ic2.smcdn.pl/5380-1.mp3#ESKA_ROCK",
+      "genre": "alternative,rock",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-eska-rock.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-stacja-impreza",
+      "name": "Radio Stacja Impreza",
+      "streamUrl": "https://stacjaimpreza.katowice.pl:8002/stream",
+      "genre": "Dance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-stacja-impreza.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-magma",
+      "name": "Radio MagMa",
+      "streamUrl": "https://s3.slotex.pl:7180/stream",
+      "genre": "poetry",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-magma.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-discoparty-pl-club",
+      "name": "DiscoParty.pl - Club",
+      "streamUrl": "https://s3.slotex.pl/shoutcast/7354/stream?sid=1",
+      "genre": "Dance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-discoparty-pl-club.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-5",
+      "name": "Radio 5",
+      "streamUrl": "https://streaming.radio5.com.pl:8888/radio5suwalki",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-5.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radiocmp3-eu-klubowe-sety-dj-m",
+      "name": "RadioCmp3.eu - Klubowe Sety Dj, Mix | Kanal DjSet",
+      "streamUrl": "https://s.radiocmp3.eu/djset256",
+      "genre": "club,dj mix,dj sets,house,techno",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radiocmp3-eu-klubowe-sety-dj-m.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-poland",
+      "name": "Radio Poland",
+      "streamUrl": "https://stream85.polskieradio.pl/pr5/pr5.sdp/playlist.m3u8",
+      "genre": "news,poland,talk,world news",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-poland.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-life4club",
+      "name": "LIFE4CLUB",
+      "streamUrl": "https://life4club.online/listen/live/l4c.mp3",
+      "genre": "\"chicago's  greatest  hits \",### top 40 ",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-life4club.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-disco-radio-zawsze-w-rytmie",
+      "name": "Disco Radio - zawsze w rytmie!",
+      "streamUrl": "https://stream.rcs.revma.com/cvswvmyewzzuv",
+      "genre": "dab+,dance,disco polo",
+      "description": "Śląskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-disco-radio-zawsze-w-rytmie.png",
+      "category": "DISCO_POLO"
+    },
+    {
+      "id": "pl-eska-do-pracy",
+      "name": "ESKA - Do Pracy",
+      "streamUrl": "https://waw.ic.smcdn.pl/6140-1.mp3",
+      "genre": "dance,pop,pop music,rock",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-eska-do-pracy.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-meloradio-fm",
+      "name": "Meloradio FM",
+      "streamUrl": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx?audio=5",
+      "genre": "dance,pop,pop dance",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-meloradio-fm.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-mbox-polska-muzyka",
+      "name": "Radio Mbox - Polska Muzyka",
+      "streamUrl": "https://s3.slotex.pl:7072/stream",
+      "genre": "polish,pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-mbox-polska-muzyka.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-ah-fm-afterhours-fm",
+      "name": "AH.FM - Afterhours FM",
+      "streamUrl": "https://hls.ah.fm/live.m3u8",
+      "genre": "edm,electronic dance music,progressive,t",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-ah-fm-afterhours-fm.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-eska-impreska",
+      "name": "ESKA - Impreska",
+      "streamUrl": "https://waw.ic.smcdn.pl/6030-1.mp3",
+      "genre": "pop,pop dance,pop music,pop rock",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-eska-impreska.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-dawne-przeboje",
+      "name": "Radio Dawne Przeboje",
+      "streamUrl": "https://s3.slotex.pl:7052/",
+      "genre": "italodisco,oldies & retro hits 70s 80s 9",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-dawne-przeboje.png",
+      "category": "OLDIES"
+    },
+    {
+      "id": "pl-discoparty-pl-kana-disco",
+      "name": "DISCOPARTY.PL - Kanał disco",
+      "streamUrl": "https://s1.slotex.pl/shoutcast/7432/stream",
+      "genre": "Dance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-discoparty-pl-kana-disco.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-nowy-wiat-64k",
+      "name": "Radio Nowy Świat 64k",
+      "streamUrl": "https://stream.nowyswiat.online/aac",
+      "genre": "music,news",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-nowy-wiat-64k.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-zet-pop-rock",
+      "name": "ZET Pop Rock",
+      "streamUrl": "https://zt.cdn.eurozet.pl/ZETPRK.mp3",
+      "genre": "zet pop rock",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-zet-pop-rock.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-radio-plus-gdansk",
+      "name": "Radio Plus Gdansk",
+      "streamUrl": "https://pl05.cdn.eurozet.pl/plu-gdn.mp3",
+      "genre": "classic hits",
+      "description": "Pomorskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-plus-gdansk.png",
+      "category": "CHILL"
+    },
+    {
+      "id": "pl-zet-same-hity",
+      "name": "ZET Same Hity",
+      "streamUrl": "https://zt.cdn.eurozet.pl/ZETHIT.mp3",
+      "genre": "zet hit",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-zet-same-hity.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-grouaradio",
+      "name": "GrouaRadio",
+      "streamUrl": "https://grouaistream.com/radio.mp3",
+      "genre": "ai music,chill,disco,electronic,hip-hop,",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-grouaradio.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "pl-rmf-maxx-kielce",
+      "name": "RMF Maxx Kielce",
+      "streamUrl": "https://rs6-krk2.rmfstream.pl/rmf_maxxx_kie",
+      "genre": "Dance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-rmf-maxx-kielce.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-rmf-classic",
+      "name": "RMF Classic",
+      "streamUrl": "https://rs9-krk2.rmfstream.pl/rmf_classic",
+      "genre": "Chill",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-rmf-classic.png",
+      "category": "CHILL"
+    },
+    {
+      "id": "pl-radio-30-lat-rmf-fm",
+      "name": "Radio 30 lat RMF FM",
+      "streamUrl": "https://rs202-krk-cyfronet.rmfstream.pl/20LAT",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-30-lat-rmf-fm.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-rmf-leniwa-niedziela",
+      "name": "RMF Leniwa niedziela",
+      "streamUrl": "https://rs103-krk.rmfstream.pl/rmf_leniwa_niedziela",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-rmf-leniwa-niedziela.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-kiss-fm",
+      "name": "Radio KISS FM",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KISS_FMAAC.aac",
+      "genre": "dance,pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-kiss-fm.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-r357",
+      "name": "R357",
+      "streamUrl": "https://radio357.s3.eu-central-1.amazonaws.com/stream/29ce0221-3d37-47d9-97b9-559cfad16ed3.m3u8",
+      "genre": "Rock",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-r357.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-radio-24pl",
+      "name": "RADIO 24PL",
+      "streamUrl": "https://stream15.polskieradio.pl/pr24/pr24.sdp/playlist.m3u8",
+      "genre": "informacje",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-24pl.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-eska2-szczecin",
+      "name": "ESKA2 Szczecin",
+      "streamUrl": "https://ic1.smcdn.pl/1260-1.mp3",
+      "genre": "Dance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-eska2-szczecin.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-plus-radio-legnica-fm",
+      "name": "Plus Radio Legnica.FM",
+      "streamUrl": "https://player.legnica.fm/listen/radio_plus_legnica/radio256.mp3",
+      "genre": "News",
+      "description": "Dolnośląskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-plus-radio-legnica-fm.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-radio-tysol",
+      "name": "Radio Tysol",
+      "streamUrl": "https://radio.castpol.pl:8210/radio.mp3",
+      "genre": "dance,eclectic,music,pop,rock",
+      "description": "Pomorskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-tysol.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-z-ote-przboje-tarn-w",
+      "name": "Radio Złote Przboje Tarnów",
+      "streamUrl": "https://radiostream.pl/tuba8932-1.mp3",
+      "genre": "informacje,muzyka",
+      "description": "Małopolskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-z-ote-przboje-tarn-w.png",
+      "category": "OLDIES"
+    },
+    {
+      "id": "pl-awirofm",
+      "name": "AwiroFM",
+      "streamUrl": "https://s4.awiro.xyz/stream",
+      "genre": "for game,radio,starachowice,truckersmp,w",
+      "description": "Świętokrzyskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-awirofm.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radioparty-pl-dj-mixes",
+      "name": "RadioParty.pl Dj Mixes",
+      "streamUrl": "https://djmixes.radioparty.pl:8035/",
+      "genre": "party",
+      "description": "Małopolskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radioparty-pl-dj-mixes.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-karkonosze-2000",
+      "name": "Radio Karkonosze 2000",
+      "streamUrl": "https://eu8.fastcast4u.com/proxy/radiodj2000pl/stream",
+      "genre": "2000s,adult contemporary,contemporary hi",
+      "description": "Dolnośląskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-karkonosze-2000.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-savana",
+      "name": "Radio Savana",
+      "streamUrl": "https://s1.slotex.pl/shoutcast/7434/stream",
+      "genre": "indie rock,pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-savana.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-radio-mr-gowo",
+      "name": "Radio Mrągowo",
+      "streamUrl": "https://stream.radiomragowo.pl/listen/radio_mragowo/radio.mp3?t=1773333890924",
+      "genre": "country,local programming",
+      "description": "Warmińsko-Mazurskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-mr-gowo.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-alt-neu",
+      "name": "ALT!NEU",
+      "streamUrl": "https://s1.slotex.pl:7430/",
+      "genre": "Rock",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-alt-neu.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-paranormalium-very-low-bitrate",
+      "name": "Paranormalium {very low bitrate)",
+      "streamUrl": "https://azuracast.paranormalium.pl/listen/radio_paranormalium/opus8",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-paranormalium-very-low-bitrate.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-dht-pepis",
+      "name": "Radio DHT (Pepis)",
+      "streamUrl": "https://radiodht.com/stream_pepis/",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-dht-pepis.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radioparty-pl-energy2000",
+      "name": "RadioParty.pl Energy2000",
+      "streamUrl": "https://energy2000.radioparty.pl:8005/",
+      "genre": "party",
+      "description": "Małopolskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radioparty-pl-energy2000.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-afera-98-6-mhz",
+      "name": "Radio Afera 98,6 MHz",
+      "streamUrl": "https://radio.afera.com.pl/afera128.mp3?no_cache=0.982752767360271",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-afera-98-6-mhz.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radioparty-pl-trance-party",
+      "name": "RadioParty.pl Trance Party",
+      "streamUrl": "https://trance.radioparty.pl:8015/",
+      "genre": "trance",
+      "description": "Małopolskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radioparty-pl-trance-party.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-top80-pl",
+      "name": "top80.pl",
+      "streamUrl": "https://top80.pl:8000/listen.mp3",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-top80-pl.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-region",
+      "name": "REGION",
+      "streamUrl": "https://s1.slotex.pl:7592/",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-region.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-d",
+      "name": "RADIO ŁÓDŹ",
+      "streamUrl": "https://stream.radiolodz.pl/RadioLodz-1-HQ.aac",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-d.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-antyradio-warszawa",
+      "name": "Antyradio Warszawa",
+      "streamUrl": "https://an.cdn.eurozet.pl/ant-web.mp3?t=1703697029993",
+      "genre": "Rock",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-antyradio-warszawa.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-vibefm",
+      "name": "VibeFM",
+      "streamUrl": "https://ic2.smcdn.pl/6490-1.aac",
+      "genre": "hip-hop,pop,rap",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-vibefm.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "pl-radio-ingrid",
+      "name": "Radio Ingrid",
+      "streamUrl": "https://radio-ingrid.radiocult.fm/stream",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-ingrid.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-eska-tarn-w",
+      "name": "Radio Eska Tarnów",
+      "streamUrl": "https://ic1.smcdn.pl/2210-1.mp3",
+      "genre": "Dance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-eska-tarn-w.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-oiom-radio-przyjazne-lud",
+      "name": "Radio OIOM - radio przyjazne ludziom",
+      "streamUrl": "https://azura2.radio-oiom.eu/listen/radio_oiom/radio.aac",
+      "genre": "Pop",
+      "description": "Łódzkie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-oiom-radio-przyjazne-lud.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-eska-rock-teraz-polski-rock-12",
+      "name": "ESKA ROCK - Teraz Polski Rock - 128kpbs",
+      "streamUrl": "https://liveradio.timesa.pl/6090-1.aac/playlist.m3u8",
+      "genre": "polski rock,polskie radio,polskieradio",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-eska-rock-teraz-polski-rock-12.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-affi-radio",
+      "name": "Affi Radio",
+      "streamUrl": "https://affiradio.pl/listen/radio-browser/stream.mp3",
+      "genre": "Pop",
+      "description": "Wielkopolskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-affi-radio.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-polfan",
+      "name": "Radio Polfan",
+      "streamUrl": "https://s3.slotex.pl:7194/",
+      "genre": "pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-polfan.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-kapita",
+      "name": "Radio Kapitał",
+      "streamUrl": "https://radiokapitalpl.out.airtime.pro/radiokapitalpl_a",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-kapita.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-trip-radio",
+      "name": "trip radio",
+      "streamUrl": "https://a13.asurahosting.com/listen/trip-radio/radio.mp3",
+      "genre": "downtempo,dub,electronica,illbient,trip-",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-trip-radio.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-bogoria",
+      "name": "Radio Bogoria",
+      "streamUrl": "https://ssl-1.radiohost.pl:6050/mp3",
+      "genre": "hits,local,pop",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-bogoria.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-orthodoxia",
+      "name": "Radio Orthodoxia",
+      "streamUrl": "https://stream.orthodoxia.pl/stream192.mp3",
+      "genre": "christian",
+      "description": "Podlaskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-orthodoxia.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-pawe",
+      "name": "Radio Paweł",
+      "streamUrl": "https://s3.slotex.pl/shoutcast/7024/stream",
+      "genre": "modular synthesis,remixes,retro electron",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-pawe.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-lpu-fm",
+      "name": "LPU FM",
+      "streamUrl": "https://streaming.g-news.pl:8120/lpufm",
+      "genre": "hits,local news,pop",
+      "description": "Lubelskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-lpu-fm.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-4music",
+      "name": "4Music",
+      "streamUrl": "https://s1.slotex.pl:7102/stream/1/",
+      "genre": "game,local information,pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-4music.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-eska-2",
+      "name": "ESKA 2",
+      "streamUrl": "https://ic1.smcdn.pl/1530-1.mp3",
+      "genre": "Dance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-eska-2.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-tyfloradio",
+      "name": "TyfloRadio",
+      "streamUrl": "https://radio.tyflopodcast.net/",
+      "genre": "Pop",
+      "description": "Małopolskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-tyfloradio.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-7-poland",
+      "name": "Radio 7 Poland",
+      "streamUrl": "https://stream.radio7.pl/;",
+      "genre": "dance,dj mixes,house",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-7-poland.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-guardian",
+      "name": "Radio Guardian",
+      "streamUrl": "https://s1.slotex.pl/shoutcast/7508/stream",
+      "genre": "poetry,pop,rock",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-guardian.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-radiumfm-warsaw",
+      "name": "RadiumFM Warsaw",
+      "streamUrl": "https://stream.radiumfm.com/warsaw",
+      "genre": "ai generated,jazz,news,retro,rhythm and ",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radiumfm-warsaw.png",
+      "category": "CHILL"
+    },
+    {
+      "id": "pl-dubstep24h",
+      "name": "Dubstep24h",
+      "streamUrl": "https://stream.24dubstep.pl/listen/dubstep24h/live",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-dubstep24h.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-super-fm-97-5-fm-szczeci",
+      "name": "Radio Super FM 97,5 FM - Szczecin",
+      "streamUrl": "https://stream.super.fm:8443/superfm.mp3?1703660705890",
+      "genre": "adult contemporary,variety",
+      "description": "Zachodniopomorskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-super-fm-97-5-fm-szczeci.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radioff",
+      "name": "radiOFF",
+      "streamUrl": "https://stream.radioff.com/stream.mp3",
+      "genre": "borderland,culture,documentary,german,ge",
+      "description": "Lubuskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radioff.png",
+      "category": "CHILL"
+    },
+    {
+      "id": "pl-radio-mango-ai",
+      "name": "Radio Mango AI",
+      "streamUrl": "https://stream.radiomango.ai/listen/radio_mango_ai/radio.mp3",
+      "genre": "ai music,artificial intelligence,chillou",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-mango-ai.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-mega-radio",
+      "name": "Mega Radio",
+      "streamUrl": "https://stream.rcs.revma.com/q18ty3qhwzzuv",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-mega-radio.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-kwidzyn",
+      "name": "Radio Kwidzyn",
+      "streamUrl": "https://s3.slotex.pl/shoutcast/7308/stream?sid=1",
+      "genre": "alternative,local,news",
+      "description": "Pomorskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-kwidzyn.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-radio-index",
+      "name": "Radio Index",
+      "streamUrl": "https://stream.wzielonej.pl/radio/8000/2",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-index.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-blade-runner-ambient-radio",
+      "name": "Blade Runner Ambient Radio",
+      "streamUrl": "https://s33.myradiostream.com:19474/listen.mp3",
+      "genre": "ambient,ambient and relaxation music",
+      "description": "Śląskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-blade-runner-ambient-radio.png",
+      "category": "CHILL"
+    },
+    {
+      "id": "pl-radio-sochaczew-94-9-fm",
+      "name": "Radio Sochaczew 94,9 FM",
+      "streamUrl": "https://stream.radiosochaczew.pl/;stream.mp3",
+      "genre": "local news,pop,talk",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-sochaczew-94-9-fm.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-radio-impuls-pu-awy",
+      "name": "Radio Impuls Puławy",
+      "streamUrl": "https://srv0.streamradiowy.eu/radioimpuls",
+      "genre": "hits,local news,pop",
+      "description": "Lubelskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-impuls-pu-awy.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-vox-fm-128kbps",
+      "name": "VOX FM 128kbps",
+      "streamUrl": "https://pldm.one.pl/radio?url=https://www.eskago.pl/radio/vox-fm",
+      "genre": "Disco Polo",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-vox-fm-128kbps.png",
+      "category": "DISCO_POLO"
+    },
+    {
+      "id": "pl-radio-zet-do-biegania",
+      "name": "Radio ZET do biegania",
+      "streamUrl": "https://zt.cdn.eurozet.pl/ZETDBG.mp3",
+      "genre": "dance,pop,workout",
+      "description": "Wielkopolskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-zet-do-biegania.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-jura-cz-stochowa",
+      "name": "Radio Jura Częstochowa",
+      "streamUrl": "https://srv1.streamradiowy.eu/radiojura",
+      "genre": "hits,local news,pop",
+      "description": "Śląskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-jura-cz-stochowa.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-wnet-fm",
+      "name": "Wnet.FM",
+      "streamUrl": "https://media.wnet.fm/wnet.fm",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-wnet-fm.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-strefa-zero",
+      "name": "Radio Strefa Zero",
+      "streamUrl": "https://a7.asurahosting.com/listen/radio_strefa_0_/radio.mp3",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-strefa-zero.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-z-ote-przeboje-bieszczad",
+      "name": "Radio Złote Przeboje - Bieszczady",
+      "streamUrl": "https://radiostream.pl/tuba8946-1.mp3",
+      "genre": "bieszczady,pop,sanok,solina,ustrzyki,wet",
+      "description": "Podkarpackie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-z-ote-przeboje-bieszczad.png",
+      "category": "OLDIES"
+    },
+    {
+      "id": "pl-radio-palotti-fm",
+      "name": "Radio Palotti FM",
+      "streamUrl": "https://s1.slotex.pl:7074/stream",
+      "genre": "christian,educational,prayers,talk",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-palotti-fm.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-eska-siedlce",
+      "name": "eska siedlce",
+      "streamUrl": "https://ic1.smcdn.pl/2060-2.aac",
+      "genre": "Dance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-eska-siedlce.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-hoid-radio",
+      "name": "HOID RADIO",
+      "streamUrl": "https://s3.slotex.pl/shoutcast/7476/stream?sid=1",
+      "genre": "club,dance,electronic,house",
+      "description": "Warmińsko-Mazurskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-hoid-radio.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-yanosik-90-s",
+      "name": "Radio Yanosik 90's",
+      "streamUrl": "https://stream.rcs.revma.com/v4d29stdpbpwv",
+      "genre": "90's",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-yanosik-90-s.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-aicustic-radio",
+      "name": "AIcustic Radio",
+      "streamUrl": "https://radio.castpol.pl:8460/radio.mp3",
+      "genre": "chillout,dance,latin,pop,rock",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-aicustic-radio.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-eska-lublin-128",
+      "name": "Eska Lublin 128",
+      "streamUrl": "https://ic2.smcdn.pl/2130-1.mp3",
+      "genre": "Dance",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-eska-lublin-128.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-zet-po-polsku",
+      "name": "ZET Po Polsku",
+      "streamUrl": "https://zt.cdn.eurozet.pl/ZETPL1.mp3",
+      "genre": "zet po polsku",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-zet-po-polsku.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-chilli-zet-salon-polski",
+      "name": "Chilli ZET Salon polski",
+      "streamUrl": "https://ch03.cdn.eurozet.pl/CHIPOL.mp3",
+      "genre": "Chill",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-chilli-zet-salon-polski.png",
+      "category": "CHILL"
+    },
+    {
+      "id": "pl-pop-radio-92-8-fm",
+      "name": "POP Radio 92,8 FM",
+      "streamUrl": "https://sluchaj.link:5443/popradio",
+      "genre": "hits,local news,pop",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-pop-radio-92-8-fm.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-polnexus-radio",
+      "name": "PolNexus Radio",
+      "streamUrl": "https://polnexus.pl/listen.mp3",
+      "genre": "news,polish,polonia,polskie radio,pop,ra",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-polnexus-radio.png",
+      "category": "DISCO_POLO"
+    },
+    {
+      "id": "pl-radio-eska-starachowice",
+      "name": "Radio Eska Starachowice",
+      "streamUrl": "https://ic1.smcdn.pl/2400-1.mp3",
+      "genre": "contemporary hits radio,pop",
+      "description": "Świętokrzyskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-eska-starachowice.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-k-cik-rodzinny",
+      "name": "Radio Kącik Rodzinny",
+      "streamUrl": "https://s3.slotex.pl:7374/stream",
+      "genre": "disco polo,folk",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-k-cik-rodzinny.png",
+      "category": "DISCO_POLO"
+    },
+    {
+      "id": "pl-radio-ain-karim-104-4-fm",
+      "name": "Radio Ain Karim 104,4 FM",
+      "streamUrl": "https://stream1.dabcom.pl/radioainkarim",
+      "genre": "catholic,community,religious",
+      "description": "Małopolskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-ain-karim-104-4-fm.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-dzwiek",
+      "name": "Radio Dzwiek",
+      "streamUrl": "https://streamhls.radiodzwiek.slask.pl/dzwiek-mp3",
+      "genre": "adult alternative,alternative / indie,al",
+      "description": "Śląskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-dzwiek.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "pl-radio-d-wi-k",
+      "name": "Radio Dźwięk",
+      "streamUrl": "https://streamhls.radiodzwiek.slask.pl/dzwiek",
+      "genre": "Pop",
+      "description": "Śląskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-d-wi-k.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-ftm",
+      "name": "Radio FTM",
+      "streamUrl": "https://s1.slotex.pl:7792/stream",
+      "genre": "pop,top 40",
+      "description": "Małopolskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-ftm.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-rsc",
+      "name": "Radio RSC",
+      "streamUrl": "https://stream.rcs.revma.com/94fud6a6z72vv",
+      "genre": "local news,music,pop,skierniewice",
+      "description": "Łódzkie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-rsc.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-katolickie-radio-fiat",
+      "name": "Katolickie Radio Fiat",
+      "streamUrl": "https://s3.slotex.pl/shoutcast/7284/stream",
+      "genre": "catholic,news,religious",
+      "description": "Śląskie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-katolickie-radio-fiat.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-radiocmp3-eu-muzyka-klubowa-ka",
+      "name": "RadioCmp3.eu - Muzyka Klubowa | Kanal Glowny",
+      "streamUrl": "https://s.radiocmp3.eu/stream256",
+      "genre": "club,dance,house,party,polish,techno",
+      "description": "Mazowieckie",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radiocmp3-eu-muzyka-klubowa-ka.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "pl-radio-paranormalium",
+      "name": "Radio Paranormalium",
+      "streamUrl": "https://azuracast.paranormalium.pl/listen/radio_paranormalium/1",
+      "genre": "Pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-paranormalium.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-radio-freee-89-9-fm",
+      "name": "Radio Freee 89.9 FM",
+      "streamUrl": "https://streaming.radio.lublin.pl:8843/radiofreeeacp",
+      "genre": "adult contemporary,cultural news,local n",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-freee-89-9-fm.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "pl-maxplay-fm",
+      "name": "MaxPlay FM",
+      "streamUrl": "https://s1.slotex.pl/shoutcast/8880/stream",
+      "genre": "pop",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-maxplay-fm.png",
+      "category": "POP"
+    },
+    {
+      "id": "pl-happy-station",
+      "name": "Happy Station",
+      "streamUrl": "https://s3.slotex.pl/shoutcast/7496/stream",
+      "genre": "club,eurodance,oldies,rock",
+      "description": "Poland",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-happy-station.png",
+      "category": "DANCE"
+    }
+  ]
+}

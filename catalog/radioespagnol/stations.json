@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "stations": [
     {
       "id": "los40",
@@ -8,7 +7,7 @@
       "genre": "Pop / Hits",
       "description": "Todos los éxitos - Número 1 en música en España",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/los40.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=los40.com&sz=128"
     },
     {
       "id": "cadena-100",
@@ -17,7 +16,7 @@
       "genre": "Pop / Variedad",
       "description": "La mejor variedad musical",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cadena-100.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cadena100.es&sz=128"
     },
     {
       "id": "cadena-dial",
@@ -26,7 +25,7 @@
       "genre": "Pop en español",
       "description": "Lo mejor de nuestra música en español",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cadena-dial.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cadenadial.com&sz=128"
     },
     {
       "id": "megastar-fm",
@@ -35,7 +34,7 @@
       "genre": "Pop / Top 40",
       "description": "Solo temazos",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/megastar-fm.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=megastar.fm&sz=128"
     },
     {
       "id": "hit-fm",
@@ -44,7 +43,7 @@
       "genre": "Dance & Pop Hits",
       "description": "El número 1 en hits internacionales",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/hit-fm.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=hitfm.es&sz=128"
     },
     {
       "id": "chocolate-fm",
@@ -53,7 +52,7 @@
       "genre": "Pop / Dance Latino",
       "description": "La radio más dulce y divertida de España",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/chocolate-fm.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=chocolatefm.com&sz=128"
     },
     {
       "id": "chocolate-fm-hd",
@@ -62,7 +61,7 @@
       "genre": "Pop & Latin Hits",
       "description": "Sonido en alta definición",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/chocolate-fm-hd.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=chocolatefm.com&sz=128"
     },
     {
       "id": "hitz-latino-fm",
@@ -71,7 +70,7 @@
       "genre": "Pop Latino & Hits",
       "description": "Grandes éxitos del pop latino actual",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/hitz-latino-fm.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=zeno.fm&sz=128"
     },
     {
       "id": "vaughan-radio",
@@ -80,7 +79,7 @@
       "genre": "Aprende Inglés / Pop",
       "description": "La radio que te enseña inglés con música y humor",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/vaughan-radio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=grupovaughan.com&sz=128"
     },
     {
       "id": "radio-maria-espana",
@@ -89,7 +88,7 @@
       "genre": "Espiritual & Cultural",
       "description": "Una voz cristiana en tu hogar",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-maria-espana.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiomaria.es&sz=128"
     },
     {
       "id": "happy-fm-es",
@@ -98,7 +97,7 @@
       "genre": "Pop / Juvenil",
       "description": "La radio de la gente feliz",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/happy-fm-es.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=happyfm.es&sz=128"
     },
     {
       "id": "los40-urban",
@@ -107,7 +106,7 @@
       "genre": "Reggaeton / Trap / Urbano",
       "description": "El ritmo de la calle - Éxitos urbanos y reggaeton",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/los40-urban.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=los40.com&sz=128"
     },
     {
       "id": "caracol-radio",
@@ -116,7 +115,7 @@
       "genre": "Noticias & Opinión",
       "description": "Más compañía - Cadena radial líder de Colombia",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/caracol-radio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=caracol.com.co&sz=128"
     },
     {
       "id": "tropicana-colombia",
@@ -125,7 +124,7 @@
       "genre": "Salsa / Vallenato / Tropical",
       "description": "La más bacana - El sonido tropical de Colombia",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/tropicana-colombia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=tropicanafm.com&sz=128"
     },
     {
       "id": "olimpica-stereo",
@@ -134,7 +133,7 @@
       "genre": "Salsa / Cumbia / Vallenato",
       "description": "¡Se metió! - La emisora tropical número 1 de Colombia",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/olimpica-stereo.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=olimpicastereo.com.co&sz=128"
     },
     {
       "id": "besame-colombia",
@@ -143,7 +142,7 @@
       "genre": "Baladas / Pop Romántico",
       "description": "La radio apasionada - Música romántica en español",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/besame-colombia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=besame.fm&sz=128"
     },
     {
       "id": "candela-estereo",
@@ -152,7 +151,7 @@
       "genre": "Pop Latino / Tropical",
       "description": "Solo éxitos - La reina de la música latina en Bogotá",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/candela-estereo.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=candelaestereo.com&sz=128"
     },
     {
       "id": "la-kalle-colombia",
@@ -161,7 +160,7 @@
       "genre": "Popular / Regional & Urbana",
       "description": "La mandamás - Música popular, ranchera y urbana",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/la-kalle-colombia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=lakalle.bluradio.com&sz=128"
     },
     {
       "id": "blu-radio",
@@ -170,7 +169,7 @@
       "genre": "Noticias & Cultura",
       "description": "La nueva alternativa de la radio hablada colombiana",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/blu-radio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=bluradio.com&sz=128"
     },
     {
       "id": "vibra-colombia",
@@ -179,7 +178,7 @@
       "genre": "Pop Latino / Baladas",
       "description": "Tu corazón no se equivoca - Lo mejor del pop en español",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/vibra-colombia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=vibra.fm&sz=128"
     },
     {
       "id": "vallenato-123",
@@ -188,7 +187,7 @@
       "genre": "Puro Vallenato",
       "description": "Puro sentimiento y acordeón 24 horas",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/vallenato-123.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=123vallenato.com&sz=128"
     },
     {
       "id": "la-100-argentina",
@@ -197,7 +196,7 @@
       "genre": "Pop / Rock Latino",
       "description": "FM 99.9 Buenos Aires - La radio más escuchada de Argentina",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/la-100-argentina.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=la100.cienradios.com&sz=128"
     },
     {
       "id": "la-100-clasicos",
@@ -206,7 +205,7 @@
       "genre": "Disco & Retro Latino",
       "description": "Los mejores clásicos de La 100",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/la-100-clasicos.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=la100.cienradios.com&sz=128"
     },
     {
       "id": "radio-mitre",
@@ -215,7 +214,7 @@
       "genre": "Noticias & Actualidad",
       "description": "AM 790 Buenos Aires - Líder indiscutido en periodismo",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-mitre.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiomitre.cienradios.com&sz=128"
     },
     {
       "id": "radio-aspen",
@@ -224,7 +223,7 @@
       "genre": "Clásicos del Pop & Rock",
       "description": "Pura música - Los clásicos que marcaron época en Buenos Aires",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-aspen.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=fmaspen.com&sz=128"
     },
     {
       "id": "radio-rivadavia",
@@ -233,7 +232,7 @@
       "genre": "Noticias & Opinión",
       "description": "AM 630 - Historia y compromiso con la verdad argentina",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-rivadavia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rivadavia.com.ar&sz=128"
     },
     {
       "id": "blue-fm-argentina",
@@ -242,7 +241,7 @@
       "genre": "Indie / Pop / Chill",
       "description": "La música te conecta - Buenos Aires",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/blue-fm-argentina.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=bluefm.com.ar&sz=128"
     },
     {
       "id": "radio-la-red-argentina",
@@ -251,7 +250,7 @@
       "genre": "Deportes & Noticias",
       "description": "La radio del fútbol y las noticias en Buenos Aires",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-la-red-argentina.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=lared.am&sz=128"
     },
     {
       "id": "radio-nacional-folklorica",
@@ -260,7 +259,7 @@
       "genre": "Folklore Argentino",
       "description": "FM 98.7 Buenos Aires - Las raíces de la música criolla",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-nacional-folklorica.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radionacional.com.ar&sz=128"
     },
     {
       "id": "radio-con-vos-ar",
@@ -269,7 +268,7 @@
       "genre": "Periodismo & Pop",
       "description": "La radio de actualidad y pensamiento en Buenos Aires",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-con-vos-ar.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radioconvos.com.ar&sz=128"
     },
     {
       "id": "los40-mexico",
@@ -278,7 +277,7 @@
       "genre": "Pop Latino / Hits",
       "description": "Música exactamente como tú - México",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/los40-mexico.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=los40.com.mx&sz=128"
     },
     {
       "id": "w-radio-mexico",
@@ -287,7 +286,7 @@
       "genre": "Noticias & Cultura",
       "description": "Amplitud para tus ideas - Radiodifusión líder en México",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/w-radio-mexico.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=wradio.com.mx&sz=128"
     },
     {
       "id": "el-fonografo-mexico",
@@ -296,7 +295,7 @@
       "genre": "Boleros & Música del Recuerdo",
       "description": "Música ligada a su recuerdo - México",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/el-fonografo-mexico.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=elfonografo.mx&sz=128"
     },
     {
       "id": "universal-mexico",
@@ -305,7 +304,7 @@
       "genre": "Clásicos en Español e Inglés",
       "description": "El sonido de la música clásica pop - Ciudad de México",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/universal-mexico.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=universal881.com&sz=128"
     },
     {
       "id": "exa-fm-mexico",
@@ -314,7 +313,7 @@
       "genre": "Pop Latino & Electrónica",
       "description": "Ponte Exa - Mucho más música en CDMX",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/exa-fm-mexico.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=exafm.com&sz=128"
     },
     {
       "id": "la-mejor-mexico",
@@ -323,7 +322,7 @@
       "genre": "Banda & Regional Mexicano",
       "description": "¡Aquí nomás! - Lo mejor de la música regional mexicana",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/la-mejor-mexico.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=lamejor.com.mx&sz=128"
     },
     {
       "id": "radio-bio-bio",
@@ -332,7 +331,7 @@
       "genre": "Noticias & Información",
       "description": "El medio más creíble y escuchado de Chile",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-bio-bio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=biobiochile.cl&sz=128"
     },
     {
       "id": "radio-pudahuel",
@@ -341,7 +340,7 @@
       "genre": "Baladas & Romántica",
       "description": "La voz de Chile - La radio del amor y la compañía",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-pudahuel.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=pudahuel.cl&sz=128"
     },
     {
       "id": "los40-chile",
@@ -350,7 +349,7 @@
       "genre": "Pop Latino / Éxitos",
       "description": "Todos los éxitos - Santiago de Chile",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/los40-chile.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=los40.cl&sz=128"
     },
     {
       "id": "radio-corazon-chile",
@@ -359,7 +358,7 @@
       "genre": "Cumbia / Tropical / Pop Latino",
       "description": "La más alegre y prendida de Chile",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-corazon-chile.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=corazon.cl&sz=128"
     },
     {
       "id": "concierto-chile",
@@ -368,7 +367,7 @@
       "genre": "Pop / Rock Latino & Anglo",
       "description": "Solo grandes canciones - Santiago de Chile",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/concierto-chile.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=concierto.cl&sz=128"
     },
     {
       "id": "top-latino",
@@ -377,7 +376,7 @@
       "genre": "Top Latino / Pop Hits",
       "description": "El ranking más importante del pop en español",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/top-latino.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=toplatino.net&sz=128"
     },
     {
       "id": "radio-rpp-noticias",
@@ -386,7 +385,7 @@
       "genre": "Noticias & Información",
       "description": "La señal informativa del Perú en todo momento",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-rpp-noticias.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rpp.pe&sz=128"
     },
     {
       "id": "radio-oxigeno-peru",
@@ -395,7 +394,7 @@
       "genre": "Rock & Pop Latino",
       "description": "Clásicos del rock y pop en español e inglés - Lima",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-oxigeno-peru.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=oxigeno.com.pe&sz=128"
     },
     {
       "id": "radio-corazon-peru",
@@ -404,7 +403,7 @@
       "genre": "Baladas & Romántica",
       "description": "Música para enamorarse - Lima, Perú",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-corazon-peru.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=corazon.pe&sz=128"
     },
     {
       "id": "del-sol-uruguay",
@@ -413,7 +412,7 @@
       "genre": "Rock / Pop / Talk",
       "description": "99.5 FM Montevideo - La radio de referencia en Uruguay",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/del-sol-uruguay.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=delsol.uy&sz=128"
     },
     {
       "id": "radio-pipi-cucu-uy",
@@ -422,7 +421,7 @@
       "genre": "Música Popular & Tropical",
       "description": "Música popular y ritmos del Río de la Plata",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-pipi-cucu-uy.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=comodin.uy&sz=128"
     },
     {
       "id": "radio-uruguay-1050",
@@ -431,7 +430,7 @@
       "genre": "Radio Pública de Uruguay",
       "description": "Información y cultura desde Montevideo",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-uruguay-1050.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=mediospublicos.uy&sz=128"
     },
     {
       "id": "union-radio-venezuela",
@@ -440,7 +439,7 @@
       "genre": "Noticias & Actualidad",
       "description": "90.3 FM Caracas - La primera red informativa venezolana",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/union-radio-venezuela.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=unionradio.net&sz=128"
     },
     {
       "id": "radiole",
@@ -449,7 +448,7 @@
       "genre": "Flamenco & Copla",
       "description": "La alegría de nuestra música española",
       "category": "ESPANOLA",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radiole.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiole.com&sz=128"
     },
     {
       "id": "flamenco-radio",
@@ -458,7 +457,7 @@
       "genre": "Puro Flamenco",
       "description": "Canal Sur Radio - Cante jondo y arte andaluz 24h",
       "category": "ESPANOLA",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/flamenco-radio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=canalsur.es&sz=128"
     },
     {
       "id": "canal-fiesta-radio",
@@ -467,7 +466,7 @@
       "genre": "Pop & Ritmo del Sur",
       "description": "RTVA - La radio musical con más ritmo de Andalucía",
       "category": "ESPANOLA",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/canal-fiesta-radio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=canalsur.es&sz=128"
     },
     {
       "id": "radio-sevillanas",
@@ -476,7 +475,7 @@
       "genre": "Sevillanas & Rumbas",
       "description": "Música de feria, romería y tradición andaluza",
       "category": "ESPANOLA",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-sevillanas.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiosevillanas.com&sz=128"
     },
     {
       "id": "canal-sur-radio",
@@ -485,7 +484,7 @@
       "genre": "Cultura Andaluza & Noticias",
       "description": "RTVA - La radio pública de Andalucía",
       "category": "ESPANOLA",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/canal-sur-radio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=canalsur.es&sz=128"
     },
     {
       "id": "los40-dance",
@@ -494,7 +493,7 @@
       "genre": "EDM / Dance / Club",
       "description": "El ritmo de la música electrónica en España",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/los40-dance.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=los40.com&sz=128"
     },
     {
       "id": "ibiza-global-radio",
@@ -503,7 +502,7 @@
       "genre": "Deep House / Techno / Ibiza",
       "description": "From Ibiza to the world - Sonido balear de vanguardia",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ibiza-global-radio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ibizaglobalradio.com&sz=128"
     },
     {
       "id": "flaix-fm",
@@ -512,7 +511,7 @@
       "genre": "Dance & Electro Hits",
       "description": "El poder del ritme - Catalunya",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/flaix-fm.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=flaixfm.cat&sz=128"
     },
     {
       "id": "loca-fm",
@@ -521,7 +520,7 @@
       "genre": "Electronic & Club Hits",
       "description": "La estación de la música electrónica",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/loca-fm.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=locafm.com&sz=128"
     },
     {
       "id": "loca-urban",
@@ -530,7 +529,7 @@
       "genre": "Electro Urban & Dance",
       "description": "La mejor combinación de beats urbanos y de pista",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/loca-urban.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=locafm.com&sz=128"
     },
     {
       "id": "cafe-mambo-ibiza",
@@ -539,7 +538,7 @@
       "genre": "House & Sunset Beats",
       "description": "Directamente desde el icónico atardecer de San Antonio",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cafe-mambo-ibiza.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cafemamboibiza.com&sz=128"
     },
     {
       "id": "electrodanceworld",
@@ -548,7 +547,7 @@
       "genre": "EDM / Festival Beats",
       "description": "Festival beats y los mejores DJ sets electrónicos",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/electrodanceworld.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=zeno.fm&sz=128"
     },
     {
       "id": "rock-fm",
@@ -557,7 +556,7 @@
       "genre": "Classic Rock",
       "description": "Una hora de rock sin pausa - Lo mejor del rock",
       "category": "ROCK",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rock-fm.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rockfm.fm&sz=128"
     },
     {
       "id": "rne-radio-3",
@@ -566,7 +565,7 @@
       "genre": "Indie / Rock / Alternativa",
       "description": "Cultura contemporánea, indie y nuevos sonidos",
       "category": "ROCK",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rne-radio-3.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rtve.es&sz=128"
     },
     {
       "id": "rock-and-pop-argentina",
@@ -575,7 +574,7 @@
       "genre": "Rock Nacional & Clásicos",
       "description": "FM 95.9 - La emisora que fundó el rock en la radio argentina",
       "category": "ROCK",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rock-and-pop-argentina.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=fmrockandpop.com&sz=128"
     },
     {
       "id": "radio-nacional-rock-ar",
@@ -584,7 +583,7 @@
       "genre": "Rock Argentino & Indie",
       "description": "FM 93.7 Buenos Aires - Pura música nacional",
       "category": "ROCK",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-nacional-rock-ar.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radionacional.com.ar&sz=128"
     },
     {
       "id": "radionica-colombia",
@@ -593,7 +592,7 @@
       "genre": "Rock / Indie / Alternativa",
       "description": "RTVC 99.1 FM - Salvando al mundo una canción a la vez",
       "category": "ROCK",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radionica-colombia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radionica.rocks&sz=128"
     },
     {
       "id": "rock-and-pop-chile",
@@ -602,7 +601,7 @@
       "genre": "Rock & Pop Alternativo",
       "description": "La radio de todos los tiempos en Santiago",
       "category": "ROCK",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rock-and-pop-chile.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rockandpop.cl&sz=128"
     },
     {
       "id": "los40-classic",
@@ -611,7 +610,7 @@
       "genre": "Clásicos 80s & 90s",
       "description": "Tus números 1 de siempre - El legado de M80",
       "category": "RETRO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/los40-classic.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=los40classic.com&sz=128"
     },
     {
       "id": "kiss-fm",
@@ -620,7 +619,7 @@
       "genre": "Lo mejor de los 80 y 90",
       "description": "La mejor música de los 80, los 90 y hoy",
       "category": "RETRO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/kiss-fm.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=kissfm.es&sz=128"
     },
     {
       "id": "hits-80s-1000",
@@ -629,7 +628,7 @@
       "genre": "Synthpop / Italo / 80s Pop",
       "description": "Los mayores éxitos de la década prodigiosa",
       "category": "RETRO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/hits-80s-1000.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=auracast.net&sz=128"
     },
     {
       "id": "splash-90s-dance",
@@ -638,7 +637,7 @@
       "genre": "Eurodance & 90s Club",
       "description": "La música de baile que marcó una generación",
       "category": "RETRO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/splash-90s-dance.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=auracast.net&sz=128"
     },
     {
       "id": "exitos-80s",
@@ -647,7 +646,7 @@
       "genre": "Pop & Rock de los 80",
       "description": "Solo himnos de los 80 sin interrupciones",
       "category": "RETRO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/exitos-80s.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=laut.fm&sz=128"
     },
     {
       "id": "remember-music-fm",
@@ -656,7 +655,7 @@
       "genre": "Nostalgia 80s & 90s",
       "description": "Para los que no olvidan la mejor música",
       "category": "RETRO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/remember-music-fm.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rememberthemusicfm.com&sz=128"
     },
     {
       "id": "la-retro-80s-chile",
@@ -665,7 +664,7 @@
       "genre": "80s en español e inglés",
       "description": "Viaje directo a la época dorada de la música",
       "category": "RETRO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/la-retro-80s-chile.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radio.co&sz=128"
     },
     {
       "id": "oldies-internet-radio",
@@ -674,7 +673,7 @@
       "genre": "70s & 80s Classics",
       "description": "Los grandes clásicos de la música internacional",
       "category": "RETRO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/oldies-internet-radio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=oldiesinternetradio.com&sz=128"
     },
     {
       "id": "cadena-ser",
@@ -683,7 +682,7 @@
       "genre": "Noticias & Opinión",
       "description": "La radio líder en España - Información y debate",
       "category": "NEWS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cadena-ser.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cadenaser.com&sz=128"
     },
     {
       "id": "cope",
@@ -692,7 +691,7 @@
       "genre": "Noticias & Análisis",
       "description": "Estar informado - Actualidad, debate y tertulia",
       "category": "NEWS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cope.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cope.es&sz=128"
     },
     {
       "id": "onda-cero",
@@ -701,7 +700,7 @@
       "genre": "Información & Magacín",
       "description": "Te mereces esta radio - Rigor y entretenimiento",
       "category": "NEWS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/onda-cero.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ondacero.es&sz=128"
     },
     {
       "id": "rne-radio-nacional",
@@ -710,7 +709,7 @@
       "genre": "Servicio público & Noticias",
       "description": "Radio Nacional de España - Radio 1",
       "category": "NEWS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rne-radio-nacional.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rtve.es&sz=128"
     },
     {
       "id": "rne-radio-exterior",
@@ -719,7 +718,7 @@
       "genre": "Internacional & Cultura",
       "description": "La voz de España en el mundo",
       "category": "NEWS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rne-radio-exterior.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rtve.es&sz=128"
     },
     {
       "id": "esradio",
@@ -728,7 +727,7 @@
       "genre": "Noticias & Opinión",
       "description": "La radio independiente con criterio propio",
       "category": "NEWS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/esradio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=esradio.libertaddigital.com&sz=128"
     },
     {
       "id": "catalunya-informacio",
@@ -737,7 +736,7 @@
       "genre": "Notícies 24 hores",
       "description": "La ràdio informativa contínua de Catalunya",
       "category": "NEWS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/catalunya-informacio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ccma.cat&sz=128"
     },
     {
       "id": "radio-marca-nacional",
@@ -746,7 +745,7 @@
       "genre": "Todo Deportes",
       "description": "La única radio deportiva de España - 24 horas",
       "category": "SPORT",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-marca-nacional.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiomarca.com&sz=128"
     },
     {
       "id": "radio-marca-barcelona",
@@ -755,7 +754,7 @@
       "genre": "Deportes Catalunya",
       "description": "Toda la actualidad del fútbol y deporte catalán",
       "category": "SPORT",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-marca-barcelona.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiomarcabarcelona.com&sz=128"
     },
     {
       "id": "marca-valladolid",
@@ -764,7 +763,7 @@
       "genre": "Deporte Regional",
       "description": "La pasión por el deporte en Castilla y León",
       "category": "SPORT",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/marca-valladolid.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiomarca.com&sz=128"
     },
     {
       "id": "radio-esport-valencia",
@@ -773,7 +772,7 @@
       "genre": "Deportes Valencia",
       "description": "91.4 FM - La voz del deporte valenciano",
       "category": "SPORT",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-esport-valencia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radioesport914.com&sz=128"
     },
     {
       "id": "rne-radio-clasica",
@@ -782,7 +781,7 @@
       "genre": "Música Clásica & Ópera",
       "description": "Grandes obras, orquestas y conciertos en directo",
       "category": "CLASSICAL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rne-radio-clasica.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rtve.es&sz=128"
     },
     {
       "id": "catalunya-musica",
@@ -791,7 +790,7 @@
       "genre": "Clàssica & Jazz",
       "description": "La música culta i els grans compositors",
       "category": "CLASSICAL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/catalunya-musica.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ccma.cat&sz=128"
     },
     {
       "id": "beautiful-instrumentals",
@@ -800,7 +799,7 @@
       "genre": "Instrumental & Clásica Ligera",
       "description": "Melodías orquestales y clásicos instrumentales relajantes",
       "category": "CLASSICAL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/beautiful-instrumentals.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=voscast.com&sz=128"
     },
     {
       "id": "costa-del-mar-smooth-jazz",
@@ -809,7 +808,7 @@
       "genre": "Smooth Jazz / Saxo",
       "description": "Ibiza - Jazz elegante y melodías suaves",
       "category": "JAZZ_CHILL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/costa-del-mar-smooth-jazz.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=costadelmar-radio.com&sz=128"
     },
     {
       "id": "costa-del-mar-chillout",
@@ -818,7 +817,7 @@
       "genre": "Chillout / Lounge / Ambient",
       "description": "El auténtico sonido relajante de las Islas Baleares",
       "category": "JAZZ_CHILL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/costa-del-mar-chillout.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=costadelmar-radio.com&sz=128"
     },
     {
       "id": "ibiza-relax",
@@ -827,7 +826,7 @@
       "genre": "Lounge / Meditación",
       "description": "Paz y tranquilidad desde el mar Mediterráneo",
       "category": "JAZZ_CHILL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ibiza-relax.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ibizaglobalradio.com&sz=128"
     },
     {
       "id": "abaco-libros-cafe-jazz",
@@ -836,7 +835,7 @@
       "genre": "Classic Jazz & Bossa Nova",
       "description": "Jazz clásico y ambiente bohemio",
       "category": "JAZZ_CHILL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/abaco-libros-cafe-jazz.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=abacolibros.com&sz=128"
     },
     {
       "id": "rac-1",
@@ -845,7 +844,7 @@
       "genre": "Generalista / Notícies",
       "description": "Líder d'audiència a Catalunya - Tots som 1",
       "category": "REGIONAL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rac-1.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rac1.cat&sz=128"
     },
     {
       "id": "rac-105",
@@ -854,7 +853,7 @@
       "genre": "Pop & Música Catalana",
       "description": "La música que t'acompanya - Catalunya",
       "category": "REGIONAL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rac-105.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rac105.cat&sz=128"
     },
     {
       "id": "catalunya-radio",
@@ -863,7 +862,7 @@
       "genre": "Pública de Catalunya",
       "description": "La ràdio pública nacional de Catalunya",
       "category": "REGIONAL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/catalunya-radio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ccma.cat&sz=128"
     },
     {
       "id": "gaztea-irratia",
@@ -872,7 +871,7 @@
       "genre": "Gazteen Musika & Pop",
       "description": "EITB - Gazteen musika eta entretenimendua Euskal Herrian",
       "category": "REGIONAL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/gaztea-irratia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=eitb.eus&sz=128"
     },
     {
       "id": "cadena-ser-valencia",
@@ -881,7 +880,7 @@
       "genre": "Noticias Comunitat Valenciana",
       "description": "Radio Valencia - Toda la información valenciana",
       "category": "REGIONAL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cadena-ser-valencia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cadenaser.com&sz=128"
     },
     {
       "id": "cadena-ser-galicia",
@@ -890,7 +889,7 @@
       "genre": "Actualidade de Galicia",
       "description": "Radio Galicia - Toda a actualidade galega",
       "category": "REGIONAL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cadena-ser-galicia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cadenaser.com&sz=128"
     },
     {
       "id": "onda-cero-valencia",
@@ -899,7 +898,7 @@
       "genre": "Información Comunitat Valenciana",
       "description": "La actualidad valenciana con rigor y cercanía",
       "category": "REGIONAL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/onda-cero-valencia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ondacero.es&sz=128"
     },
     {
       "id": "cadena-ser-madrid",
@@ -908,7 +907,7 @@
       "genre": "Actualidad de Madrid",
       "description": "La actualidad de la Comunidad de Madrid",
       "category": "REGIONAL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cadena-ser-madrid.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cadenaser.com&sz=128"
     },
     {
       "id": "spektra-fm-valencia",
@@ -917,7 +916,7 @@
       "genre": "Música & Cultura Valenciana",
       "description": "La radio de la música en Valencia",
       "category": "REGIONAL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/spektra-fm-valencia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=spektrafm.com&sz=128"
     },
     {
       "id": "radio-popular-bilbao",
@@ -926,7 +925,7 @@
       "genre": "Herri Irratia / Bizkaia",
       "description": "Radio Popular de Bilbao - Herri Irratia",
       "category": "REGIONAL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-popular-bilbao.png"
+      "logoUrl": "https://radioalmaina.org/wp-content/uploads/2023/10/cropped-logo_radio_almaina-1-180x180.png"
     },
     {
       "id": "ibiza-sonica",
@@ -935,7 +934,7 @@
       "genre": "Deep House / Tech House",
       "description": "Pioneros de la música electrónica en directo desde Ibiza.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ibiza-sonica.png"
+      "logoUrl": "file:///android_asset/logos/ibiza-sonica.png"
     },
     {
       "id": "pure-ibiza-radio",
@@ -944,7 +943,7 @@
       "genre": "Deep House & Underground",
       "description": "Auténtico sonido Deep House y cultura underground de Ibiza.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pure-ibiza-radio.png"
+      "logoUrl": "file:///android_asset/logos/pure-ibiza-radio.png"
     },
     {
       "id": "beachgrooves-radio",
@@ -953,7 +952,7 @@
       "genre": "Deep House & Nu Disco",
       "description": "Música Deep House y ritmos de playa desde Marbella e Ibiza.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/beachgrooves-radio.png"
+      "logoUrl": "file:///android_asset/logos/beachgrooves-radio.png"
     },
     {
       "id": "ibiza-live-radio",
@@ -962,7 +961,7 @@
       "genre": "Deep House & Melodic Techno",
       "description": "Sesiones en directo de Deep House y DJ sets desde Ibiza.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ibiza-live-radio.png"
+      "logoUrl": "file:///android_asset/logos/ibiza-live-radio.png"
     },
     {
       "id": "blue-marlin-ibiza",
@@ -971,7 +970,7 @@
       "genre": "Deep House & Beach Club",
       "description": "El sonido exclusivo del beach club más famoso de Cala Jondal.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/blue-marlin-ibiza.png"
+      "logoUrl": "file:///android_asset/logos/blue-marlin-ibiza.png"
     },
     {
       "id": "openlab-radio",
@@ -980,7 +979,7 @@
       "genre": "Deep Beats & Electro House",
       "description": "Música electrónica de vanguardia, Deep House y arte sonoro.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/openlab-radio.png"
+      "logoUrl": "file:///android_asset/logos/openlab-radio.png"
     },
     {
       "id": "loca-fm-house",
@@ -989,7 +988,7 @@
       "genre": "Electro House & Club",
       "description": "Canal temático 100% dedicado al mejor House y Electro House.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/loca-fm-house.png"
+      "logoUrl": "file:///android_asset/logos/loca-fm-house.png"
     },
     {
       "id": "loca-fm-techhouse",
@@ -998,7 +997,7 @@
       "genre": "Tech House & Electro Beats",
       "description": "El Tech House más contundente y enérgico de la escena de clubs.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/loca-fm-techhouse.png"
+      "logoUrl": "file:///android_asset/logos/loca-fm-techhouse.png"
     },
     {
       "id": "ibiza-x-radio",
@@ -1007,7 +1006,7 @@
       "genre": "Deep House & Club Anthems",
       "description": "Deep House non-stop y ritmos de los mejores clubs de Ibiza.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ibiza-x-radio.png"
+      "logoUrl": "file:///android_asset/logos/ibiza-x-radio.png"
     },
     {
       "id": "radio-vilasound-ibiza",
@@ -1016,7 +1015,7 @@
       "genre": "Underground Deep House",
       "description": "Emisora underground de Ibiza con sesiones exclusivas de Deep House.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-vilasound-ibiza.png"
+      "logoUrl": "file:///android_asset/logos/radio-vilasound-ibiza.png"
     },
     {
       "id": "ibiza-global-classics",
@@ -1025,7 +1024,7 @@
       "genre": "Classic House & Electronic",
       "description": "Los grandes himnos del House y la historia electrónica de Ibiza.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ibiza-global-classics.png"
+      "logoUrl": "file:///android_asset/logos/ibiza-global-classics.png"
     },
     {
       "id": "fresh-radio",
@@ -1034,7 +1033,7 @@
       "genre": "Electro House & Club",
       "description": "Electro House fresco, EDM y novedades de baile en España.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/fresh-radio.png"
+      "logoUrl": "file:///android_asset/logos/fresh-radio.png"
     },
     {
       "id": "babyradio-es",
@@ -1043,7 +1042,7 @@
       "genre": "Infantil & Canciones",
       "description": "La primera radio infantil de España con cuentos, canciones y aprendizaje.",
       "category": "KIDS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/babyradio-es.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=babyradio.es&sz=128"
     },
     {
       "id": "babyradio-mx",
@@ -1052,7 +1051,7 @@
       "genre": "Música para niños y bebés",
       "description": "Contenido educativo, nanas y diversión para los más pequeños.",
       "category": "KIDS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/babyradio-mx.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=babyradio.es&sz=128"
     },
     {
       "id": "radio-disney-ar",
@@ -1061,7 +1060,7 @@
       "genre": "Música familiar & Teen Pop",
       "description": "Éxitos pop, entretenimiento familiar y conexión con la audiencia juvenil.",
       "category": "KIDS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-disney-ar.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiodisney.disneylatino.com&sz=128"
     },
     {
       "id": "radio-disney-mx",
@@ -1070,7 +1069,7 @@
       "genre": "Pop infantil y juvenil",
       "description": "Lo mejor de Disney y el pop en español para toda la familia.",
       "category": "KIDS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-disney-mx.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiodisney.disneylatino.com&sz=128"
     },
     {
       "id": "rne-radio-5",
@@ -1079,7 +1078,7 @@
       "genre": "24 Horas Información",
       "description": "El canal informativo continuo de Radio Nacional de España.",
       "category": "NEWS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rne-radio-5.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=rtve.es&sz=128"
     },
     {
       "id": "radio-intereconomia",
@@ -1088,7 +1087,7 @@
       "genre": "Economía, Noticias & Opinión",
       "description": "Líder en información económica, mercados financieros y actualidad política.",
       "category": "NEWS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-intereconomia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=intereconomia.com&sz=128"
     },
     {
       "id": "cadena-3-argentina",
@@ -1097,7 +1096,7 @@
       "genre": "Noticias & Actualidad Federal",
       "description": "La gran cadena de noticias y debate nacional de Argentina.",
       "category": "NEWS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cadena-3-argentina.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cadena3.com&sz=128"
     },
     {
       "id": "radio-cooperativa-cl",
@@ -1106,7 +1105,7 @@
       "genre": "Noticias, Opinión & Debate",
       "description": "La emisora de noticias más influyente y creíble de Chile.",
       "category": "NEWS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-cooperativa-cl.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cooperativa.cl&sz=128"
     },
     {
       "id": "radio-exitosa-pe",
@@ -1115,7 +1114,7 @@
       "genre": "Noticias & Radio Popular",
       "description": "La voz informativa de mayor sintonía y cobertura en todo el Perú.",
       "category": "NEWS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-exitosa-pe.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=exitosanoticias.pe&sz=128"
     },
     {
       "id": "radio-formula-mx",
@@ -1124,7 +1123,7 @@
       "genre": "Noticias, Política & Opinión",
       "description": "La cadena líder de noticias, debate político y análisis en México.",
       "category": "NEWS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-formula-mx.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radioformula.com.mx&sz=128"
     },
     {
       "id": "radio-continental-ar",
@@ -1133,7 +1132,7 @@
       "genre": "Información & Periodismo",
       "description": "Emisora histórica de noticias, periodismo y opinión en AM 590.",
       "category": "NEWS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-continental-ar.png"
+      "logoUrl": "https://cadenaser.com/pf/resources/img/favicon.png?d=320"
     },
     {
       "id": "ibiza-fm",
@@ -1142,7 +1141,7 @@
       "genre": "Afro House & Deep House",
       "description": "Sesiones exclusivas de Deep House y ritmos afro desde la isla blanca.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ibiza-fm.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ibiza.fm&sz=128"
     },
     {
       "id": "radio-ibizing",
@@ -1151,7 +1150,7 @@
       "genre": "Afro House & Deep Club",
       "description": "Lo más selecto del House elegante y Deep Tech de Ibiza.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-ibizing.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ibizing.com&sz=128"
     },
     {
       "id": "deep-nu-house",
@@ -1160,7 +1159,7 @@
       "genre": "Deep House & Organic House",
       "description": "Melodías profundas, ritmos orgánicos y deep house envolvente.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/deep-nu-house.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=deepnuhouse.com&sz=128"
     },
     {
       "id": "ibiza-world-club-tour",
@@ -1169,7 +1168,7 @@
       "genre": "Electro House & Club Mixes",
       "description": "Sets de DJ internacionales y sonidos de los mega-clubs de Ibiza.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ibiza-world-club-tour.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ibizaworldclubtour.com&sz=128"
     },
     {
       "id": "dale-radio-ibiza",
@@ -1178,7 +1177,7 @@
       "genre": "Deep House & Dance Pop",
       "description": "Deep house rítmico, afrobeat y dance pop de vanguardia.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/dale-radio-ibiza.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=daleradio.es&sz=128"
     },
     {
       "id": "europa-fm",
@@ -1187,7 +1186,7 @@
       "genre": "Pop / Top 40 Hits",
       "description": "Los números uno del pop internacional y nacional en España.",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/europa-fm.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=europafm.com&sz=128"
     },
     {
       "id": "la-ke-buena",
@@ -1196,7 +1195,7 @@
       "genre": "Regional Mexicano & Cumbia",
       "description": "¡Aquí suena La Ke Buena! Éxitos de banda, norteño y cumbia.",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/la-ke-buena.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=kebuena.com.mx&sz=128"
     },
     {
       "id": "la-2x4-tango",
@@ -1205,7 +1204,7 @@
       "genre": "Tango & Milonga",
       "description": "La única radio de tango del mundo, transmitiendo desde Buenos Aires.",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/la-2x4-tango.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=buenosaires.gob.ar&sz=128"
     },
     {
       "id": "radio-teletaxi",
@@ -1214,7 +1213,7 @@
       "genre": "Copla, Flamenco & Española",
       "description": "La emisora popular por excelencia de la canción española y el flamenco.",
       "category": "ESPANOLA",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-teletaxi.png"
+      "logoUrl": "https://cdn-profiles.tunein.com/s303658/images/logod.png"
     },
     {
       "id": "futurock-argentina",
@@ -1223,7 +1222,7 @@
       "genre": "Rock Alternativo & Indie",
       "description": "Radio independiente con lo mejor del rock argentino y latinoamericano.",
       "category": "ROCK",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/futurock-argentina.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=futurock.fm&sz=128"
     },
     {
       "id": "costa-del-mar-chillout-mobile",
@@ -1232,7 +1231,7 @@
       "genre": "Chillout, Lounge & Ambient",
       "description": "Pura relajación mediterránea y puesta de sol musical.",
       "category": "JAZZ_CHILL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/costa-del-mar-chillout-mobile.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=costadelmar-radio.com&sz=128"
     },
     {
       "id": "calimbre-radio",
@@ -1241,7 +1240,7 @@
       "genre": "Latin House & Tech House",
       "description": "El mejor sonido Latin House y Tech House de España.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/calimbre-radio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=calimbreradio.com&sz=128"
     },
     {
       "id": "latin-house-radio",
@@ -1250,7 +1249,7 @@
       "genre": "Latin House & Tribal Grooves",
       "description": "Ritmos de percusión latina, tribal house y vibras cálidas.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/latin-house-radio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=technolovers.fm&sz=128"
     },
     {
       "id": "house-radio-spain",
@@ -1259,7 +1258,7 @@
       "genre": "Club & Electro House",
       "description": "Música house electrónica non-stop desde las mejores pistas de baile.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/house-radio-spain.png"
+      "logoUrl": "https://cdn-profiles.tunein.com/s269847/images/logod.jpg"
     },
     {
       "id": "fiesta-fm-dance",
@@ -1268,7 +1267,7 @@
       "genre": "Latino Dance & House Fiesta",
       "description": "La combinación perfecta entre fiesta latina y ritmos dance.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/fiesta-fm-dance.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=fiestafm.es&sz=128"
     },
     {
       "id": "panda-radio-infantil",
@@ -1277,7 +1276,7 @@
       "genre": "Música para niños y juegos",
       "description": "Canciones infantiles, cuentos divertidos y entretenimiento para niños.",
       "category": "KIDS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/panda-radio-infantil.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radiopanda.com.ar&sz=128"
     },
     {
       "id": "magic-kids-fm",
@@ -1286,7 +1285,7 @@
       "genre": "Canciones infantiles y series",
       "description": "Música infantil, clásicos de animación y diversión para la familia.",
       "category": "KIDS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/magic-kids-fm.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=magickids.com.ar&sz=128"
     },
     {
       "id": "pirinola-radio",
@@ -1295,7 +1294,7 @@
       "genre": "Cuentos infantiles y diversión",
       "description": "Radio infantil educativa de Chile con música, historias y cuentos.",
       "category": "KIDS",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pirinola-radio.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=pirinolaradio.cl&sz=128"
     },
     {
       "id": "fm-dos-chile",
@@ -1304,7 +1303,7 @@
       "genre": "Pop romántico y éxitos latinos",
       "description": "La radio de los dos: el pop romántico y los grandes éxitos de Chile.",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/fm-dos-chile.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=fmdos.cl&sz=128"
     },
     {
       "id": "radio-activa-chile",
@@ -1313,7 +1312,7 @@
       "genre": "Pop juvenil y ritmo latino",
       "description": "Solo éxitos: pop, baile y energía para mantenerte activo todo el día.",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-activa-chile.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=radioactiva.cl&sz=128"
     },
     {
       "id": "los40-barranquilla",
@@ -1322,7 +1321,7 @@
       "genre": "Éxitos pop y música juvenil",
       "description": "Todos los éxitos del pop nacional e internacional desde Colombia.",
       "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/los40-barranquilla.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=los40.com.co&sz=128"
     },
     {
       "id": "tropical-100-salsa",
@@ -1331,7 +1330,7 @@
       "genre": "Salsa clásica y brava",
       "description": "Los maestros de la salsa: Héctor Lavoe, Celia Cruz, Willie Colón y más.",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/tropical-100-salsa.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=tropical100.com&sz=128"
     },
     {
       "id": "bachata-fm",
@@ -1340,7 +1339,7 @@
       "genre": "Bachata romántica 24/7",
       "description": "El sentimiento de la bachata dominicana directo a tu corazón.",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/bachata-fm.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=bachatafm.com&sz=128"
     },
     {
       "id": "caribe-rumba",
@@ -1349,7 +1348,7 @@
       "genre": "Rumba, merengue y sabor caribeño",
       "description": "Pura fiesta latina, merengue y rumba tropical de Colombia.",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/caribe-rumba.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=cariberumba.com&sz=128"
     },
     {
       "id": "candela-cumbia",
@@ -1358,7 +1357,7 @@
       "genre": "Cumbia, banda y fiesta latina",
       "description": "Ritmo imparable de cumbia mexicana, sonidera y baile.",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/candela-cumbia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=candelaradio.com&sz=128"
     },
     {
       "id": "radio-alegria-cumbia",
@@ -1367,7 +1366,7 @@
       "genre": "Cumbia villera y cuarteto",
       "description": "La emisora histórica de la movida tropical y cumbia argentina.",
       "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-alegria-cumbia.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=alegriafm.com.ar&sz=128"
     },
     {
       "id": "loca-ambient",
@@ -1376,7 +1375,7 @@
       "genre": "Ambient & Atmósferas profundas",
       "description": "Espacio de calma, música ambiental y paisajes sonoros inmersivos.",
       "category": "JAZZ_CHILL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/loca-ambient.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=locafm.com&sz=128"
     },
     {
       "id": "loca-chillout",
@@ -1385,7 +1384,7 @@
       "genre": "Chillout balear y sunset beats",
       "description": "Sesiones relajantes para desconectar con el espíritu de Ibiza.",
       "category": "JAZZ_CHILL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/loca-chillout.png"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=locafm.com&sz=128"
     },
     {
       "id": "chocolate-fm-calidad-móvil-low",
@@ -1393,7 +1392,7 @@
       "streamUrl": "http://streaming5.elitecomunicacion.es:8082/live32.aac",
       "genre": "Chr",
       "description": "Chr station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/chocolate-fm-calidad-móvil-low.png",
+      "logoUrl": "https://chocolatefm.com/radio-browser.png",
       "category": "POP"
     },
     {
@@ -1402,7 +1401,7 @@
       "streamUrl": "https://adhandler.kissfmradio.cires21.com/get_link?url=https%3A%2F%2Fbbhitfm.kissfmradio.cires21.com%2Fbbhitfm.mp3",
       "genre": "Musica Popular",
       "description": "Musica Popular station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/hit-radio.png",
+      "logoUrl": "",
       "category": "POP"
     },
     {
@@ -1411,7 +1410,7 @@
       "streamUrl": "https://stream.zeno.fm/aq899a53rs8uv",
       "genre": "Pop",
       "description": "Pop station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/kiss-music-fm.png",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/9/102759.v2.png",
       "category": "POP"
     },
     {
@@ -1420,7 +1419,7 @@
       "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CAT_SC",
       "genre": "Adult Contemporary",
       "description": "Adult Contemporary station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/los-40-catalunya.png",
+      "logoUrl": "https://los40es00.epimg.net/iconos/v1.x/v1.0/touch-apple.png",
       "category": "POP"
     },
     {
@@ -1429,7 +1428,7 @@
       "streamUrl": "https://axarquia.emisiononline.es/radio/8040/radio.mp3",
       "genre": "70S",
       "description": "70S station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-moscatel-1071-fm-axarquí.png",
+      "logoUrl": "",
       "category": "POP"
     },
     {
@@ -1438,7 +1437,7 @@
       "streamUrl": "http://51.255.235.165:5092/;",
       "genre": "Blues",
       "description": "Blues station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/qfm.png",
+      "logoUrl": "",
       "category": "LATINO"
     },
     {
@@ -1447,7 +1446,7 @@
       "streamUrl": "http://server9.emitironline.com:8200/stream",
       "genre": "Latin Music",
       "description": "Latin Music station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-líder.png",
+      "logoUrl": "",
       "category": "LATINO"
     },
     {
@@ -1456,7 +1455,7 @@
       "streamUrl": "http://185.23.192.118:8012/;",
       "genre": "Entretenimiento",
       "description": "Entretenimiento station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/chanquete-costa-del-sol-1052-f.png",
+      "logoUrl": "",
       "category": "LATINO"
     },
     {
@@ -1465,7 +1464,7 @@
       "streamUrl": "https://streamer.radio.co/s00c7ec6fa/listen",
       "genre": "Latin",
       "description": "Latin station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/gladys-palmera-latin-fresh.png",
+      "logoUrl": "",
       "category": "LATINO"
     },
     {
@@ -1474,7 +1473,7 @@
       "streamUrl": "https://stream.integracionvirtual.com/proxy/laclavestereo?mp=/stream",
       "genre": "Musica Latinoamericana",
       "description": "Musica Latinoamericana station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/la-clave-stereo-936.png",
+      "logoUrl": "https://i0.wp.com/laclavestereo.es/wp-content/uploads/2023/02/favicon.png?resize=150%2C150&ssl=1",
       "category": "LATINO"
     },
     {
@@ -1483,7 +1482,7 @@
       "streamUrl": "https://streaming2.elitecomunicacion.es:8630/stream?type=.mp3",
       "genre": "Fandangos",
       "description": "Fandangos station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/onda-sevilla-radio.png",
+      "logoUrl": "",
       "category": "ESPANOLA"
     },
     {
@@ -1492,7 +1491,7 @@
       "streamUrl": "https://axarquia.emisiononline.es/radio/8020/radio.mp3",
       "genre": "50S",
       "description": "50S station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/energía-flamenca.png",
+      "logoUrl": "https://axarquia.emisiononline.es/api/station/1/art/f749a55bc6c0fef98d8bf118-1677268114.jpg",
       "category": "ESPANOLA"
     },
     {
@@ -1501,7 +1500,7 @@
       "streamUrl": "http://srv0435.lcinternet.com:9522/stream",
       "genre": "Flamenco",
       "description": "Flamenco station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-unión-catalunya.png",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/3/4253.v2.png",
       "category": "ESPANOLA"
     },
     {
@@ -1510,7 +1509,7 @@
       "streamUrl": "https://sonic.mediatelekom.net/8534/;",
       "genre": "Flamenco",
       "description": "Flamenco station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/flamenco-fm.png",
+      "logoUrl": "",
       "category": "ESPANOLA"
     },
     {
@@ -1519,7 +1518,7 @@
       "streamUrl": "https://stream.zeno.fm/z9fm6v2d6ehvv",
       "genre": "Bachata",
       "description": "Bachata station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/deluxe-radio-flamenco-flow.png",
+      "logoUrl": "",
       "category": "ESPANOLA"
     },
     {
@@ -1528,7 +1527,7 @@
       "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC",
       "genre": "Dance",
       "description": "Dance station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/los-40-dance.png",
+      "logoUrl": "https://recursosweb.prisaradio.com/fotos/original/010002753887.png",
       "category": "DANCE"
     },
     {
@@ -1537,7 +1536,7 @@
       "streamUrl": "http://node-19.zeno.fm/471az1pu2nhvv?rj-ttl=5&aw_0_req_lsid=47ff91dffd57dbf75dd0fb53d70887a6&acu-uid=592123274268&bsw-uid=821f026b-0bba-437a-8608-4175e0f8681a&amb-uid=4433801850266558616&rj-tok=AAABgvsOIBIA01PqCt44uBvX-A&aw-uid=7d8ef8fede4e9d48810209d9211a4b12&dyn-uid=&dbm-uid=CAESEE2_JyH-nO_DIddQW1whFfI&mm-uid=ef936263-16b7-4900-8f84-e3367baa5653&triton-uid=cookie%3Ae618ff5c-77ba-49f3-ac6e-b9c6b093d00f&zs=l4i70_8iS4m6nNOBdKq6LA&an-uid=4758170041402249417",
       "genre": "90S",
       "description": "90S station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/remember-vip-radio.png",
+      "logoUrl": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/apple-icon-120x120.png",
       "category": "DANCE"
     },
     {
@@ -1546,7 +1545,7 @@
       "streamUrl": "http://holidaygym.emitironline.com/",
       "genre": "Dance",
       "description": "Dance station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/holiday-gym-fm.png",
+      "logoUrl": "",
       "category": "DANCE"
     },
     {
@@ -1555,7 +1554,7 @@
       "streamUrl": "https://sm1.streamingmovil.com:2199/proxy/webrr?mp=/WEB",
       "genre": "Dance Music",
       "description": "Dance Music station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/remember-radio.png",
+      "logoUrl": "https://cdn-profiles.tunein.com/s219117/images/logod.jpg",
       "category": "DANCE"
     },
     {
@@ -1564,7 +1563,7 @@
       "streamUrl": "https://dhits.frilab.com:8443/dhits",
       "genre": "Dance",
       "description": "Dance station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/digital-hits-fm.png",
+      "logoUrl": "",
       "category": "DANCE"
     },
     {
@@ -1573,7 +1572,7 @@
       "streamUrl": "http://5.135.183.124:8207/stream",
       "genre": "Pop",
       "description": "Pop station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/hola-957-fm-1-costa-calma.png",
+      "logoUrl": "",
       "category": "ROCK"
     },
     {
@@ -1582,7 +1581,7 @@
       "streamUrl": "http://streaming2.elitecomunicacion.es:8220//stream?type=.mp3",
       "genre": "90S",
       "description": "90S station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/la-mega-radio.png",
+      "logoUrl": "https://www.lamegamalaga.es/favicon.ico",
       "category": "ROCK"
     },
     {
@@ -1591,7 +1590,7 @@
       "streamUrl": "http://server10.emitironline.com:8032/",
       "genre": "Pop",
       "description": "Pop station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pepe-radio.png",
+      "logoUrl": "",
       "category": "ROCK"
     },
     {
@@ -1600,7 +1599,7 @@
       "streamUrl": "https://uk1.streamingpulse.com/ssl/inolvidablefm",
       "genre": "Oldies",
       "description": "Oldies station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/inolvidable-fm.png",
+      "logoUrl": "",
       "category": "ROCK"
     },
     {
@@ -1609,7 +1608,7 @@
       "streamUrl": "https://eu8.fastcast4u.com/proxy/almeria2?mp=/1",
       "genre": "British",
       "description": "British station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/spectrum-fm-costa-almeria.png",
+      "logoUrl": "",
       "category": "ROCK"
     },
     {
@@ -1618,7 +1617,7 @@
       "streamUrl": "https://freefm80.radioca.st/",
       "genre": "#80S",
       "description": "#80S station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/free-fm-80s.png",
+      "logoUrl": "https://freefmworld.com/assets/img/freefmworld-logo-oficial.jpg",
       "category": "RETRO"
     },
     {
@@ -1627,7 +1626,7 @@
       "streamUrl": "https://ais-sa2.cdnstream1.com/2447_96.aac",
       "genre": "70S",
       "description": "70S station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/_funky-corner-radio-spain.png",
+      "logoUrl": "",
       "category": "RETRO"
     },
     {
@@ -1636,7 +1635,7 @@
       "streamUrl": "https://formula10musica.stream.laut.fm/formula10musica",
       "genre": "80S",
       "description": "80S station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/formula-10-musica.png",
+      "logoUrl": "",
       "category": "RETRO"
     },
     {
@@ -1645,7 +1644,7 @@
       "streamUrl": "https://s41.myradiostream.com:33604/;",
       "genre": "80S",
       "description": "80S station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/80s-super-dancefloor.png",
+      "logoUrl": "",
       "category": "RETRO"
     },
     {
@@ -1654,7 +1653,7 @@
       "streamUrl": "https://live.streamthe.world/absolutehits",
       "genre": "80S",
       "description": "80S station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/80s-90s-absolute-hits.png",
+      "logoUrl": "https://mytuner-radio.com/favicon.ico",
       "category": "RETRO"
     },
     {
@@ -1663,7 +1662,7 @@
       "streamUrl": "http://livestreaming9.esradio.fm/aaclive32",
       "genre": "News",
       "description": "News station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/esradio_aac.png",
+      "logoUrl": "",
       "category": "NEWS"
     },
     {
@@ -1672,7 +1671,7 @@
       "streamUrl": "https://stream-280.surfernetwork.com/7ywx2u45vv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3eXd4MnU0NXZ2OHV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im5lV0ktREoyUk5LT2Rpa3hXRG1CLXciLCJpYXQiOjE3OTQ4OTA4MzQsImV4cCI6MTc5NDg5MDg5NH0.maTiy00TtY1KkpyR9QVFdLZ7F3JLTxX96fmI_8XG5kY",
       "genre": "Información",
       "description": "Información station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-españa.png",
+      "logoUrl": "https://cdn.onlineradiobox.com/img/l/9/109189.v2.png",
       "category": "NEWS"
     },
     {
@@ -1681,7 +1680,7 @@
       "streamUrl": "https://d131.rndfnk.com/star/crtve/rne5/main/mp3/128/stream.mp3?aggregator=tunein&cid=01GEP4MW5CAHPYP1EXHVKWFJ8W&sid=2OeE42hivuba6dTGvjnMGjKByQe&token=cdczXcnimVx4AY4iamqYbTMdu3cK7oBxmS2UQN9cWc0&tvf=pdPcDBxuVxdkMTMxLnJuZGZuay5jb20",
       "genre": "News",
       "description": "News station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-nacional-de-españa-radio.png",
+      "logoUrl": "https://img2.rtve.es/css//rtve.2021/i/rtve-logos/logos_cadenas/radio-5_color.svg",
       "category": "NEWS"
     },
     {
@@ -1690,7 +1689,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_MES_1.mp3",
       "genre": "Cultural",
       "description": "Cultural station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rac1-1.png",
+      "logoUrl": "https://www.rac1.cat/apple-touch-icon-120x120.png",
       "category": "NEWS"
     },
     {
@@ -1699,7 +1698,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_BARCELONA.mp3",
       "genre": "Entertainment",
       "description": "Entertainment station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cadena-ser-ràdio-barcelona.png",
+      "logoUrl": "https://cadenaser00.epimg.net/favicon.png",
       "category": "NEWS"
     },
     {
@@ -1708,7 +1707,7 @@
       "streamUrl": "http://s3.yesstreaming.net:7014/stream",
       "genre": "Eclectic",
       "description": "Eclectic station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/talk-radio-europe.png",
+      "logoUrl": "",
       "category": "SPORT"
     },
     {
@@ -1717,7 +1716,7 @@
       "streamUrl": "http://malagafm.streaming-pro.com:8130/malagafmmobile",
       "genre": "Live Sports",
       "description": "Live Sports station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-marca-málaga.png",
+      "logoUrl": "",
       "category": "SPORT"
     },
     {
@@ -1726,7 +1725,7 @@
       "streamUrl": "http://streaming.radioesport914.com:8000/stream",
       "genre": "Live Sports",
       "description": "Live Sports station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-esport-941.png",
+      "logoUrl": "",
       "category": "SPORT"
     },
     {
@@ -1735,7 +1734,7 @@
       "streamUrl": "https://ztnr.rtve.es/ztnr/1712295.m3u8",
       "genre": "Deportes",
       "description": "Deportes station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/tdp-tv.png",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Teledeporte.svg/1200px-Teledeporte.svg.png",
       "category": "SPORT"
     },
     {
@@ -1744,7 +1743,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_ZAMORA.mp3",
       "genre": "Advertising",
       "description": "Advertising station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cadena-ser-radio-zamora.png",
+      "logoUrl": "https://cadenaser.com/pf/resources/img/favicon.png?d=325",
       "category": "SPORT"
     },
     {
@@ -1753,7 +1752,7 @@
       "streamUrl": "https://stream.zeno.fm/1q3dwmd6yf8uv",
       "genre": "Classical",
       "description": "Classical station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/hitz-90s-fm.png",
+      "logoUrl": "",
       "category": "CLASSICAL"
     },
     {
@@ -1762,7 +1761,7 @@
       "streamUrl": "https://stream.tunerplay.com/radio/8010/adagioradioHD.mp3",
       "genre": "Classical",
       "description": "Classical station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/adagio-radio-hd.png",
+      "logoUrl": "https://static.wixstatic.com/media/d466c9_91c8e281e4a24260996aaa6009cabd5c~mv2.png/v1/fill/w_320,h_314,al_c,q_85,usm_4.00_1.00_0.00/adagio3.webp",
       "category": "CLASSICAL"
     },
     {
@@ -1771,7 +1770,7 @@
       "streamUrl": "http://stream.zeno.fm/4vwgvyq82k8uv",
       "genre": "Arabic",
       "description": "Arabic station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-del-hogar-de-la-brisa.png",
+      "logoUrl": "",
       "category": "CLASSICAL"
     },
     {
@@ -1780,7 +1779,7 @@
       "streamUrl": "https://stream.zeno.fm/x5jlpogsaedvv",
       "genre": "#Classic",
       "description": "#Classic station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/free-fm-classical.png",
+      "logoUrl": "https://lh4.googleusercontent.com/HfSLz552RQMB4g9q6nhDjNu7hxXICfX57tNy2RUYcrwMjZUhe3HeSIi5wChCRg3tdSlommLVX0UieP5n8J8L4vpKyXq3Xqv74FTyuwLmV3vrKOywjPY1zxgxG8d-Wp7K_A=w1280",
       "category": "CLASSICAL"
     },
     {
@@ -1789,7 +1788,7 @@
       "streamUrl": "https://stream.zeno.fm/mqk26vrxshstv",
       "genre": "Classical",
       "description": "Classical station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/xing-liming-palace-fenghuang-f.png",
+      "logoUrl": "https://zeno.fm/_ipx/_/https://images.zeno.fm/0qBSkNIB6RjXz4bKTpWhgOzgXzlAMC93B4CwnWmHYuE/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvOTkyYjE4ZTEtMzkzNy00OTk4LTk1ZjQtOTRjNDhjZmZlYzgyL2ltYWdlLz91PTE3MzQ4OTAxNDgwMDA.webp",
       "category": "CLASSICAL"
     },
     {
@@ -1798,7 +1797,7 @@
       "streamUrl": "http://radioradio.es:8000/stream",
       "genre": "Bossa",
       "description": "Bossa station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-radio-network.png",
+      "logoUrl": "",
       "category": "JAZZ_CHILL"
     },
     {
@@ -1807,7 +1806,7 @@
       "streamUrl": "https://stream-57.zeno.fm/w3phtkukfg8uv?zs=90IfdbcARnS99_b8RaX9sQ&acu-uid=736851429618&dyn-uid=&an-uid=0&mm-uid=a42b63d5-b9eb-4f00-9692-60c79195c3a4&triton-uid=cookie%3A7e5c2d9b-9c30-46f6-b8b4-0354fd4dd340&amb-uid=3916839388731891724",
       "genre": "Smooth Jazz",
       "description": "Smooth Jazz station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/smooth-jazz-classics-by-cloud.png",
+      "logoUrl": "https://img.sedoparking.com/templates/logos/sedo_logo.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -1816,7 +1815,7 @@
       "streamUrl": "https://jazzcrusader.stream.laut.fm/jazzcrusader",
       "genre": "Acid Jazz",
       "description": "Acid Jazz station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/jazz-crusader.png",
+      "logoUrl": "https://scontent-mty2-1.xx.fbcdn.net/v/t39.30808-6/475450305_594017990055290_4591500008743388319_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=Mu6SJyDo4t0Q7kNvgHfBg_v&_nc_oc=Adj9R7tSc5BBPlH57UC62f-Cnh86xgf2TC6UTQ0HAy3M6wn8uV-mZHL8kf1JEWZYuGc&_nc_zt=23&_nc_ht=scontent-mty2-1.xx&_nc_gid=AnMUs15mvAfbM0p04F0wfae&oh=00_AYE0WOGyxLt7E42lVR-Qhx_Bu3GZi9uvSA5m13PRKBmw_g&oe=67D3CA98",
       "category": "JAZZ_CHILL"
     },
     {
@@ -1825,7 +1824,7 @@
       "streamUrl": "https://server31435.streamplus.de/;stream.mp3",
       "genre": "Bossa Nova",
       "description": "Bossa Nova station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/deliciousbeach-formentera-loun.png",
+      "logoUrl": "https://www.facebook.com/photo/?fbid=329078695877906&set=a.329078679211241",
       "category": "JAZZ_CHILL"
     },
     {
@@ -1834,7 +1833,7 @@
       "streamUrl": "https://stream.aiir.com/7dsjltmny8cvv",
       "genre": "Smooth Jazz",
       "description": "Smooth Jazz station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/jfk-radio-ibiza.png",
+      "logoUrl": "https://jfkibiza.es/wp-content/uploads/2024/07/logo-retina.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -1843,7 +1842,7 @@
       "streamUrl": "https://stream.rubostudio.es/listen/cat/radio.mp3",
       "genre": "Catalan Music",
       "description": "Catalan Music station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/fórmula-cat.png",
+      "logoUrl": "https://stream.rubostudio.es/static/img/station_logos/b926514348c8411eaf916830babfca75.jpg",
       "category": "REGIONAL"
     },
     {
@@ -1852,7 +1851,7 @@
       "streamUrl": "https://dispatcher.rndfnk.com/crtve/rne1/gal/mp3/high",
       "genre": "Galicia",
       "description": "Galicia broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rne-radio-1-galicia.png",
+      "logoUrl": "",
       "category": "REGIONAL"
     },
     {
@@ -1861,7 +1860,7 @@
       "streamUrl": "https://f141.rndfnk.com/star/crtve/rne5/lcg/mp3/128/stream.mp3?cid=01GEP53FAF08XXF9WHNDFYA8SJ&sid=3MD6CEqaVfsmg86gi9pruMpVu48&token=StY61jNCuYM_Ma7at3kv7LT0AA0iJ5g9GOq00Tjm7xE&tvf=4bKuQtK-6BhmMTQxLnJuZGZuay5jb20",
       "genre": "Galicia",
       "description": "Galicia broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rne-radio-5-galicia.png",
+      "logoUrl": "",
       "category": "REGIONAL"
     },
     {
@@ -1870,7 +1869,7 @@
       "streamUrl": "https://live.radiovoz.es/mp3/stream_santiago.mp3?source=web&JSESSIONID=B2F48ECDF937FC52DF9C6620C5562234&station=7&dial=Santiago_de_Compostela",
       "genre": "Galicia",
       "description": "Galicia broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-voz-compostela.png",
+      "logoUrl": "",
       "category": "REGIONAL"
     },
     {
@@ -1879,7 +1878,7 @@
       "streamUrl": "https://crtvg-radiogalega-musica-hls.flumotion.cloud/playlist.m3u8",
       "genre": "Galicia",
       "description": "Galicia broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-galega-música.png",
+      "logoUrl": "https://d1oldvcs710rcb.cloudfront.net/fly/65d34d426dcc48cd806b5d7cbf038e3b.png",
       "category": "REGIONAL"
     },
     {
@@ -1888,7 +1887,7 @@
       "streamUrl": "https://crtvg-songalicia-hls.flumotion.cloud/chunklist_b300000.m3u8",
       "genre": "Galicia",
       "description": "Galicia broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/son-galicia-radio.png",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Son_Galicia_Radio_%28CRTVG%29.png",
       "category": "REGIONAL"
     },
     {
@@ -1897,7 +1896,7 @@
       "streamUrl": "http://14623.live.streamtheworld.com:3690/XHMOFMAAC_SC",
       "genre": "Morelia",
       "description": "Morelia broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/xhmo-fm-939-radio-disney-morel.png",
+      "logoUrl": "",
       "category": "KIDS"
     },
     {
@@ -1906,7 +1905,7 @@
       "streamUrl": "http://15053.live.streamtheworld.com/XHPOPFMAAC_SC",
       "genre": "Ciudad Mexico",
       "description": "Ciudad Mexico broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/xhpop-fm-993-radio-disney-mexi.png",
+      "logoUrl": "",
       "category": "KIDS"
     },
     {
@@ -1915,7 +1914,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHTOMFMAAC.aac",
       "genre": "102.1 Fm",
       "description": "102.1 Fm broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-disney-toluca-1021-fm-xh.png",
+      "logoUrl": "https://mx.radiodisney.com/favicon.ico",
       "category": "KIDS"
     },
     {
@@ -1924,7 +1923,7 @@
       "streamUrl": "http://26423.live.streamtheworld.com/XHMEFMAAC_SC",
       "genre": "Pop",
       "description": "Pop broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/xhme-fm-895-radio-disney-puert.png",
+      "logoUrl": "",
       "category": "KIDS"
     },
     {
@@ -1933,7 +1932,7 @@
       "streamUrl": "http://16643.live.streamtheworld.com/XHRSFMAAC_SC",
       "genre": "Dance",
       "description": "Dance broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/xhrs-fm-901-radio-disney-puebl.png",
+      "logoUrl": "",
       "category": "KIDS"
     },
     {
@@ -1942,7 +1941,7 @@
       "streamUrl": "http://flucast04-h-cloud.flumotion.com/cope/megastar.mp3",
       "genre": "Pop",
       "description": "Pop radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/megastarfm.png",
+      "logoUrl": "https://www.megastar.fm/estaticos/apple-touch-icon-192x192.png",
       "category": "POP"
     },
     {
@@ -1951,7 +1950,7 @@
       "streamUrl": "https://xxdelgado.radioca.st/",
       "genre": "Clasicos",
       "description": "Clasicos radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/free-fm-classics.png",
+      "logoUrl": "",
       "category": "POP"
     },
     {
@@ -1960,7 +1959,7 @@
       "streamUrl": "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/632cb48f613bac0856b931ab",
       "genre": "Entretenimiento",
       "description": "Entretenimiento radio station (CO).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/la-mega-medelln-929-fm.png",
+      "logoUrl": "",
       "category": "LATINO"
     },
     {
@@ -1969,7 +1968,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIX_MEDELLINAAC.aac",
       "genre": "Merengue Bachata",
       "description": "Merengue Bachata radio station (CO).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mix-medelln-899-fm.png",
+      "logoUrl": "https://mixradio.co/icon?b8748d2f62517688",
       "category": "LATINO"
     },
     {
@@ -1978,7 +1977,7 @@
       "streamUrl": "https://streaming12.elitecomunicacion.es:8146/stream",
       "genre": "Community Radio",
       "description": "Community Radio radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/onda-menca-radio.png",
+      "logoUrl": "https://webradiodirectory.com/wp-content/uploads/2021/01/93113d477c5245c7bf3a4e9786492728.jpg",
       "category": "ESPANOLA"
     },
     {
@@ -1987,7 +1986,7 @@
       "streamUrl": "https://relay.stream.enacast-cloud.com:30284/fronteraradioHD.mp3",
       "genre": "Flamenco",
       "description": "Flamenco radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/frontera-radio.png",
+      "logoUrl": "https://i.imgur.com/AvLDWo8.jpeg",
       "category": "ESPANOLA"
     },
     {
@@ -1996,7 +1995,7 @@
       "streamUrl": "http://server6.20comunicacion.com:8044/;",
       "genre": "Dance",
       "description": "Dance radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mortalfm.png",
+      "logoUrl": "",
       "category": "DANCE"
     },
     {
@@ -2005,7 +2004,7 @@
       "streamUrl": "https://cast1.asurahosting.com/proxy/javier1/stream",
       "genre": "Dance",
       "description": "Dance radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/vuelve-el-remember.png",
+      "logoUrl": "https://images.radiovolna.net/_files/images/stations/425740/69b141b69904df121b64c02f16655639.png",
       "category": "DANCE"
     },
     {
@@ -2014,7 +2013,7 @@
       "streamUrl": "https://streams.radiobob.de/bob-national/mp3-192/homepage?mode=preroll&aw_0_1st.skey=1671400102&cb=286873666&aw_0_1st.playerid=radiobob_web&aw_0_req.userConsentV2=CPkIkEAPkIkEAAFADBDECvCsAP_AAEPAAAYgI9td_H__bW9j-f5_aft0eY1P9_rz7uQzDhfNk-4F3L_W_LwX52E7NF36tq4KmR4ku1LBIQNlHMHUDUmwaokVryHsak2cpSNKJ7BEknMZOydYGF9Pmxtj-QKY5v5_d3bx2D-t_9v-39z338VXn3d53-_02PDdV599Dfn9fR_b89KP9958v4v8_____3_e__3_74I9gEmGrcQBdmWODNoGEUCIEYVhIRQKACCgGFogIAHBwU7KwCfWECABAKAIwIgQ4AowIBAAAJAEhEAEgRYIAAARAIAAQAIAEIAGBgEFgBYGAQAAgGgYohQACBIAZEBEUpgQFQJBAS2VCCUFUhphAFWWAFAIjYKABEEgIpAAEBYOAYIkBKxYIEmKN8gBGCFAKJUIAgaADAAEEexEAGAAII9ioAMAAQR7GQAYAAgj2AAA.YAAAAAAAAAAA&aw_0_1st.kuid=kppidff_PQ5ovBN7&aw_0_1st.ksg=%5B%22vz9c46692%22%5D&listenerid=c47683ff451bdf8ebe068dea8a897b50",
       "genre": "Rock",
       "description": "Rock radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-bob.png",
+      "logoUrl": "",
       "category": "ROCK"
     },
     {
@@ -2023,7 +2022,7 @@
       "streamUrl": "https://streaming2.elitecomunicacion.es:8054/stream",
       "genre": "Hard Rock",
       "description": "Hard Rock radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/classic-rock-granada.png",
+      "logoUrl": "",
       "category": "ROCK"
     },
     {
@@ -2032,7 +2031,7 @@
       "streamUrl": "https://stan319bisbis.radioca.st/stream",
       "genre": "60S",
       "description": "60S radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mi-amigo-radio-de-chte.png",
+      "logoUrl": "https://miamigoradio.es/favicon.ico",
       "category": "RETRO"
     },
     {
@@ -2041,7 +2040,7 @@
       "streamUrl": "https://stream.zeno.fm/fr76gzq1kv8uv",
       "genre": "#Chill #80S #90S",
       "description": "#Chill #80S #90S radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/free-fm-chill.png",
+      "logoUrl": "https://lh6.googleusercontent.com/5492N1NnFOT61t3jxUzcLhggW0y1H3we4yX6sWaDcFocXuW5YvCY9EwmDYoDNULvGe9ImLh57W4ja_4nr9_gni1cSMFdjTf0QiHR0Rgk5yYILhGprUtJhF00ik6jtgxCJg=w1280",
       "category": "RETRO"
     },
     {
@@ -2050,7 +2049,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VIGO.mp3",
       "genre": "Local Talk",
       "description": "Local Talk radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cadena-ser-radio-vigo.png",
+      "logoUrl": "https://cadenaser.com/pf/resources/img/favicon.png?d=944",
       "category": "NEWS"
     },
     {
@@ -2059,7 +2058,7 @@
       "streamUrl": "http://wecast09-h-cloud.flumotion.com/copesedes/sevilla-mas.mp3",
       "genre": "Local News",
       "description": "Local News radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cope-sevilla.png",
+      "logoUrl": "",
       "category": "NEWS"
     },
     {
@@ -2068,7 +2067,7 @@
       "streamUrl": "https://streaming.enacast.com/radiomarcaasturiasHD.mp3",
       "genre": "Live Sports",
       "description": "Live Sports radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-marca-asturias.png",
+      "logoUrl": "https://www.marca.com/favicon.ico",
       "category": "SPORT"
     },
     {
@@ -2077,7 +2076,7 @@
       "streamUrl": "https://alziraradiomob.streaming-pro.com:6172/alziraradio.mp3",
       "genre": "Deportes",
       "description": "Deportes radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/alzira-rdio-1079-fm.png",
+      "logoUrl": "https://alziraradio.com/wp-content/uploads/2019/03/web-alzira-radio-noticies-esports-entreteniment.png",
       "category": "SPORT"
     },
     {
@@ -2086,7 +2085,7 @@
       "streamUrl": "https://stream.recasound.es/proxy/radiomurta/stream",
       "genre": "Classical",
       "description": "Classical radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-murta.png",
+      "logoUrl": "",
       "category": "CLASSICAL"
     },
     {
@@ -2095,7 +2094,7 @@
       "streamUrl": "https://srv7031.dns-lcinternet.com:8074/stream",
       "genre": "Classical",
       "description": "Classical radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-campillos.png",
+      "logoUrl": "",
       "category": "CLASSICAL"
     },
     {
@@ -2104,7 +2103,7 @@
       "streamUrl": "https://candilradio.com/liveradio/candil/live.mp3",
       "genre": "24 Horas",
       "description": "24 Horas radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/candil-radio.png",
+      "logoUrl": "https://candilradio.com/wp-content/uploads/2019/12/roundlogo.gif",
       "category": "JAZZ_CHILL"
     },
     {
@@ -2113,7 +2112,7 @@
       "streamUrl": "https://server8.emitironline.com:18176/stream",
       "genre": "Jazz",
       "description": "Jazz radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-callao-madrid.png",
+      "logoUrl": "https://radiocallao.es/wp-content/uploads/2023/10/SoyCallaoCirculo.png",
       "category": "JAZZ_CHILL"
     },
     {
@@ -2122,7 +2121,7 @@
       "streamUrl": "https://server8.emitironline.com:18520/stream",
       "genre": "Galicia",
       "description": "Galicia radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-lder-santiago.png",
+      "logoUrl": "https://www.cxradio.com.br/img/Radio/Logo/931d72949d13bf3d7499e1550371871a.webp",
       "category": "REGIONAL"
     },
     {
@@ -2131,7 +2130,7 @@
       "streamUrl": "https://srv7031.dns-lcinternet.com/8032/stream",
       "genre": "Galicia",
       "description": "Galicia radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radiofusion.png",
+      "logoUrl": "https://graph.facebook.com/Radiofusionga/picture?width=200&height=200",
       "category": "REGIONAL"
     },
     {
@@ -2140,7 +2139,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA.mp3",
       "genre": "Kids",
       "description": "Kids radio station (AR).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-disney-argentina-943-c.png",
+      "logoUrl": "",
       "category": "KIDS"
     },
     {
@@ -2149,8 +2148,548 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA_ADP.aac",
       "genre": "Kids",
       "description": "Kids radio station (AR).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-disney-argentina-fm-94.png",
+      "logoUrl": "https://ar.radiodisney.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FLogoPlayer.94eccc39.jpg&w=320&q=75",
       "category": "KIDS"
+    },
+    {
+      "id": "pe-panamericana-retro-rock",
+      "name": "Panamericana Retro Rock",
+      "streamUrl": "https://mdstrm.com/audio/6598b728d982060896866b8a/icecast.audio",
+      "genre": "00s,80s,90s,classic rock,retro music,roc",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-panamericana-retro-rock.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "mx-la-mejor-fm-92-7-quer-taro-92",
+      "name": "LA MEJOR FM 92.7 (Querétaro) - 92.7 FM - XHXE-FM - Grupo Multimundo Radio - Querétaro, Querétaro",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHXEAAC.aac",
+      "genre": "92.7 fm,américa,aquí nomás,banda,entrete",
+      "description": "Mexico",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-la-mejor-fm-92-7-quer-taro-92.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "hn-musiquera-93-3-fm",
+      "name": "Musiquera 93.3 FM",
+      "streamUrl": "https://stream.zeno.fm/83h238tqsceuv",
+      "genre": "93.3 fm,musiquera,parrandeando,rancheras",
+      "description": "Honduras",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/hn-musiquera-93-3-fm.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "ve-radio-retro",
+      "name": "Radio Retro",
+      "streamUrl": "https://stream.zeno.fm/07brb24epkhvv",
+      "genre": "60s,70s,80s,90s,classic hits,oldies,retr",
+      "description": "Bolivarian Republic Of Venezuela",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ve-radio-retro.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "cr-urbano-106-105-9-fm-san-jos-co",
+      "name": "Urbano 106 - 105.9 FM - San José, Costa Rica",
+      "streamUrl": "https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/1",
+      "genre": "105.9 fm,américa,centroamérica,costa ric",
+      "description": "Costa Rica",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cr-urbano-106-105-9-fm-san-jos-co.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "ec-radio-la-otra-91-3-fm",
+      "name": "Radio La Otra - 91.3 FM",
+      "streamUrl": "https://laotrafm.makrodigital.com/stream/laotrafmquito",
+      "genre": "Latino",
+      "description": "Ecuador",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ec-radio-la-otra-91-3-fm.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "mx-90s-dance-by-mix-dance-de-los",
+      "name": "90S DANCE by Mix: Dance de los 90",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR11_s01AAC.aac",
+      "genre": "acir,acir online,bailable,cdmx,ciudad de",
+      "description": "Mexico",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-90s-dance-by-mix-dance-de-los.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "hn-radioactiva-99-7-fm",
+      "name": "Radioactiva 99.7 FM",
+      "streamUrl": "https://stream.zeno.fm/6n7fp9t2pceuv/",
+      "genre": "91.1 fm,99.7 fm,ag multimedia,hip-hop,ho",
+      "description": "Honduras",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/hn-radioactiva-99-7-fm.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "pe-nueva-q",
+      "name": "Nueva Q",
+      "streamUrl": "https://mdstrm.com/audio/6839e1f153fcf56d988d5943/live.m3u8?property=aiir",
+      "genre": "Latino",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-nueva-q.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "pe-radio-panamericana",
+      "name": "Radio Panamericana",
+      "streamUrl": "https://mdstrm.com/audio/6598b62dded1380470f4e539/icecast.audio",
+      "genre": "90s salsa,latin salsa,salsa",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-radio-panamericana.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "co-caracol-radio-bogot-100-9-fm-8",
+      "name": "Caracol Radio (Bogotá) - 100.9 FM / 810 AM - HJGL / HJCY - PRISA Radio - Bogotá, Colombia",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIOAAC.aac",
+      "genre": "100.9 fm,810 am,am,bogotá,caracol radio,",
+      "description": "Colombia",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/co-caracol-radio-bogot-100-9-fm-8.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "mx-la-rancherita-ju-rez-1000-am",
+      "name": "La Rancherita Juárez 1000 AM",
+      "streamUrl": "https://stream.zeno.fm/6ga3mhs91rhvv",
+      "genre": "banda,banda norteña,chihuahua,ciudad juá",
+      "description": "Mexico",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-la-rancherita-ju-rez-1000-am.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "co-olimpica-stereo-90-5-fm-cartag",
+      "name": "Olimpica Stereo 90.5 fm Cartagena",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_CARTAGENAAAC_SC?1715570345",
+      "genre": "latina",
+      "description": "Colombia",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/co-olimpica-stereo-90-5-fm-cartag.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "cl-retromusica-chile",
+      "name": "Retromusica Chile",
+      "streamUrl": "https://sonicpanel.cc:8008/stream",
+      "genre": "chile,cl,south-america",
+      "description": "Chile",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cl-retromusica-chile.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "pe-radio-chocolate-rock-pop",
+      "name": "Radio Chocolate Rock & Pop",
+      "streamUrl": "https://stream.zeno.fm/g2w7ukzh64zuv",
+      "genre": "Latino",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-radio-chocolate-rock-pop.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "bo-radio-gigante-bolivia",
+      "name": "Radio Gigante Bolivia",
+      "streamUrl": "https://cloudstream2032.conectarhosting.com:7311/;",
+      "genre": "cumbia,folklore,música,nacional,tropical",
+      "description": "Bolivia",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/bo-radio-gigante-bolivia.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "mx-radio-aguerrido-96-9-lvaro-obr",
+      "name": "RADIO AGUERRIDO 96.9 (Álvaro Obregón) - 96.9 FM - XHSCCU-FM - Radio Aguerrida, A.C. - Álvaro Obregón, Michoacán",
+      "streamUrl": "https://sseg.us/proxy/guadalu1?mp=/stream",
+      "genre": "96.9 fm,américa,entretenimiento,español,",
+      "description": "Mexico",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-radio-aguerrido-96-9-lvaro-obr.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "fr-latina-reggaeton",
+      "name": "Latina reggaeton",
+      "streamUrl": "https://latinareggaeton.ice.infomaniak.ch/latinareggaeton.mp3",
+      "genre": "reggaeton",
+      "description": "France",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/fr-latina-reggaeton.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "cl-adn-radio",
+      "name": "ADN Radio",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ADNAAC.aac",
+      "genre": "deportes,entretenimiento,noticias,notici",
+      "description": "Chile",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cl-adn-radio.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "co-b-same-medell-n-94-9-fm",
+      "name": "Bésame (Medellín) 94.9 FM",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_MEDELLINAAC.aac",
+      "genre": "baladas,music,musica romantica,pop",
+      "description": "Colombia",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/co-b-same-medell-n-94-9-fm.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "ve-dj-shaggy-venezuela-radio",
+      "name": "DJ Shaggy Venezuela Radio",
+      "streamUrl": "https://laradiossl.online:9226/;",
+      "genre": "music,música en español e inglés,música ",
+      "description": "Bolivarian Republic Of Venezuela",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ve-dj-shaggy-venezuela-radio.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "mx-radio-metr-poli-1150-am-guadal",
+      "name": "Radio Metrópoli 1150 AM Guadalajara",
+      "streamUrl": "https://s2.yesstreaming.net:9088/stream?1730862902633",
+      "genre": "grupo unidifusión,guadalajara,informació",
+      "description": "Mexico",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-radio-metr-poli-1150-am-guadal.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "pe-la-noventera",
+      "name": "La Noventera",
+      "streamUrl": "https://host.gometri.com/proxy/lanoventera/stream/",
+      "genre": "90s,classic rock,música del recuerdo,pop",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-la-noventera.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "pe-radio-m-gica-88-3-fm",
+      "name": "Radio Mágica 88.3 FM",
+      "streamUrl": "https://pe-p1-p-e-xm2-audio.cdn.mdstrm.com/live-audio-aw/6839e28eb3fdc597ac2e2e43?aid=68386a6e44ba64f6064b25c9&amp;pid=feTbRIuYIYCrMwO4fNUTwX6cqyUl3MUo&amp;sid=JkMZvIkbbH8f017OQm8BN32kAZ8TPYUI&amp;uid=HGunCsyBd0aMB34Mc7RhEkRXBlaSib3u&amp;es=pe-p1-p-e-xm2-audio.cdn.mdstrm.com&amp;ote=1767062598351&amp;ot=f8MpWy_qc1rzl0h33cbq6g&amp;proto=https&amp;pz=us&amp;cP=128000&amp;awCollectionId=68386a6e44ba64f6064b25c9&amp;liveId=6839e28eb3fdc597ac2e2e43&amp;listenerId=HGunCsyBd0aMB34Mc7RhEkRXBlaSib3u",
+      "genre": "Latino",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-radio-m-gica-88-3-fm.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "pe-panamericana-salsa-power",
+      "name": "Panamericana Salsa Power",
+      "streamUrl": "https://mdstrm.com/audio/6598b751261d9e088a6deadd/icecast.audio",
+      "genre": "classic salsa",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-panamericana-salsa-power.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "mx-cumbia-total-iheart-radio-onli",
+      "name": "Cumbia Total (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR40_S01AAC.aac",
+      "genre": "acir,acir online,américa,bailable,ciudad",
+      "description": "Mexico",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-cumbia-total-iheart-radio-onli.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "pe-la-salsa-maestra",
+      "name": "La Salsa Maestra",
+      "streamUrl": "https://stream.zeno.fm/c1skkw28pfeuv",
+      "genre": "afro-latin music,salsa",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-la-salsa-maestra.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "mx-la-ke-buena-ciudad-de-m-xico-9",
+      "name": "La Ke Buena Ciudad de México 92.9 FM (Stream alternativo)",
+      "streamUrl": "https://streaming.servicioswebmx.com/8218/stream",
+      "genre": "banda,banda norteña,cdmx,ciudad de méxic",
+      "description": "Mexico",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-la-ke-buena-ciudad-de-m-xico-9.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "mx-radio-f-rmula-103-3-cdmx-103-3",
+      "name": "Radio Fórmula 103.3 (CDMX) - 103.3 FM - XERFR-FM - Grupo Fórmula - Ciudad de México",
+      "streamUrl": "https://mdstrm.com/audio/6102ce7ef33d0b0830ec3adc/live.m3u8",
+      "genre": "103.3 fm,cdmx,ciudad de méxico,deporte,d",
+      "description": "Mexico",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-radio-f-rmula-103-3-cdmx-103-3.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "pe-ritmo-romantica",
+      "name": "Ritmo Romantica",
+      "streamUrl": "https://mdstrm.com/audio/6839e2376607bdf6b2fcde27/live.m3u8?property=aiir&_=548005",
+      "genre": "balada pop,reguetón",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-ritmo-romantica.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "ar-aspen-102-3",
+      "name": "Aspen 102.3",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ASPEN.mp3",
+      "genre": "Latino",
+      "description": "Argentina",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ar-aspen-102-3.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "mx-88-1-universal-cdmx-88-1-fm-xh",
+      "name": "88.1 Universal (CDMX) - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHFO_FMAAC.aac",
+      "genre": "88.1 fm,adult contemporary,adult hits,am",
+      "description": "Mexico",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-88-1-universal-cdmx-88-1-fm-xh.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "pe-radio-moda-97-3-fm",
+      "name": "Radio Moda 97.3 FM",
+      "streamUrl": "https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e1c82cc4c480fcd318dd",
+      "genre": "latin,reggae,reggaeton,salsa,urban",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-radio-moda-97-3-fm.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "co-blu-radio-bogot",
+      "name": "BLU Radio Bogotá",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/BLURADIO_ADP_SC",
+      "genre": "Latino",
+      "description": "Colombia",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/co-blu-radio-bogot.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "co-viejitas-pero-bonitas-radio",
+      "name": "Viejitas Pero Bonitas Radio",
+      "streamUrl": "https://stream.zeno.fm/t4pj1qaktrwtv",
+      "genre": "70s,80s,90s,amor,baladas en español,musi",
+      "description": "Colombia",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/co-viejitas-pero-bonitas-radio.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "ar-planeta-cuarteto-villa-carlos",
+      "name": "planeta cuarteto, Villa Carlos Paz 100.3 FM",
+      "streamUrl": "https://streaming.radiosenlinea.com.ar:10763/live",
+      "genre": "argentina,cordoba,cuarteto",
+      "description": "Argentina",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ar-planeta-cuarteto-villa-carlos.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "co-6-90-radio-romanticas",
+      "name": "6.90 RADIO ROMANTICAS",
+      "streamUrl": "https://stream.zeno.fm/wdg5vb9hwy8uv",
+      "genre": "amor,baladas en español,musica romantica",
+      "description": "Colombia",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/co-6-90-radio-romanticas.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "ar-futurock-fm",
+      "name": "Futurock FM",
+      "streamUrl": "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio/5942a3a05fa68cca2efb4264/5d9d019112cbbb45d6a50960/chunks.m3u8",
+      "genre": "Latino",
+      "description": "Argentina",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ar-futurock-fm.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "pe-trotamundos",
+      "name": "Trotamundos",
+      "streamUrl": "https://listen.radioking.com/radio/213811/stream/256930",
+      "genre": "pe,peru,south-america",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-trotamundos.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "co-la-fm-bogot",
+      "name": "La FM Bogotá",
+      "streamUrl": "https://mdstrm.com/audio/632c9b23d1dcd7027f32f7fe/live.m3u8",
+      "genre": "Latino",
+      "description": "Colombia",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/co-la-fm-bogot.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "pe-radio-flashback",
+      "name": "Radio Flashback",
+      "streamUrl": "https://stream.zeno.fm/3n0n8dqkq18uv",
+      "genre": "pe,peru,south-america",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-radio-flashback.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "pe-radio-del-amor",
+      "name": "Radio del Amor",
+      "streamUrl": "https://stream.zeno.fm/z7re4u64gd0uv",
+      "genre": "baladas en español,contemporary,latin mu",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-radio-del-amor.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "pe-top-latino-radio",
+      "name": "Top Latino Radio",
+      "streamUrl": "https://online.radiodifusion.net:8028/stream",
+      "genre": "latin,top 40",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-top-latino-radio.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "uy-aire-fm-100-3",
+      "name": "Aire FM 100.3",
+      "streamUrl": "https://streaming3.hostingmontevideo.com/8064/stream",
+      "genre": "cumbia,music,plena,reggaeton",
+      "description": "Uruguay",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/uy-aire-fm-100-3.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "ar-el-destape-radio",
+      "name": "El Destape Radio",
+      "streamUrl": "https://live-ar1.cdnrad.com/hls/radio-2123/live.m3u8",
+      "genre": "noticias,radio hablada",
+      "description": "Argentina",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ar-el-destape-radio.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "ve-mastermix-eurodance-90s",
+      "name": "Mastermix Eurodance 90s",
+      "streamUrl": "https://stream.zeno.fm/fttnyrzpujjtv",
+      "genre": "south-america,ve,venezuela",
+      "description": "Bolivarian Republic Of Venezuela",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ve-mastermix-eurodance-90s.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "pe-radio-a-la-radio-del-amor",
+      "name": "Radio A la radio del amor",
+      "streamUrl": "https://stream-288.zeno.fm/qxsaiqu7pn4tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxeHNhaXF1N3BuNHR2IiwiaG9zdCI6InN0cmVhbS0yODguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6ImxqcElNWWxnVDZtYXZnbzV3aGZvTVEiLCJpYXQiOjE3Nzk0OTQ4MjksImV4cCI6MTc3OTQ5NDg4OX0.9X5_UkeAynh7irQeCXVCFUSmMddqNXjgAJMsLyQiMTk",
+      "genre": "Latino",
+      "description": "Peru",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-radio-a-la-radio-del-amor.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "ve-navidad-venezuela",
+      "name": "Navidad Venezuela",
+      "streamUrl": "https://stream.zeno.fm/vbvpvf6a6uvtv",
+      "genre": "general,music,navidad,religious",
+      "description": "Bolivarian Republic Of Venezuela",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ve-navidad-venezuela.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "cl-radio-club-retro-chile",
+      "name": "Radio Club Retro — Chile",
+      "streamUrl": "https://stream.radioclub80.cl:8022/retro80.flac24?utm_source=chatgpt.com",
+      "genre": "Latino",
+      "description": "Chile",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cl-radio-club-retro-chile.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "ve-remix-music-radio-web",
+      "name": "Remix Music Radio Web",
+      "streamUrl": "https://stream.zeno.fm/s4vcagrndg8uv?1730221729450",
+      "genre": "dj,latino,mix,music,música en español,mú",
+      "description": "Bolivarian Republic Of Venezuela",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ve-remix-music-radio-web.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "cl-sonar-105-3-fm",
+      "name": "Sonar 105.3 FM",
+      "streamUrl": "https://mdstrm.com/audio/5c915724519bce27671c4d15/icecast.audio?property=radiobox",
+      "genre": "news,pop",
+      "description": "Chile",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cl-sonar-105-3-fm.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "gt-emisoras-unidas-89-7",
+      "name": "Emisoras Unidas 89.7",
+      "streamUrl": "https://stream.zenolive.com/z96sq8tndseuv",
+      "genre": "news",
+      "description": "Guatemala",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/gt-emisoras-unidas-89-7.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "cl-radio-duna",
+      "name": "Radio Duna",
+      "streamUrl": "https://mdstrm.com/audio/67f42f96e464d19a6eda3c7d/icecast.audio",
+      "genre": "Latino",
+      "description": "Chile",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cl-radio-duna.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "co-tropicana-medell-n-98-9-fm",
+      "name": "Tropicana (Medellín) 98.9 FM",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/TR_MEDELLINAAC.aac",
+      "genre": "salsa",
+      "description": "Colombia",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/co-tropicana-medell-n-98-9-fm.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "ar-la-popu-92-3",
+      "name": "La Popu 92.3",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/lapopu.mp3?dist=c3-web",
+      "genre": "Latino",
+      "description": "Argentina",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ar-la-popu-92-3.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "co-ol-mpica-stereo-bogot",
+      "name": "Olímpica Stereo(Bogotá)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_BOGOTAAAC.aac",
+      "genre": "Latino",
+      "description": "Colombia",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/co-ol-mpica-stereo-bogot.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "cl-100-9-play-fm",
+      "name": "100.9 Play FM",
+      "streamUrl": "https://mdstrm.com/audio/5c8d6406f98fbf269f57c82c/icecast.audio",
+      "genre": "hits,pop,pop music,pop rock,top 100,top ",
+      "description": "Chile",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cl-100-9-play-fm.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "mx-91-3-alfa-cdmx-91-3-fm-xhfaj-f",
+      "name": "91.3 Alfa (CDMX) - 91.3 FM - XHFAJ-FM - Grupo Radio Centro - Ciudad de México",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHFAJ_FMAAC.aac",
+      "genre": "91.3 fm,alfa,américa,cdmx,ciudad de méxi",
+      "description": "Mexico",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-91-3-alfa-cdmx-91-3-fm-xhfaj-f.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "mx-bellos-recuerdos",
+      "name": "Bellos Recuerdos",
+      "streamUrl": "https://radio.radiomx.com.mx/listen/bellos_recuerdos/radio.aac",
+      "genre": "musica romantica,música del recuerdo",
+      "description": "Mexico",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-bellos-recuerdos.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "co-radio-viva-fenix-pasto-hjfv-78",
+      "name": "Radio Viva Fenix Pasto (HJFV, 780 kHz AM)",
+      "streamUrl": "https://radiolatina.info/8166/stream",
+      "genre": "culture,live sports,local talk,music,new",
+      "description": "Colombia",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/co-radio-viva-fenix-pasto-hjfv-78.png",
+      "category": "LATINO"
     }
   ]
 }
