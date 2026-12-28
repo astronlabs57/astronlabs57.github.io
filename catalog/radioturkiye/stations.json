@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "stations": [
     {
       "id": "kral_pop",
@@ -22,7 +22,7 @@
     {
       "id": "super_fm",
       "name": "Süper FM",
-      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FMAAC.aac",
+      "streamUrl": "https://yayin.superfmradyo.com.tr/superfm/stream",
       "genre": "Türkçe Pop",
       "description": "Türkçe pop ve hit şarkılar",
       "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/super_fm.png",
@@ -1423,5 +1423,6 @@
       "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/akra-fm.png",
       "category": "DINI"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-28T23:11:02Z"
 }

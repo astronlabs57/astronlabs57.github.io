@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "stations": [
     {
       "id": "rtl-102-5",
@@ -1433,15 +1433,6 @@
       "category": "ITALIANA"
     },
     {
-      "id": "radio-studio-pi-hq",
-      "name": "Radio Studio Più - HQ",
-      "streamUrl": "http://77.241.4.100:8020/;",
-      "genre": "Dance",
-      "description": "Dance radio station (IT).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-studio-pi-hq.png",
-      "category": "DANCE"
-    },
-    {
       "id": "radio-stereocitt-hq",
       "name": "Radio Stereocittà - HQ",
       "streamUrl": "http://79.8.227.117:8008/1",
@@ -1594,5 +1585,6 @@
       "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/sound-italia.png",
       "category": "REGIONAL"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-28T23:10:51Z"
 }

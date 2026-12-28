@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "stations": [
     {
       "id": "derti",
@@ -355,7 +355,7 @@
     {
       "id": "rock_fm",
       "name": "Rock FM 96.9",
-      "streamUrl": "https://stream.rcs.revma.com/sm9b1svehkcwv",
+      "streamUrl": "https://az10.yesstreaming.net:8060/radio.mp3",
       "genre": "Rock",
       "description": "Classic rock και νέα rock",
       "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/rock_fm.png",
@@ -1424,15 +1424,6 @@
       "category": "DANCE"
     },
     {
-      "id": "stone-radio",
-      "name": "Stone Radio",
-      "streamUrl": "http://eu4.fastcast4u.com:5248/;stream.mp3",
-      "genre": "80S",
-      "description": "80S radio station (GR).",
-      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/stone-radio.png",
-      "category": "ROCK_ALT"
-    },
-    {
       "id": "radio-art-folk-and-soft-rock",
       "name": "Radio Art - Folk and Soft Rock",
       "streamUrl": "http://air-tunein.radioart.com/fFolk_and_soft_rock.mp3",
@@ -1522,5 +1513,6 @@
       "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/zucca-radio.png",
       "category": "CYPRUS"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-28T23:10:51Z"
 }

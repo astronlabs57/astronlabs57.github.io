@@ -485,17 +485,6 @@
       "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/sa-sba-jeddah-radio-96-2-fm.png"
     },
     {
-      "id": "sa-salah-boukhater",
-      "name": "Salah Boukhater",
-      "streamUrl": "http://live.mp3quran.net:9878/;stream.mp3",
-      "logo": "logos/sa-salah-boukhater.png",
-      "category": "QURAN",
-      "country": "SA",
-      "city": "SA",
-      "bitrate": 128,
-      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/sa-salah-boukhater.png"
-    },
-    {
       "id": "sa-star-ksa-99-9-fm",
       "name": "Star KSA 99.9 FM",
       "streamUrl": "https://eu10.fastcast4u.com:6300/;?type=http&fbclid=IwY2xjawFqDntleHRuA2FlbQIxMQABHTTxwatDLaI3zkRXdSFYydXbOIRIvpABKZ_UJtqR3_vuCOvdsqzoeP80-Q_aem_slP_LtUYWwu6xNl3wmsesA",
@@ -4335,17 +4324,6 @@
       "bitrate": 64
     },
     {
-      "id": "sy-al-karma-fm",
-      "name": "Al Karma FM",
-      "streamUrl": "https://broadcast.shoutstream.co.uk/stream/8112",
-      "logo": "logos/sy-al-karma-fm.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/sy-al-karma-fm.png",
-      "category": "OTHER",
-      "country": "SY",
-      "city": "As Suwaydā'",
-      "bitrate": 128
-    },
-    {
       "id": "sy-5eb3fae4",
       "name": "عبد الله سراج الدين",
       "streamUrl": "https://stream.zeno.fm/sq7ntk6zlaquv",
@@ -4707,17 +4685,6 @@
       "country": "EG",
       "city": "EG",
       "bitrate": 128
-    },
-    {
-      "id": "eg-omniradio-salah-bukhatir",
-      "name": "OmniRadio - Salah Bukhatir (صلاح بوخاطر)",
-      "streamUrl": "https://radio.xecod.com/station/salah-bukhatir",
-      "logo": "logos/eg-omniradio-salah-bukhatir.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/eg-omniradio-salah-bukhatir.png",
-      "category": "QURAN",
-      "country": "EG",
-      "city": "Al Qāhirah",
-      "bitrate": 32
     },
     {
       "id": "eg-nogoum-mix-256",
@@ -5699,17 +5666,6 @@
       "bitrate": 128
     },
     {
-      "id": "tn-0d03f031",
-      "name": "الشيخ صلاح بو خاطر",
-      "streamUrl": "https://qurango.net/radio/slaah_bukhatir",
-      "logo": "logos/tn-0d03f031.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/tn-0d03f031.png",
-      "category": "QURAN",
-      "country": "TN",
-      "city": "TN",
-      "bitrate": 128
-    },
-    {
       "id": "tn-radio-express-fm",
       "name": "Radio Express FM",
       "streamUrl": "https://expressfm.ice.infomaniak.ch/expressfm-64.mp3",
@@ -5952,17 +5908,6 @@
       "bitrate": 128
     },
     {
-      "id": "jo-fabulousxm",
-      "name": "FABULOUSXM",
-      "streamUrl": "http://s3.voscast.com:9830/;stream.mp3",
-      "logo": "logos/jo-fabulousxm.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/jo-fabulousxm.png",
-      "category": "OTHER",
-      "country": "JO",
-      "city": "Al ‘A̅şimah",
-      "bitrate": 128
-    },
-    {
       "id": "lb-fairuz",
       "name": "Fairuz فيروز",
       "streamUrl": "https://stream.zeno.fm/xkhnk4vee18uv",
@@ -6172,17 +6117,6 @@
       "bitrate": 128
     },
     {
-      "id": "lb-radio-yasour",
-      "name": "Radio YaSour",
-      "streamUrl": "https://yasourfm.radioca.st/stream",
-      "logo": "logos/lb-radio-yasour.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-radio-yasour.png",
-      "category": "NEWS",
-      "country": "LB",
-      "city": "Al Janūb",
-      "bitrate": 96
-    },
-    {
       "id": "om-kiss-fm-ro",
       "name": "Kiss Fm Ro",
       "streamUrl": "https://live.kissfm.ro/kissfm.aacp",
@@ -6312,17 +6246,6 @@
       "category": "MUSIC",
       "country": "OM",
       "city": "Lima",
-      "bitrate": 128
-    },
-    {
-      "id": "om-stil-rom-nia-radio-stil-manele",
-      "name": "Stil România -Radio Stil Manele",
-      "streamUrl": "https://mp3.radiostill.ro:8888/stream",
-      "logo": "logos/om-stil-rom-nia-radio-stil-manele.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/om-stil-rom-nia-radio-stil-manele.png",
-      "category": "OTHER",
-      "country": "OM",
-      "city": "OM",
       "bitrate": 128
     },
     {
@@ -6523,5 +6446,7 @@
       "city": "KM",
       "bitrate": 128
     }
-  ]
+  ],
+  "version": 2,
+  "updatedAt": "2026-12-28T23:11:43Z"
 }

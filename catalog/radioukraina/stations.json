@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "stations": [
     {
       "id": "hitfm",
@@ -251,15 +251,6 @@
       "genre": "Dance / Pop",
       "description": "Hit Music Only",
       "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/nrj-ukraine.png",
-      "category": "DANCE"
-    },
-    {
-      "id": "djfm",
-      "name": "DJ FM",
-      "streamUrl": "https://cast.brg.ua/djfmdance_main_public_mp3_hq",
-      "genre": "Dance / Club",
-      "description": "Клубна музика",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/djfm.png",
       "category": "DANCE"
     },
     {
@@ -902,15 +893,6 @@
       "category": "RETRO"
     },
     {
-      "id": "radio-shanson",
-      "name": "Radio Shanson",
-      "streamUrl": "https://cast.brg.ua/newshanson_main_public_mp3_hq",
-      "genre": "Music",
-      "description": "Music broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-shanson.png",
-      "category": "RETRO"
-    },
-    {
       "id": "радио-нв",
       "name": "Радио НВ",
       "streamUrl": "http://91.218.212.84:8000/radionv.mp3",
@@ -1135,5 +1117,6 @@
       "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/7-rays-radio.png",
       "category": "JAZZ_CHILL"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-28T23:11:02Z"
 }

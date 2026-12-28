@@ -100,17 +100,6 @@
       "bitrate": 0
     },
     {
-      "id": "ro-stil-rom-nia-radio-stil-manele",
-      "name": "Stil România -Radio Stil Manele",
-      "streamUrl": "https://mp3.radiostill.ro:8888/stream",
-      "logo": "logos/ro-stil-rom-nia-radio-stil-manele.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-stil-rom-nia-radio-stil-manele.png",
-      "category": "FOLK",
-      "country": "RO",
-      "city": "RO",
-      "bitrate": 128
-    },
-    {
       "id": "ro-radio-sound-tm",
       "name": "Radio Sound TM",
       "streamUrl": "https://radio.radiosoundtm.online/listen/radio_sound_tm/radio.mp3",
@@ -1277,17 +1266,6 @@
       "bitrate": 256
     },
     {
-      "id": "bg-eilo-ambient-chill-radio",
-      "name": "EILO Ambient & Chill Radio",
-      "streamUrl": "https://eilo.org/streamer.php?ch=ambient",
-      "logo": "logos/bg-eilo-ambient-chill-radio.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-ambient-chill-radio.png",
-      "category": "CHILL",
-      "country": "BG",
-      "city": "BG",
-      "bitrate": 128
-    },
-    {
       "id": "bg-metro-love-00s",
       "name": "Metro Love 00s",
       "streamUrl": "https://eu1.reliastream.com/proxy/metroplusc?mp=/MLR2K",
@@ -1318,17 +1296,6 @@
       "category": "OLDIES",
       "country": "BG",
       "city": "BG",
-      "bitrate": 128
-    },
-    {
-      "id": "bg-eilo-techno-radio",
-      "name": "EILO Techno Radio",
-      "streamUrl": "https://eilo.org/streamer.php?ch=techno",
-      "logo": "logos/bg-eilo-techno-radio.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-techno-radio.png",
-      "category": "DANCE",
-      "country": "BG",
-      "city": "Sofia",
       "bitrate": 128
     },
     {
@@ -1527,17 +1494,6 @@
       "category": "CHILL",
       "country": "BG",
       "city": "BG",
-      "bitrate": 128
-    },
-    {
-      "id": "bg-eilo-trance-radio",
-      "name": "EILO Trance Radio",
-      "streamUrl": "https://eilo.org/streamer.php?ch=trance",
-      "logo": "logos/bg-eilo-trance-radio.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-trance-radio.png",
-      "category": "DANCE",
-      "country": "BG",
-      "city": "Sofia",
       "bitrate": 128
     },
     {
@@ -2599,7 +2555,7 @@
     {
       "id": "ba-kalman-radio",
       "name": "Kalman Radio",
-      "streamUrl": "https://ssl.surfmusic.de/s.php?s=http://188.40.62.20:8004/stream?1707015516",
+      "streamUrl": "http://188.40.62.20:8004/stream",
       "logo": "logos/ba-kalman-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-kalman-radio.png",
       "category": "POP",
@@ -3895,17 +3851,6 @@
       "bitrate": 128
     },
     {
-      "id": "mk-radio-22",
-      "name": "radio 22",
-      "streamUrl": "https://radio.server14.kariha.net:8008/",
-      "logo": "logos/mk-radio-22.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-radio-22.png",
-      "category": "ROCK",
-      "country": "MK",
-      "city": "MK",
-      "bitrate": 128
-    },
-    {
       "id": "mk-radio-meff",
       "name": "Radio Meff",
       "streamUrl": "https://s32.myradiostream.com:16040/;?type=http&nocache=1688299470?0.591044522318551",
@@ -4190,17 +4135,6 @@
       "country": "MK",
       "city": "Centar †",
       "bitrate": 288
-    },
-    {
-      "id": "mk-just-music-radio",
-      "name": "Just Music Radio",
-      "streamUrl": "https://radiostream.neotel.mk/justmusicradio",
-      "logo": "logos/mk-just-music-radio.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-just-music-radio.png",
-      "category": "POP",
-      "country": "MK",
-      "city": "MK",
-      "bitrate": 256
     },
     {
       "id": "mk-star-radio-boemi-skopje-macedo",
@@ -6953,17 +6887,6 @@
       "bitrate": 128
     },
     {
-      "id": "hr-prolaznik-evergreen-lepoglava",
-      "name": "Prolaznik Evergreen Lepoglava",
-      "streamUrl": "https://s8.ssl-stream.com/prolaznik",
-      "logo": "logos/hr-prolaznik-evergreen-lepoglava.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-prolaznik-evergreen-lepoglava.png",
-      "category": "OLDIES",
-      "country": "HR",
-      "city": "Varaždinska županija",
-      "bitrate": 96
-    },
-    {
       "id": "hr-antena-love",
       "name": "Antena Love",
       "streamUrl": "https://audio.social3.hr/listen/antena_love/radio.mp3",
@@ -7963,17 +7886,6 @@
       "country": "AL",
       "city": "AL",
       "bitrate": 128
-    },
-    {
-      "id": "al-radio-klea",
-      "name": "Radio Klea",
-      "streamUrl": "http://uk21freenew.listen2myradio.com:23300/;",
-      "logo": "logos/al-radio-klea.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-radio-klea.png",
-      "category": "NEWS",
-      "country": "AL",
-      "city": "Elbasan",
-      "bitrate": 96
     },
     {
       "id": "al-radio-maria-albania",
@@ -9474,7 +9386,7 @@
     {
       "id": "rs-xddance-eurodance-radio",
       "name": "XDDance eurodance radio",
-      "streamUrl": "http://94.241.171.205:8000/stream",
+      "streamUrl": "http://185.218.20.130:8000/stream",
       "logo": "logos/rs-xddance-eurodance-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-xddance-eurodance-radio.png",
       "category": "DANCE",
@@ -9637,17 +9549,6 @@
       "bitrate": 128
     },
     {
-      "id": "bg-eilo-mixotic-radio",
-      "name": "EILO Mixotic Radio",
-      "streamUrl": "https://eilo.org/streamer.php?ch=mixotic",
-      "logo": "logos/bg-eilo-mixotic-radio.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-mixotic-radio.png",
-      "category": "DANCE",
-      "country": "BG",
-      "city": "BG",
-      "bitrate": 128
-    },
-    {
       "id": "hr-karlovac-now-dance-90-s-radio",
       "name": "Karlovac NOW Dance 90's radio",
       "streamUrl": "http://s8.iqstreaming.com:8010/stream",
@@ -9656,28 +9557,6 @@
       "category": "DANCE",
       "country": "HR",
       "city": "Karlovačka županija",
-      "bitrate": 128
-    },
-    {
-      "id": "bg-eilo-dubstep-radio",
-      "name": "EILO Dubstep Radio",
-      "streamUrl": "https://eilo.org/streamer.php?ch=dubstep",
-      "logo": "logos/bg-eilo-dubstep-radio.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-dubstep-radio.png",
-      "category": "DANCE",
-      "country": "BG",
-      "city": "BG",
-      "bitrate": 128
-    },
-    {
-      "id": "bg-eilo-hard-techno-radio",
-      "name": "EILO Hard Techno Radio",
-      "streamUrl": "https://eilo.org/streamer.php?ch=hard",
-      "logo": "logos/bg-eilo-hard-techno-radio.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-hard-techno-radio.png",
-      "category": "DANCE",
-      "country": "BG",
-      "city": "BG",
       "bitrate": 128
     },
     {
@@ -9692,28 +9571,6 @@
       "bitrate": 64
     },
     {
-      "id": "bg-eilo-house-radio",
-      "name": "EILO House Radio",
-      "streamUrl": "https://eilo.org/streamer.php?ch=house",
-      "logo": "logos/bg-eilo-house-radio.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-house-radio.png",
-      "category": "DANCE",
-      "country": "BG",
-      "city": "BG",
-      "bitrate": 128
-    },
-    {
-      "id": "bg-eilo-earth-beat-radio",
-      "name": "EILO Earth & Beat Radio",
-      "streamUrl": "https://eilo.org/streamer.php?ch=earthbeat",
-      "logo": "logos/bg-eilo-earth-beat-radio.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-earth-beat-radio.png",
-      "category": "DANCE",
-      "country": "BG",
-      "city": "BG",
-      "bitrate": 128
-    },
-    {
       "id": "hr-radio-deejay-hr",
       "name": "Radio Deejay HR",
       "streamUrl": "http://live.deejay.hr:7002/;",
@@ -9723,28 +9580,6 @@
       "country": "HR",
       "city": "Grad Zagreb",
       "bitrate": 192
-    },
-    {
-      "id": "bg-eilo-psychedelic-radio",
-      "name": "EILO Psychedelic Radio",
-      "streamUrl": "https://eilo.org/streamer.php?ch=psychedelic",
-      "logo": "logos/bg-eilo-psychedelic-radio.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-psychedelic-radio.png",
-      "category": "DANCE",
-      "country": "BG",
-      "city": "BG",
-      "bitrate": 128
-    },
-    {
-      "id": "bg-eilo-drum-bass-radio",
-      "name": "EILO Drum & Bass Radio",
-      "streamUrl": "https://eilo.org/streamer.php?ch=drum",
-      "logo": "logos/bg-eilo-drum-bass-radio.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-eilo-drum-bass-radio.png",
-      "category": "DANCE",
-      "country": "BG",
-      "city": "BG",
-      "bitrate": 128
     },
     {
       "id": "ba-radio-ba-urban",
@@ -9892,7 +9727,7 @@
     {
       "id": "bg-bg-estrada",
       "name": "Bg Estrada",
-      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/BG_ESTRADAAAC_L.aac?dist=onlineradiobox",
+      "streamUrl": "https://play.global.audio/bgestradahi.aac",
       "logo": "logos/bg-bg-estrada.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-bg-estrada.png",
       "category": "DANCE",
@@ -9922,5 +9757,7 @@
       "city": "SI",
       "bitrate": 0
     }
-  ]
+  ],
+  "version": 2,
+  "updatedAt": "2026-12-28T23:11:32Z"
 }

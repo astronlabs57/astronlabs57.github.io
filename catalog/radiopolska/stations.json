@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "stations": [
     {
       "id": "pl-rmf-fm",
@@ -485,15 +485,6 @@
       "genre": "chillout,dance,edm,electronic,house,lofi",
       "description": "Mazowieckie",
       "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-4you-fm.png",
-      "category": "DANCE"
-    },
-    {
-      "id": "pl-danismania-dj-radio",
-      "name": "DanisMania DJ Radio",
-      "streamUrl": "https://s1.slotex.pl/shoutcast/7512/stream",
-      "genre": "edm",
-      "description": "Poland",
-      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-danismania-dj-radio.png",
       "category": "DANCE"
     },
     {
@@ -2441,15 +2432,6 @@
       "category": "DISCO_POLO"
     },
     {
-      "id": "pl-informatics-productions-radio",
-      "name": "Informatics Productions Radio",
-      "streamUrl": "http://radio.lttstore.pl:8000/radio",
-      "genre": "News",
-      "description": "Lubelskie",
-      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-informatics-productions-radio.png",
-      "category": "NEWS"
-    },
-    {
       "id": "pl-rmf-pobudka",
       "name": "RMF Pobudka",
       "streamUrl": "http://195.150.20.246/rmf_pobudka",
@@ -3061,5 +3043,6 @@
       "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-chilli-zet-covers.png",
       "category": "CHILL"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-28T23:11:21Z"
 }
