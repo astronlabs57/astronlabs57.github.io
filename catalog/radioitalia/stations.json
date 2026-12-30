@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "stations": [
     {
       "id": "rtl-102-5",
@@ -794,15 +794,6 @@
       "category": "REGIONAL"
     },
     {
-      "id": "radio-armisa",
-      "name": "Radio Armisa",
-      "streamUrl": "https://onair.armisa.it/listen/armisa/radio.mp3",
-      "genre": "Regionale / Liscio",
-      "description": "Liscio, balera e musica italiana",
-      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-armisa.png?v=2",
-      "category": "REGIONAL"
-    },
-    {
       "id": "radio-studio-delta",
       "name": "Radio Studio Delta",
       "streamUrl": "https://rsd.streamingmedia.it/play.mp3",
@@ -1379,15 +1370,6 @@
       "category": "REGIONAL"
     },
     {
-      "id": "radio-lattemiele-sicilia-ovest",
-      "name": "Radio Lattemiele (Sicilia Ovest)",
-      "streamUrl": "http://streaminglattemiele.lemcloud.net:12200/lemsicilia2.mp3",
-      "genre": "Hits",
-      "description": "Hits broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-lattemiele-sicilia-ovest.png",
-      "category": "REGIONAL"
-    },
-    {
       "id": "radio-lattemiele-sicilia-est",
       "name": "Radio LatteMiele (Sicilia Est)",
       "streamUrl": "http://sr7.inmystream.it:9109/stream.mp3",
@@ -1865,5 +1847,5 @@
       "category": "REGIONAL"
     }
   ],
-  "updatedAt": "2026-12-30T11:58:41Z"
+  "updatedAt": "2026-12-30T12:02:48Z"
 }

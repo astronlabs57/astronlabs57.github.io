@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "stations": [
     {
       "id": "kral_pop",
@@ -197,15 +197,6 @@
       "genre": "Arabesk / Fantezi",
       "description": "Arabesk, fantezi ve Türk müziği",
       "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/kral_fm.png?v=2",
-      "category": "ARABESK"
-    },
-    {
-      "id": "arabesk_fm",
-      "name": "Arabesk FM",
-      "streamUrl": "https://yayin.arabeskfm.biz:8042/stream",
-      "genre": "Arabesk",
-      "description": "Arabesk şarkılar",
-      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/arabesk_fm.png?v=2",
       "category": "ARABESK"
     },
     {
@@ -1595,5 +1586,5 @@
       "category": "DINI"
     }
   ],
-  "updatedAt": "2026-12-30T11:58:35Z"
+  "updatedAt": "2026-12-30T12:02:52Z"
 }

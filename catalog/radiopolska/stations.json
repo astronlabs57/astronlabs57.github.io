@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "stations": [
     {
       "id": "pl-rmf-fm",
@@ -531,15 +531,6 @@
       "description": "Poland",
       "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-jasna-gora.png",
       "category": "POP"
-    },
-    {
-      "id": "pl-radio-club-dj",
-      "name": "RADIO CLUB DJ",
-      "streamUrl": "http://4stream.pl:18272/stream",
-      "genre": "club,dance,dj remix",
-      "description": "Poland",
-      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-club-dj.png",
-      "category": "DANCE"
     },
     {
       "id": "pl-paranormalium",
@@ -1730,15 +1721,6 @@
       "category": "ROCK"
     },
     {
-      "id": "pl-beat-city-krak-w",
-      "name": "Beat City Kraków",
-      "streamUrl": "https://radio.beatcity.pl/listen/beat_city_krakow/radio.mp3",
-      "genre": "city radio,kraków,local news,polska,pop",
-      "description": "Małopolskie",
-      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-beat-city-krak-w.png",
-      "category": "NEWS"
-    },
-    {
       "id": "pl-discoparty-pl-disco-polo",
       "name": "DiscoParty.pl - Disco Polo",
       "streamUrl": "https://s1.slotex.pl/shoutcast/7432/stream?sid=1",
@@ -1937,15 +1919,6 @@
       "category": "POP"
     },
     {
-      "id": "pl-radio-macabrismix",
-      "name": "Radio Macabrismix",
-      "streamUrl": "https://panel.macabrismix.com.pl/listen/macabris_mix_radio_station_1-2c6_ghz/autodj.mp3",
-      "genre": "dancehall,dub reggae,hip hop,rap,reggae",
-      "description": "Poland",
-      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-macabrismix.png",
-      "category": "HIPHOP"
-    },
-    {
       "id": "pl-radio-armageddon",
       "name": "Radio Armageddon",
       "streamUrl": "https://ssl-1.radiohost.pl:11608/",
@@ -2018,15 +1991,6 @@
       "category": "DISCO_POLO"
     },
     {
-      "id": "pl-beat-city-gda-sk",
-      "name": "Beat City Gdańsk",
-      "streamUrl": "https://radio.beatcity.pl/listen/beat_city_gdansk/radio.mp3",
-      "genre": "city radio,gdańsk,local news,polska,pop",
-      "description": "Pomorskie",
-      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-beat-city-gda-sk.png",
-      "category": "NEWS"
-    },
-    {
       "id": "pl-radio-clubbeat",
       "name": "Radio ClubBeat",
       "streamUrl": "https://play.clubbeat.eu/listen/club_beat/radio.mp3",
@@ -2061,15 +2025,6 @@
       "description": "Mazowieckie",
       "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-asymetria.png?v=2",
       "category": "ROCK"
-    },
-    {
-      "id": "pl-beat-city-ole-nica",
-      "name": "Beat City Oleśnica",
-      "streamUrl": "https://olesnica.beatcity.pl/listen/radio/radio.mp3",
-      "genre": "city radio,local news,oleśnica,polska,po",
-      "description": "Dolnośląskie",
-      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-beat-city-ole-nica.png",
-      "category": "NEWS"
     },
     {
       "id": "pl-beat-city-wroc-aw",
@@ -3116,5 +3071,5 @@
       "category": "NEWS"
     }
   ],
-  "updatedAt": "2026-12-30T11:58:48Z"
+  "updatedAt": "2026-12-30T12:03:54Z"
 }

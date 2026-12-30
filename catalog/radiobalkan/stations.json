@@ -2498,17 +2498,6 @@
       "bitrate": 96
     },
     {
-      "id": "ba-radio-osvit",
-      "name": "﻿﻿Radio Osvit",
-      "streamUrl": "https://radio.dukahosting.com/8020/stream",
-      "logo": "logos/ba-radio-osvit.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-osvit.png",
-      "category": "POP",
-      "country": "BA",
-      "city": "Republika Srpska",
-      "bitrate": 128
-    },
-    {
       "id": "ba-radio-rujnica-zavidovici",
       "name": "Radio Rujnica Zavidovici",
       "streamUrl": "https://r.name.ba:7115/stream",
@@ -5787,17 +5776,6 @@
       "bitrate": 128
     },
     {
-      "id": "rs-muzicki-radio-101",
-      "name": "Muzicki Radio 101",
-      "streamUrl": "https://as1.radioserveri.com:8090/radio.mp3",
-      "logo": "logos/rs-muzicki-radio-101.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-muzicki-radio-101.png?v=2",
-      "category": "POP",
-      "country": "RS",
-      "city": "RS",
-      "bitrate": 128
-    },
-    {
       "id": "rs-radio-u-ice",
       "name": "Radio Užice",
       "streamUrl": "https://radio.rostersoft.cloud/listen/radiouzice/radio.mp3",
@@ -6423,17 +6401,6 @@
       "country": "BG",
       "city": "BG",
       "bitrate": 128
-    },
-    {
-      "id": "bg-radio-lagoshevtsi",
-      "name": "Radio Lagoshevtsi",
-      "streamUrl": "https://radio.vidinlan.com/mp3",
-      "logo": "logos/bg-radio-lagoshevtsi.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-lagoshevtsi.png",
-      "category": "POP",
-      "country": "BG",
-      "city": "Vidin",
-      "bitrate": 0
     },
     {
       "id": "bg-easy-radio",
@@ -9329,17 +9296,6 @@
       "bitrate": 128
     },
     {
-      "id": "ro-virgin-radio-romania",
-      "name": "Virgin Radio Romania",
-      "streamUrl": "https://astreaming.edi.ro:8443/VirginRadio_aac",
-      "logo": "logos/ro-virgin-radio-romania.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-virgin-radio-romania.png",
-      "category": "POP",
-      "country": "RO",
-      "city": "București",
-      "bitrate": 128
-    },
-    {
       "id": "rs-tdi-radio",
       "name": "TDI Radio",
       "streamUrl": "http://streaming.tdiradio.com:8000/tdiradio",
@@ -10049,6 +10005,6 @@
       "country": "RS"
     }
   ],
-  "version": 6,
-  "updatedAt": "2026-12-30T12:00:00Z"
+  "version": 7,
+  "updatedAt": "2026-12-30T12:04:09Z"
 }

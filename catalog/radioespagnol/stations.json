@@ -10,15 +10,6 @@
       "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/los40.png"
     },
     {
-      "id": "cadena-100",
-      "name": "Cadena 100",
-      "streamUrl": "https://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
-      "genre": "Pop / Variedad",
-      "description": "La mejor variedad musical",
-      "category": "POP",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cadena-100.png"
-    },
-    {
       "id": "cadena-dial",
       "name": "Cadena Dial",
       "streamUrl": "https://radiotvzafra.es/cadenadial",
@@ -413,15 +404,6 @@
       "description": "99.5 FM Montevideo - La radio de referencia en Uruguay",
       "category": "LATINO",
       "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/del-sol-uruguay.png"
-    },
-    {
-      "id": "radio-uruguay-1050",
-      "name": "Radio Uruguay 1050 AM",
-      "streamUrl": "https://radios.iwstreaming.uy/8036/stream",
-      "genre": "Radio Pública de Uruguay",
-      "description": "Información y cultura desde Montevideo",
-      "category": "LATINO",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-uruguay-1050.png"
     },
     {
       "id": "union-radio-venezuela",
@@ -2980,6 +2962,6 @@
       "category": "JAZZ_CHILL"
     }
   ],
-  "version": 6,
-  "updatedAt": "2026-12-30T11:59:24Z"
+  "version": 7,
+  "updatedAt": "2026-12-30T12:03:14Z"
 }
