@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "stations": [
     {
       "id": "pl-rmf-fm",
@@ -485,7 +485,7 @@
       "genre": "chillout,dance,edm,electronic,house,lofi",
       "description": "Mazowieckie",
       "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-4you-fm.png",
-      "category": "DANCE"
+      "category": "CHILL"
     },
     {
       "id": "pl-radio-freee",
@@ -566,7 +566,7 @@
       "genre": "chillout,electronic,electronica",
       "description": "Poland",
       "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-el-stacja-hq.png",
-      "category": "DANCE"
+      "category": "CHILL"
     },
     {
       "id": "pl-polskie-radio-katowice",
@@ -1628,7 +1628,7 @@
       "genre": "chillout,indie,indie dance,indie electro",
       "description": "Mazowieckie",
       "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-stanis-aw-w.png",
-      "category": "DANCE"
+      "category": "CHILL"
     },
     {
       "id": "pl-eska-pozna",
@@ -1808,7 +1808,7 @@
       "genre": "indie pop,latino,lounge,r'n'b funk,smoot",
       "description": "Dolnośląskie",
       "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radio-ram.png?v=2",
-      "category": "ROCK"
+      "category": "CHILL"
     },
     {
       "id": "pl-tok-fm",
@@ -3069,7 +3069,52 @@
       "description": "Radio 07 (Fundacja 07) — Crime, Jazz",
       "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/radio-07-fundacja-07.png",
       "category": "CHILL"
+    },
+    {
+      "id": "ap-radio",
+      "name": "AP Radio",
+      "streamUrl": "https://apradio.online/stream/radio.mp3?source=partner",
+      "genre": "Deep House, Electronic",
+      "description": "AP Radio — Deep House, Electronic",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/ap-radio.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "rmf-club",
+      "name": "RMF Club",
+      "streamUrl": "http://31.192.216.7/CLUB",
+      "genre": "Club",
+      "description": "RMF Club — Club",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/rmf-club.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "palloty-skie-radio-ewangelizacyjne-pallotti-fm",
+      "name": "Pallotyńskie Radio Ewangelizacyjne Pallotti.FM",
+      "streamUrl": "http://s1.slotex.pl:7074/stream/",
+      "genre": "Christian, Christian Pop",
+      "description": "Pallotyńskie Radio Ewangelizacyjne Pallotti.FM — Christian, Christian Pop",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/palloty-skie-radio-ewangelizacyjne-pallotti-fm.png",
+      "category": "CHILL"
+    },
+    {
+      "id": "fala-ai-cleanwhale-radio",
+      "name": "Fala AI - CleanWhale Radio",
+      "streamUrl": "https://radio.cleanwhale.pl/live.mp3?src=radio-browser",
+      "genre": "Ai, Lofi",
+      "description": "Fala AI - CleanWhale Radio — Ai, Lofi",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/fala-ai-cleanwhale-radio.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "mazurske-radijo",
+      "name": "Mazurske Radijo",
+      "streamUrl": "https://stream-172.zeno.fm/h6af85mhunhvv",
+      "genre": "Talk",
+      "description": "Mazurske Radijo — Talk",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/mazurske-radijo.png",
+      "category": "NEWS"
     }
   ],
-  "updatedAt": "2026-12-30T07:38:44Z"
+  "updatedAt": "2026-12-30T11:58:48Z"
 }

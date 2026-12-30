@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "stations": [
     {
       "id": "rtl-102-5",
@@ -1043,7 +1043,7 @@
       "genre": "Ambient",
       "description": "Ambient broadcaster.",
       "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-raheem.png?v=2",
-      "category": "HIPHOP"
+      "category": "JAZZ_CHILL"
     },
     {
       "id": "radio-elleuno",
@@ -1719,7 +1719,151 @@
       "description": "70 80 — 1970S, 1980S",
       "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/70-80.png",
       "category": "RETRO"
+    },
+    {
+      "id": "radio-m2o-on-air",
+      "name": "Radio m2o - On Air",
+      "streamUrl": "https://streamcdnb3-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/play1.m3u8",
+      "genre": "Commercial, Dance",
+      "description": "Radio m2o - On Air — Commercial, Dance",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-m2o-on-air.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-calabria-international",
+      "name": "Radio Calabria International",
+      "streamUrl": "https://www.radiocalabriainternational.com/listen/rci/radio.mp3",
+      "genre": "Folk, Local",
+      "description": "Radio Calabria International — Folk, Local",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-calabria-international.png",
+      "category": "POP"
+    },
+    {
+      "id": "rtr-99-canale-pooh",
+      "name": "RTR 99 Canale Pooh",
+      "streamUrl": "https://rtr99.fluidstream.eu/rtr99_pooh.mp3",
+      "genre": "Italian Pop, Pop Rock",
+      "description": "RTR 99 Canale Pooh — Italian Pop, Pop Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/rtr-99-canale-pooh.png",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "radio-gioconda",
+      "name": "Radio Gioconda",
+      "streamUrl": "https://eu7.fastcast4u.com/proxy/radiofvg?mp=/;",
+      "genre": "Hits, Musica Italiana",
+      "description": "Radio Gioconda — Hits, Musica Italiana",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-gioconda.png",
+      "category": "ITALIANA"
+    },
+    {
+      "id": "m2o-originals-radio",
+      "name": "m2o originals radio",
+      "streamUrl": "https://stream.laut.fm/m2o-originals-radio",
+      "genre": "Dance Music, Electronic Dance Music",
+      "description": "m2o originals radio — Dance Music, Electronic Dance Music",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/m2o-originals-radio.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "deejay-time",
+      "name": "Deejay Time",
+      "streamUrl": "https://streamcdnr5-4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejaytime/live.m3u8",
+      "genre": "Classic Dance, Club Dance",
+      "description": "Deejay Time — Classic Dance, Club Dance",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/deejay-time.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "apocalix-radio",
+      "name": "Apocalix Radio",
+      "streamUrl": "https://apocalixradio.pmsi.it/hls/radioapocalix/live.m3u8",
+      "genre": "Country, Experimental",
+      "description": "Apocalix Radio — Country, Experimental",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/apocalix-radio.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "radio-index",
+      "name": "Radio Index",
+      "streamUrl": "https://radio.indexhub.it/stream",
+      "genre": "Dance, Electronic",
+      "description": "Radio Index — Dance, Electronic",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-index.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "forever-90",
+      "name": "FOREVER 90",
+      "streamUrl": "https://stream.laut.fm/forever90",
+      "genre": "1990S, Dance",
+      "description": "FOREVER 90 — 1990S, Dance",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/forever-90.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "radio-charlie",
+      "name": "Radio Charlie",
+      "streamUrl": "https://a6.asurahosting.com:8620/radio.mp3",
+      "genre": "Blues, Classic Rock",
+      "description": "Radio Charlie — Blues, Classic Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-charlie.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "funky-radio-classic-funk-only",
+      "name": "Funky Radio - Classic Funk Only",
+      "streamUrl": "https://my.streamingmedia.it/listen/discofunk/play",
+      "genre": "1970S, 1980S",
+      "description": "Funky Radio - Classic Funk Only — 1970S, 1980S",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/funky-radio-classic-funk-only.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "radio-dance-anni-90",
+      "name": "RADIO DANCE anni 90",
+      "streamUrl": "https://radiodance.streamingmedia.it/it.aac",
+      "genre": "1990S, Dance",
+      "description": "RADIO DANCE anni 90 — 1990S, Dance",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-dance-anni-90.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "dj-work-radio",
+      "name": "Dj Work Radio",
+      "streamUrl": "https://usa1-vn.mixstream.net/8010/listen.mp3",
+      "genre": "Afro House, Dance",
+      "description": "Dj Work Radio — Afro House, Dance",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/dj-work-radio.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "ff-radio-live",
+      "name": "FF Radio Live",
+      "streamUrl": "https://stream.rmstudio.app/ffradio.mp3",
+      "genre": "Acoustic, Bar",
+      "description": "FF Radio Live — Acoustic, Bar",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/ff-radio-live.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "italo-sound-radio",
+      "name": "Italo Sound Radio",
+      "streamUrl": "http://stream.italosound.com:8000/italosound",
+      "genre": "Dance, Electronic",
+      "description": "Italo Sound Radio — Dance, Electronic",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/italo-sound-radio.png",
+      "category": "REGIONAL"
+    },
+    {
+      "id": "rcs-napoli",
+      "name": "RCS Napoli",
+      "streamUrl": "http://ice12.fluidstream.net/fluid1201.mp3",
+      "genre": "Adult Contemporary, Napoli",
+      "description": "RCS Napoli — Adult Contemporary, Napoli",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/rcs-napoli.png",
+      "category": "REGIONAL"
     }
   ],
-  "updatedAt": "2026-12-30T07:38:31Z"
+  "updatedAt": "2026-12-30T11:58:41Z"
 }

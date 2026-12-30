@@ -2807,8 +2807,179 @@
       "description": "Babyradio Nanas — Children, Kids",
       "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/babyradio-nanas.png",
       "category": "KIDS"
+    },
+    {
+      "id": "exclusively-dua-lipa",
+      "name": "+Exclusively Dua Lipa",
+      "streamUrl": "https://streaming.exclusive.radio/er-app/dualipa/icecast.audio",
+      "genre": "2010S, 2020S",
+      "description": "+Exclusively Dua Lipa — 2010S, 2020S",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/exclusively-dua-lipa.png",
+      "category": "POP"
+    },
+    {
+      "id": "cl-sicos-reggaeton-24-7",
+      "name": "CLÁSICOS REGGAETON 24_7",
+      "streamUrl": "https://stream.zeno.fm/2g1qkn4cbpeuv",
+      "genre": "Hits, Reggaeton",
+      "description": "CLÁSICOS REGGAETON 24_7 — Hits, Reggaeton",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cl-sicos-reggaeton-24-7.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "salsa-y-mas-cali",
+      "name": "Salsa y mas Cali",
+      "streamUrl": "https://stream.zeno.fm/42w3pfn7pzzuv",
+      "genre": "Latino, Reggaeton",
+      "description": "Salsa y mas Cali — Latino, Reggaeton",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/salsa-y-mas-cali.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "salsa-latina",
+      "name": "Salsa Latina",
+      "streamUrl": "https://play10.tikast.com/proxy/zsalsalatina?mp=/stream",
+      "genre": "Big Band, Latin Jazz",
+      "description": "Salsa Latina — Big Band, Latin Jazz",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/salsa-latina.png",
+      "category": "LATINO"
+    },
+    {
+      "id": "novaia-radio",
+      "name": "NovaIA Radio",
+      "streamUrl": "https://novaiaradio.com/listen/novaiaradio/radio.mp3",
+      "genre": "24/7, Electronic",
+      "description": "NovaIA Radio — 24/7, Electronic",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/novaia-radio.png",
+      "category": "ESPANOLA"
+    },
+    {
+      "id": "caf-costura-rock",
+      "name": "Café Costura & Rock",
+      "streamUrl": "https://grupoentornonoticias.xyz/listen/cafe-costura-rock/stream",
+      "genre": "Clasicos, Rock En Espanol",
+      "description": "Café Costura & Rock — Clasicos, Rock En Espanol",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/caf-costura-rock.png",
+      "category": "ESPANOLA"
+    },
+    {
+      "id": "la-x-medell-n-103-9-fm",
+      "name": "La X Medellín 103.9 FM",
+      "streamUrl": "https://tupanel.info:8000/stream",
+      "genre": "Dance, Electro",
+      "description": "La X Medellín 103.9 FM — Dance, Electro",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/la-x-medell-n-103-9-fm.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "la-fm-plus-96-9-medell-n",
+      "name": "La FM Plus 96.9 - Medellín",
+      "streamUrl": "https://co-e1-p-e-aa1-audio.cdn.mdstrm.com/live-audio-aw/632cb5dd08346a0889655d9d",
+      "genre": "1980S, 1990S",
+      "description": "La FM Plus 96.9 - Medellín — 1980S, 1990S",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/la-fm-plus-96-9-medell-n.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "rock-pop-latino",
+      "name": "ROCK POP LATINO",
+      "streamUrl": "https://stream.zeno.fm/6wna3u3m21zuv",
+      "genre": "1980S, 1990S",
+      "description": "ROCK POP LATINO — 1980S, 1990S",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rock-pop-latino.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "oldies-fm",
+      "name": "Oldies FM",
+      "streamUrl": "https://h3004255.stratoserver.net:8000/oldiesfmmovil",
+      "genre": "1960S, 1970S",
+      "description": "Oldies FM — 1960S, 1970S",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/oldies-fm.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "wonder-80-s-flashback",
+      "name": "Wonder 80's Flashback",
+      "streamUrl": "https://80.streeemer.com/listen/80s/radio.aac",
+      "genre": "1980S, 80S En Español",
+      "description": "Wonder 80's Flashback — 1980S, 80S En Español",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/wonder-80-s-flashback.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "exclusively-shakira",
+      "name": "+Exclusively Shakira",
+      "streamUrl": "https://streaming.exclusive.radio/er-app/shakira/icecast.audio",
+      "genre": "1990S, 2000S",
+      "description": "+Exclusively Shakira — 1990S, 2000S",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/exclusively-shakira.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "radio-exterior-de-espa-a",
+      "name": "Radio Exterior de España",
+      "streamUrl": "https://dispatcher.rndfnk.com/crtve/rneree/main/mp3/high",
+      "genre": "International News, News",
+      "description": "Radio Exterior de España — International News, News",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-exterior-de-espa-a.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "cope-granada",
+      "name": "Cope Granada",
+      "streamUrl": "http://flucast13-h-cloud.flumotion.com/cope/net1.mp3",
+      "genre": "Entretenimiento, Local News",
+      "description": "Cope Granada — Entretenimiento, Local News",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cope-granada.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "221radio-fm-103-1",
+      "name": "221Radio (FM 103.1)",
+      "streamUrl": "https://radios.solumedia.com:10815/stream",
+      "genre": "News, Sports",
+      "description": "221Radio (FM 103.1) — News, Sports",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/221radio-fm-103-1.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "radio-viva-fenix-ipiales-hjnm-1220-khz-am",
+      "name": "Radio Viva Fenix Ipiales (HJNM, 1220 kHz AM)",
+      "streamUrl": "https://radiolatina.info/8172/stream",
+      "genre": "Culture, Ipiales",
+      "description": "Radio Viva Fenix Ipiales (HJNM, 1220 kHz AM) — Culture, Ipiales",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-viva-fenix-ipiales-hjnm-1220-khz-am.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "radio-san-luis",
+      "name": "Radio San Luis",
+      "streamUrl": "https://servidor18.brlogic.com:7178/live",
+      "genre": "Classical",
+      "description": "Radio San Luis — Classical",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-san-luis.png",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "colombia-lounge",
+      "name": "Colombia Lounge",
+      "streamUrl": "https://play10.tikast.com/proxy/collounge?mp=/stream",
+      "genre": "Chill, Chillout",
+      "description": "Colombia Lounge — Chill, Chillout",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/colombia-lounge.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "pakito-fm",
+      "name": "Pakito FM",
+      "streamUrl": "https://nodo102.liveradio.com.es/8016/stream",
+      "genre": "Blues, Blues Rock",
+      "description": "Pakito FM — Blues, Blues Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pakito-fm.png",
+      "category": "JAZZ_CHILL"
     }
   ],
-  "version": 5,
-  "updatedAt": "2026-12-30T07:38:41Z"
+  "version": 6,
+  "updatedAt": "2026-12-30T11:59:24Z"
 }

@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "stations": [
     {
       "id": "derti",
@@ -1079,7 +1079,7 @@
       "genre": "Ambient",
       "description": "Ambient broadcaster.",
       "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/pueblo-vista-radio.png",
-      "category": "HIPHOP"
+      "category": "JAZZ_CHILL"
     },
     {
       "id": "preveza-dee-jay-934",
@@ -1538,7 +1538,7 @@
       "genre": "1980S, 1990S",
       "description": "90s Heaven — 1980S, 1990S",
       "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/90s-heaven.png",
-      "category": "HIPHOP"
+      "category": "HITS"
     },
     {
       "id": "5-ellada-sports",
@@ -1620,7 +1620,142 @@
       "description": "80smania — 1980S, Oldies",
       "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/80smania.png",
       "category": "ROCK_ALT"
+    },
+    {
+      "id": "laiko-107",
+      "name": "Laiko 107",
+      "streamUrl": "https://stream-19.zeno.fm/58uqx820dnzuv?zs=OPfJ6wakTOq-2IVqejRhMg",
+      "genre": "Greek Folk Music",
+      "description": "Laiko 107 — Greek Folk Music",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/laiko-107.png",
+      "category": "LAIKA"
+    },
+    {
+      "id": "99-5",
+      "name": "Πειρατικός 99.5",
+      "streamUrl": "https://shoutcast.k-planet.eu/9800/stream;",
+      "genre": "Greek Folk Music, Oldies",
+      "description": "Πειρατικός 99.5 — Greek Folk Music, Oldies",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/99-5.png",
+      "category": "LAIKA"
+    },
+    {
+      "id": "93-2",
+      "name": "Ελληνικός 93.2",
+      "streamUrl": "https://orange.live24.gr/orange9320",
+      "genre": "Greek Music",
+      "description": "Ελληνικός 93.2 — Greek Music",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/93-2.png",
+      "category": "GREEK_POP"
+    },
+    {
+      "id": "88-2",
+      "name": "'Αρωμα 88.2",
+      "streamUrl": "https://streams.enjoyfm.gr:48502/aroma.mp3",
+      "genre": "Greek Music",
+      "description": "'Αρωμα 88.2 — Greek Music",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/88-2.png",
+      "category": "GREEK_POP"
+    },
+    {
+      "id": "nrg-91",
+      "name": "NRG 91",
+      "streamUrl": "https://sh.onweb.gr/9100/stream/;",
+      "genre": "Mainstream, Pop",
+      "description": "NRG 91 — Mainstream, Pop",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/nrg-91.png",
+      "category": "HITS"
+    },
+    {
+      "id": "club-fm-gr",
+      "name": "Club FM GR",
+      "streamUrl": "https://stream-32.zeno.fm/z8cp1nqwhnruv?zs=sUtan8GnTDGarEqChfudfg&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb",
+      "genre": "Dark Progressive, Electronica",
+      "description": "Club FM GR — Dark Progressive, Electronica",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/club-fm-gr.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "athens-free-radio",
+      "name": "Athens Free Radio",
+      "streamUrl": "http://n12.radiojar.com/e206r95qsp8uv?rj-ttl=5&rj-tok=AAABhMPbz3sAf9_4FoIJiUmkoA",
+      "genre": "1980S, 1990S",
+      "description": "Athens Free Radio — 1980S, 1990S",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/athens-free-radio.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "1055xtreme",
+      "name": "1055Xtreme",
+      "streamUrl": "https://radio.1055rock.gr:32056/live",
+      "genre": "Heavy Metal, Rock",
+      "description": "1055Xtreme — Heavy Metal, Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/1055xtreme.png",
+      "category": "ROCK_ALT"
+    },
+    {
+      "id": "metalourgio-radio",
+      "name": "Metalourgio Radio",
+      "streamUrl": "http://cast.metalourgio.com:8427/stream192.pls",
+      "genre": "Avant-Garde Metal, Black Metal",
+      "description": "Metalourgio Radio — Avant-Garde Metal, Black Metal",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/metalourgio-radio.png",
+      "category": "ROCK_ALT"
+    },
+    {
+      "id": "mega-news-104-6",
+      "name": "Mega News 104.6",
+      "streamUrl": "https://nmcdn-ea00263bf2fa4959b1207c5b169d1517.msvdn.net/icecastRelay/S92303783/lih0S0uubyJi/icecast",
+      "genre": "News, News Talk",
+      "description": "Mega News 104.6 — News, News Talk",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/mega-news-104-6.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "cafe-102-4",
+      "name": "Cafe 102.4",
+      "streamUrl": "https://s6.onweb.gr/8046/;",
+      "genre": "News, News Talk",
+      "description": "Cafe 102.4 — News, News Talk",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/cafe-102-4.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "over-gr",
+      "name": "Over GR",
+      "streamUrl": "https://netradio.live24.gr/overfm-internet",
+      "genre": "Sports News, Sports Talk",
+      "description": "Over GR — Sports News, Sports Talk",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/over-gr.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "prime-103-7",
+      "name": "Prime 103.7",
+      "streamUrl": "https://radio.prime1037.gr/radio/prime",
+      "genre": "News Talk, Sports News",
+      "description": "Prime 103.7 — News Talk, Sports News",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/prime-103-7.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "chill-fm-gr",
+      "name": "Chill FM GR",
+      "streamUrl": "https://stream-61.zeno.fm/p2rk6a1pfg0uv?zs=vzCFMjdPQzq1cC0zehM5Aw&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb",
+      "genre": "Downtempo, Electronic Chill-Out",
+      "description": "Chill FM GR — Downtempo, Electronic Chill-Out",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/chill-fm-gr.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "ark-of-rare-sounds",
+      "name": "Ark of Rare Sounds",
+      "streamUrl": "https://a4.asurahosting.com/listen/arkofraresounds/radio.mp3",
+      "genre": "Ambient, Atmospheric",
+      "description": "Ark of Rare Sounds — Ambient, Atmospheric",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/ark-of-rare-sounds.png",
+      "category": "JAZZ_CHILL"
     }
   ],
-  "updatedAt": "2026-12-30T07:38:29Z"
+  "updatedAt": "2026-12-30T11:58:49Z"
 }

@@ -4219,7 +4219,7 @@
       "streamUrl": "http://server.webnetradio.net:5490/stream?",
       "logo": "logos/mk-radio-bravo-smooth-jazz-mix-ra.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-radio-bravo-smooth-jazz-mix-ra.png",
-      "category": "DANCE",
+      "category": "CHILL",
       "country": "MK",
       "city": "MK",
       "bitrate": 128
@@ -9334,7 +9334,7 @@
       "streamUrl": "https://astreaming.edi.ro:8443/VirginRadio_aac",
       "logo": "logos/ro-virgin-radio-romania.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-virgin-radio-romania.png",
-      "category": "HIPHOP",
+      "category": "POP",
       "country": "RO",
       "city": "București",
       "bitrate": 128
@@ -9817,8 +9817,238 @@
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-rogla.png",
       "category": "ROCK",
       "country": "SI"
+    },
+    {
+      "id": "hr-radio-banovina",
+      "name": "Radio Banovina",
+      "streamUrl": "http://stream1.radio-banovina.hr:8008/;",
+      "genre": "Folk",
+      "description": "Radio Banovina — Folk",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-radio-banovina.png",
+      "category": "FOLK",
+      "country": "HR"
+    },
+    {
+      "id": "ro-radio-atomic-romania",
+      "name": "Radio Atomic Romania",
+      "streamUrl": "https://radio.sonicpanel.ro:9958/stream",
+      "genre": "Dance, Etno",
+      "description": "Radio Atomic Romania — Dance, Etno",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-atomic-romania.png",
+      "category": "FOLK",
+      "country": "RO"
+    },
+    {
+      "id": "rs-cool-radio",
+      "name": "Cool Radio",
+      "streamUrl": "http://176.9.30.66/cool64",
+      "genre": "Folk",
+      "description": "Cool Radio — Folk",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-cool-radio.png",
+      "category": "FOLK",
+      "country": "RS"
+    },
+    {
+      "id": "hr-otvoreni-radio-u-ivo",
+      "name": "Otvoreni radio - Uživo",
+      "streamUrl": "http://stream.otvoreni.hr/otvoreni",
+      "genre": "Pop",
+      "description": "Otvoreni radio - Uživo — Pop",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-otvoreni-radio-u-ivo.png",
+      "category": "POP",
+      "country": "HR"
+    },
+    {
+      "id": "bg-fresh",
+      "name": "Fresh!",
+      "streamUrl": "http://193.108.24.21:8000/fresh",
+      "genre": "Hits",
+      "description": "Fresh! — Hits",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-fresh.png",
+      "category": "POP",
+      "country": "BG"
+    },
+    {
+      "id": "ro-radio-impuls-cluj-napoca-101-5-fm",
+      "name": "Radio Impuls -Cluj Napoca 101,5 FM",
+      "streamUrl": "https://live.radio-impuls.ro/stream",
+      "genre": "Hits",
+      "description": "Radio Impuls -Cluj Napoca 101,5 FM — Hits",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-impuls-cluj-napoca-101-5-fm.png",
+      "category": "POP",
+      "country": "RO"
+    },
+    {
+      "id": "ro-pescobar-radio",
+      "name": "Pescobar Radio",
+      "streamUrl": "https://listen.radioking.com/radio/701141/stream/766385",
+      "genre": "Afro House, Chill",
+      "description": "Pescobar Radio — Afro House, Chill",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-pescobar-radio.png",
+      "category": "DANCE",
+      "country": "RO"
+    },
+    {
+      "id": "ro-radio-hot-style",
+      "name": "Radio Hot Style",
+      "streamUrl": "http://mp3.radiohot.ro:8000/stream",
+      "genre": "Dance, Dance Pop",
+      "description": "Radio Hot Style — Dance, Dance Pop",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-hot-style.png",
+      "category": "DANCE",
+      "country": "RO"
+    },
+    {
+      "id": "ro-radio-as-fm-petrecere-buz-u",
+      "name": "Radio AS fm petrecere -Buzău",
+      "streamUrl": "https://stream.zeno.fm/ze76t581tm0uv",
+      "genre": "Dance, Manele",
+      "description": "Radio AS fm petrecere -Buzău — Dance, Manele",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-as-fm-petrecere-buz-u.png",
+      "category": "DANCE",
+      "country": "RO"
+    },
+    {
+      "id": "ro-play-urban",
+      "name": "Play Urban",
+      "streamUrl": "http://live.playradio.org:9090/UrbanHD",
+      "genre": "Explicit, Hip Hop",
+      "description": "Play Urban — Explicit, Hip Hop",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-play-urban.png",
+      "category": "HIPHOP",
+      "country": "RO"
+    },
+    {
+      "id": "ro-radio-noise-hip-hop",
+      "name": "Radio Noise Hip-Hop",
+      "streamUrl": "https://radio.sonicpanel.ro:9110/stream",
+      "genre": "Explicit, Hip Hop",
+      "description": "Radio Noise Hip-Hop — Explicit, Hip Hop",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-noise-hip-hop.png",
+      "category": "HIPHOP",
+      "country": "RO"
+    },
+    {
+      "id": "rs-st-251f6995",
+      "name": "РТС - Радио Београд - Рокенролер",
+      "streamUrl": "https://rtsradio-live.morescreens.com/RTS_2_006/audio/chunklist.m3u8",
+      "genre": "Rock",
+      "description": "РТС - Радио Београд - Рокенролер — Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-st-251f6995.png",
+      "category": "ROCK",
+      "country": "RS"
+    },
+    {
+      "id": "hr-antena-zg",
+      "name": "Antena ZG",
+      "streamUrl": "http://live.antenazagreb.hr:8000/;",
+      "genre": "Pop, Rock",
+      "description": "Antena ZG — Pop, Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-antena-zg.png",
+      "category": "ROCK",
+      "country": "HR"
+    },
+    {
+      "id": "bg-blade-radio",
+      "name": "Blade Radio",
+      "streamUrl": "https://listen.nobexradio.com/station_bladeradio",
+      "genre": "Blues, Blues Rock",
+      "description": "Blade Radio — Blues, Blues Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-blade-radio.png",
+      "category": "ROCK",
+      "country": "BG"
+    },
+    {
+      "id": "ro-radio-vacan-a-gold",
+      "name": "Radio Vacanța - Gold",
+      "streamUrl": "https://stream4.srr.ro:8443/gold_rv",
+      "genre": "1980S, 1990S",
+      "description": "Radio Vacanța - Gold — 1980S, 1990S",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-vacan-a-gold.png",
+      "category": "OLDIES",
+      "country": "RO"
+    },
+    {
+      "id": "ro-radiodoamna-bac-u",
+      "name": "RadioDoamna -Bacău",
+      "streamUrl": "https://stream.zeno.fm/qu8nargeashvv",
+      "genre": "Oldies, Pop",
+      "description": "RadioDoamna -Bacău — Oldies, Pop",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radiodoamna-bac-u.png",
+      "category": "OLDIES",
+      "country": "RO"
+    },
+    {
+      "id": "ro-fun-radio-romania",
+      "name": "FUN Radio Romania",
+      "streamUrl": "http://online.webcastradio.ro/fun",
+      "genre": "1990S, 2000S",
+      "description": "FUN Radio Romania — 1990S, 2000S",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-fun-radio-romania.png",
+      "category": "OLDIES",
+      "country": "RO"
+    },
+    {
+      "id": "ro-aria-ambient-radio",
+      "name": "Aria Ambient Radio",
+      "streamUrl": "https://malaimare.eu/listen/aria_ambient_radio/radio.mp3",
+      "genre": "Ambiental, Chillout",
+      "description": "Aria Ambient Radio — Ambiental, Chillout",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-aria-ambient-radio.png",
+      "category": "CHILL",
+      "country": "RO"
+    },
+    {
+      "id": "ro-mind-fuel-radio-dark-jazz",
+      "name": "Mind Fuel Radio · Dark Jazz",
+      "streamUrl": "https://141-144-200-199.nip.io/darkjazz.mp3",
+      "genre": "24/7, Dark Jazz",
+      "description": "Mind Fuel Radio · Dark Jazz — 24/7, Dark Jazz",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-mind-fuel-radio-dark-jazz.png",
+      "category": "CHILL",
+      "country": "RO"
+    },
+    {
+      "id": "ro-moonrise-radio-relaxing-music-chillout",
+      "name": "Moonrise Radio - Relaxing Music & Chillout",
+      "streamUrl": "https://radio.sunrise85fm.ro/listen/moonrise_radio/radio.mp3",
+      "genre": "Ambient, Balearic",
+      "description": "Moonrise Radio - Relaxing Music & Chillout — Ambient, Balearic",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-moonrise-radio-relaxing-music-chillout.png",
+      "category": "CHILL",
+      "country": "RO"
+    },
+    {
+      "id": "ro-digi-fm",
+      "name": "DIGI FM",
+      "streamUrl": "http://edge76.rdsnet.ro:84/digifm/digifm.mp3",
+      "genre": "News",
+      "description": "DIGI FM — News",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-digi-fm.png",
+      "category": "NEWS",
+      "country": "RO"
+    },
+    {
+      "id": "rs-202",
+      "name": "РТС - Радио Београд - 202",
+      "streamUrl": "https://rtsradio-live.morescreens.com/RTS_2_004/audio/chunklist.m3u8",
+      "genre": "News, Talk",
+      "description": "РТС - Радио Београд - 202 — News, Talk",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-202.png",
+      "category": "NEWS",
+      "country": "RS"
+    },
+    {
+      "id": "rs-st-cb6ebb2b",
+      "name": "РТС - Радио Београд - 2",
+      "streamUrl": "https://rtsradio-live.morescreens.com/RTS_2_002/audio/chunklist.m3u8",
+      "genre": "News, Talk",
+      "description": "РТС - Радио Београд - 2 — News, Talk",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-st-cb6ebb2b.png",
+      "category": "NEWS",
+      "country": "RS"
     }
   ],
-  "version": 5,
-  "updatedAt": "2026-12-30T07:39:04Z"
+  "version": 6,
+  "updatedAt": "2026-12-30T12:00:00Z"
 }

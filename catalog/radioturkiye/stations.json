@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "stations": [
     {
       "id": "kral_pop",
@@ -1467,7 +1467,133 @@
       "description": "Harbi Damar FM — Arabesk, Pop",
       "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/harbi-damar-fm.png",
       "category": "ARABESK"
+    },
+    {
+      "id": "slowt-rk",
+      "name": "SlowTürk",
+      "streamUrl": "https://stream.radyotvonline.net/hls/play/slowturk.m3u8",
+      "genre": "Ballads, Turkish Pop",
+      "description": "SlowTürk — Ballads, Turkish Pop",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/slowt-rk.png",
+      "category": "SLOW"
+    },
+    {
+      "id": "energy-2000",
+      "name": "Energy 2000",
+      "streamUrl": "https://free.rcast.net/73238",
+      "genre": "1980S, 1990S",
+      "description": "Energy 2000 — 1980S, 1990S",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/energy-2000.png",
+      "category": "TURKISH_POP"
+    },
+    {
+      "id": "karadenizim-fm-101-9",
+      "name": "Karadenizim FM 101.9",
+      "streamUrl": "https://karadenizimfm.kesintisizyayin.com/9990/stream",
+      "genre": "Black Sea, Folk",
+      "description": "Karadenizim FM 101.9 — Black Sea, Folk",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/karadenizim-fm-101-9.png",
+      "category": "HALK"
+    },
+    {
+      "id": "gurbet-i-fm",
+      "name": "Gurbetçi FM",
+      "streamUrl": "https://live.radyositesihazir.com/8062/stream",
+      "genre": "Turkish Arabesque, Turkish Folk",
+      "description": "Gurbetçi FM — Turkish Arabesque, Turkish Folk",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/gurbet-i-fm.png",
+      "category": "HALK"
+    },
+    {
+      "id": "balkanikafm",
+      "name": "BalkanikaFM",
+      "streamUrl": "https://cast6.asurahosting.com/proxy/kazanlak/stream",
+      "genre": "Balkan, Dance",
+      "description": "BalkanikaFM — Balkan, Dance",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/balkanikafm.png",
+      "category": "HITS"
+    },
+    {
+      "id": "radyovizyon-fm-93-0",
+      "name": "Radyovizyon FM 93.0",
+      "streamUrl": "https://stream.netradyom.com/radio/9300/radio.mp3",
+      "genre": "Ankara, Hits",
+      "description": "Radyovizyon FM 93.0 — Ankara, Hits",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyovizyon-fm-93-0.png",
+      "category": "HITS"
+    },
+    {
+      "id": "hedgehog-radio",
+      "name": "Hedgehog Radio",
+      "streamUrl": "https://stream.hedgehogradio.com/radio.mp3",
+      "genre": "Atmospheric, Darkwave",
+      "description": "Hedgehog Radio — Atmospheric, Darkwave",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/hedgehog-radio.png",
+      "category": "ROCK_ALT"
+    },
+    {
+      "id": "radiotedu-rock",
+      "name": "RadioTEDU Rock",
+      "streamUrl": "https://stream.radiotedu.com/rock",
+      "genre": "Alternative, Ankara",
+      "description": "RadioTEDU Rock — Alternative, Ankara",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radiotedu-rock.png",
+      "category": "ROCK_ALT"
+    },
+    {
+      "id": "solfej-fm",
+      "name": "Solfej FM",
+      "streamUrl": "https://solfejfm.netradyo.tr/stream",
+      "genre": "Alternatif, Nostalji",
+      "description": "Solfej FM — Alternatif, Nostalji",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/solfej-fm.png",
+      "category": "SLOW"
+    },
+    {
+      "id": "devrek-fm",
+      "name": "Devrek FM",
+      "streamUrl": "https://stream.turkiyeradyolari.com:8116/stream",
+      "genre": "Slow Pop",
+      "description": "Devrek FM — Slow Pop",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/devrek-fm.png",
+      "category": "SLOW"
+    },
+    {
+      "id": "ulusal-radyo",
+      "name": "Ulusal Radyo",
+      "streamUrl": "https://radyo.ulusalkanal.net.tr/9302/stream",
+      "genre": "News, Talk",
+      "description": "Ulusal Radyo — News, Talk",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/ulusal-radyo.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "93-0-igdir-fm",
+      "name": "(93.0) IGDIR FM",
+      "streamUrl": "https://yayin.yayindakiler.com:4158/;",
+      "genre": "Entretenimiento, Local News",
+      "description": "(93.0) IGDIR FM — Entretenimiento, Local News",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/93-0-igdir-fm.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "konya-i-sra-fm",
+      "name": "Konya İsra FM",
+      "streamUrl": "https://yayin2.canliyayin.org:8210/;stream",
+      "genre": "Islam, Islamic",
+      "description": "Konya İsra FM — Islam, Islamic",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/konya-i-sra-fm.png",
+      "category": "DINI"
+    },
+    {
+      "id": "m-sl-manlar-fm-i-slami-sohbet-ve-dini-radyo",
+      "name": "Müslümanlar FM — İslami Sohbet ve Dini Radyo",
+      "streamUrl": "http://radyoserver1.okeylisans.com:7123/stream",
+      "genre": "Dini Sohbet, Ilahi",
+      "description": "Müslümanlar FM — İslami Sohbet ve Dini Radyo — Dini Sohbet, Ilahi",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/m-sl-manlar-fm-i-slami-sohbet-ve-dini-radyo.png",
+      "category": "DINI"
     }
   ],
-  "updatedAt": "2026-12-30T07:38:38Z"
+  "updatedAt": "2026-12-30T11:58:35Z"
 }

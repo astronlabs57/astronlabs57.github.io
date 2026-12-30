@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "stations": [
     {
       "id": "hitfm",
@@ -827,7 +827,7 @@
       "genre": "Metal",
       "description": "Metal broadcaster.",
       "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/радіопіхота.png",
-      "category": "HIPHOP"
+      "category": "ROCK"
     },
     {
       "id": "rock-ballads",
@@ -1143,7 +1143,25 @@
       "description": "K-Pop 24 — Kpop",
       "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/k-pop-24.png",
       "category": "POP"
+    },
+    {
+      "id": "high-beam-radio",
+      "name": "High Beam Radio",
+      "streamUrl": "https://myradio24.org/highbeam",
+      "genre": "Aor, Biker Rock",
+      "description": "High Beam Radio — Aor, Biker Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/high-beam-radio.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "st-2e7c079f",
+      "name": "Радіо Світанок",
+      "streamUrl": "https://online.radiosvitanok.org.ua/live",
+      "genre": "Catholic, Catholic Religious",
+      "description": "Радіо Світанок — Catholic, Catholic Religious",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/st-2e7c079f.png",
+      "category": "NEWS"
     }
   ],
-  "updatedAt": "2026-12-30T07:38:36Z"
+  "updatedAt": "2026-12-30T11:58:26Z"
 }

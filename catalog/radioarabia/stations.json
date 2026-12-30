@@ -6530,8 +6530,188 @@
       "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-lbi-zaman.png",
       "category": "CLASSICS",
       "country": "LB"
+    },
+    {
+      "id": "ae-positively-good-morning-om",
+      "name": "Positively Good Morning -om",
+      "streamUrl": "https://streaming.positivity.radio/pr/goodmorning/icecast.audio",
+      "genre": "Hits, In The Morning",
+      "description": "Positively Good Morning -om — Hits, In The Morning",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ae-positively-good-morning-om.png",
+      "category": "POP",
+      "country": "AE"
+    },
+    {
+      "id": "lb-al-saqr-online-radio",
+      "name": "Al Saqr Online Radio",
+      "streamUrl": "https://stream.zeno.fm/28oiocehr1ytv",
+      "genre": "Arabic, Hits",
+      "description": "Al Saqr Online Radio — Arabic, Hits",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-al-saqr-online-radio.png",
+      "category": "POP",
+      "country": "LB"
+    },
+    {
+      "id": "ae-exclusively-queen",
+      "name": "Exclusively Queen",
+      "streamUrl": "https://nl4.mystreaming.net/er/queen/icecast.audio",
+      "genre": "Pop, Rock",
+      "description": "Exclusively Queen — Pop, Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ae-exclusively-queen.png",
+      "category": "POP",
+      "country": "AE"
+    },
+    {
+      "id": "lb-sabah-radio",
+      "name": "Sabah Radio",
+      "streamUrl": "https://stream.zeno.fm/3p1ec6shguhvv",
+      "genre": "Arabic, Oldies",
+      "description": "Sabah Radio — Arabic, Oldies",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-sabah-radio.png",
+      "category": "CLASSICS",
+      "country": "LB"
+    },
+    {
+      "id": "ae-oldies-vibes",
+      "name": "Oldies Vibes",
+      "streamUrl": "https://oldies.streeemer.com/listen/oldies/radio.aac",
+      "genre": "Oldies",
+      "description": "Oldies Vibes — Oldies",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ae-oldies-vibes.png",
+      "category": "CLASSICS",
+      "country": "AE"
+    },
+    {
+      "id": "dz-the-road-classic-hits-deep-cuts-more",
+      "name": "THE ROAD CLASSIC HITS, DEEP CUTS & MORE",
+      "streamUrl": "https://cast5.asurahosting.com/proxy/theroad/stream",
+      "genre": "Americana, Blues",
+      "description": "THE ROAD CLASSIC HITS, DEEP CUTS & MORE — Americana, Blues",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/dz-the-road-classic-hits-deep-cuts-more.png",
+      "category": "CLASSICS",
+      "country": "DZ"
+    },
+    {
+      "id": "lb-ayat-al-quran-radio",
+      "name": "Ayat Al Quran Radio",
+      "streamUrl": "https://stream.zeno.fm/1fatuk10fkhvv",
+      "genre": "Islamic, Quran",
+      "description": "Ayat Al Quran Radio — Islamic, Quran",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-ayat-al-quran-radio.png",
+      "category": "QURAN",
+      "country": "LB"
+    },
+    {
+      "id": "ma-st-965b4388",
+      "name": "صوت الأمل إسلام",
+      "streamUrl": "https://stream.zeno.fm/b4k9amb62d0uv.mp3",
+      "genre": "Arabic, Islamic",
+      "description": "صوت الأمل إسلام — Arabic, Islamic",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ma-st-965b4388.png",
+      "category": "QURAN",
+      "country": "MA"
+    },
+    {
+      "id": "lb-irtiqaa-way-radio-87-5-fm",
+      "name": "Irtiqaa Way Radio 87.5 FM",
+      "streamUrl": "https://streams.radio.co/s8c9468a81/listen",
+      "genre": "Islamic, Quran",
+      "description": "Irtiqaa Way Radio 87.5 FM — Islamic, Quran",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-irtiqaa-way-radio-87-5-fm.png",
+      "category": "QURAN",
+      "country": "LB"
+    },
+    {
+      "id": "tn-radio-med-tunisie",
+      "name": "Radio Med Tunisie",
+      "streamUrl": "http://stream6.tanitweb.com/radiomed",
+      "genre": "News",
+      "description": "Radio Med Tunisie — News",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/tn-radio-med-tunisie.png",
+      "category": "NEWS",
+      "country": "TN"
+    },
+    {
+      "id": "lb-voix-du-liban-arabe",
+      "name": "Voix du Liban Arabe",
+      "streamUrl": "https://stream.zeno.fm/eek5rvi7rxytv",
+      "genre": "News, Politics",
+      "description": "Voix du Liban Arabe — News, Politics",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-voix-du-liban-arabe.png",
+      "category": "NEWS",
+      "country": "LB"
+    },
+    {
+      "id": "lb-voix-du-liban-93-3-vdl",
+      "name": "Voix du Liban 93.3 (VDL)",
+      "streamUrl": "http://vps1.osina.cloud:9318/stream",
+      "genre": "News, Pop",
+      "description": "Voix du Liban 93.3 (VDL) — News, Pop",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-voix-du-liban-93-3-vdl.png",
+      "category": "NEWS",
+      "country": "LB"
+    },
+    {
+      "id": "ae-almas-fm",
+      "name": "Almas FM / ألماس إف إم",
+      "streamUrl": "https://radio.almasfm.com/listen/almasfm/radio.mp3",
+      "genre": "Arabic, Jazz",
+      "description": "Almas FM / ألماس إف إم — Arabic, Jazz",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ae-almas-fm.png",
+      "category": "MUSIC",
+      "country": "AE"
+    },
+    {
+      "id": "lb-star-lb-fm-arabic-remix",
+      "name": "Star LB FM Arabic Remix",
+      "streamUrl": "https://stream.zeno.fm/5u91z7t3afhvv",
+      "genre": "Arabic, Dance",
+      "description": "Star LB FM Arabic Remix — Arabic, Dance",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-star-lb-fm-arabic-remix.png",
+      "category": "MUSIC",
+      "country": "LB"
+    },
+    {
+      "id": "lb-sawt-el-nagham",
+      "name": "Sawt El Nagham",
+      "streamUrl": "https://stream.zeno.fm/66sfwug4ag0uv",
+      "genre": "Arabic",
+      "description": "Sawt El Nagham — Arabic",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-sawt-el-nagham.png",
+      "category": "MUSIC",
+      "country": "LB"
+    },
+    {
+      "id": "ae-radio-classica-strauss",
+      "name": "Radio Classica - Strauss",
+      "streamUrl": "https://drive.uber.radio/uber/crstrauss/icecast.audio",
+      "genre": "Classical",
+      "description": "Radio Classica - Strauss — Classical",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ae-radio-classica-strauss.png",
+      "category": "CULTURE",
+      "country": "AE"
+    },
+    {
+      "id": "ae-c-r-beethoven",
+      "name": "C.R - Beethoven",
+      "streamUrl": "http://drive.uber.radio/uber/crbeethoven/icecast.audio",
+      "genre": "Classical",
+      "description": "C.R - Beethoven — Classical",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ae-c-r-beethoven.png",
+      "category": "CULTURE",
+      "country": "AE"
+    },
+    {
+      "id": "ae-classical-radio-debussy",
+      "name": "Classical Radio - Debussy",
+      "streamUrl": "https://drive.uber.radio/uber/crdebussy/icecast.audio",
+      "genre": "Classical",
+      "description": "Classical Radio - Debussy — Classical",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ae-classical-radio-debussy.png",
+      "category": "CULTURE",
+      "country": "AE"
     }
   ],
-  "version": 5,
-  "updatedAt": "2026-12-30T07:39:11Z"
+  "version": 6,
+  "updatedAt": "2026-12-30T12:00:00Z"
 }

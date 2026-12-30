@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "stations": [
     {
       "id": "novoe-radio",
@@ -1728,7 +1728,169 @@
       "description": "Bad Boys Blue — Discography",
       "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/bad-boys-blue.png",
       "category": "RETRO"
+    },
+    {
+      "id": "st-a3a21183",
+      "name": "Радио Гармония",
+      "streamUrl": "https://online.garmoniyafm.com/listen/garm/256",
+      "genre": "1980S, 1990S",
+      "description": "Радио Гармония — 1980S, 1990S",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/st-a3a21183.png",
+      "category": "POP"
+    },
+    {
+      "id": "metaradio",
+      "name": "Metaradio",
+      "streamUrl": "https://s2.metaradio.ru/mradio.aacp",
+      "genre": "Russian Dance Electronic Pop Hits Radio",
+      "description": "Metaradio — Russian Dance Electronic Pop Hits Radio",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/metaradio.png",
+      "category": "POP"
+    },
+    {
+      "id": "st-54537966",
+      "name": "Радио Ностальжи Россия",
+      "streamUrl": "https://listen7.myradio24.com/alexx333",
+      "genre": "1970S, 1980S",
+      "description": "Радио Ностальжи Россия — 1970S, 1980S",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/st-54537966.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "radio-gameplay",
+      "name": "Radio Gameplay",
+      "streamUrl": "https://c22.radioboss.fm:8144/GamePlay",
+      "genre": "16Bit, 8 Bit",
+      "description": "Radio Gameplay — 16Bit, 8 Bit",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-gameplay.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "radio-medved",
+      "name": "Radio Medved",
+      "streamUrl": "https://air.radiomedved.ru/rm320_main",
+      "genre": "Dance, Dance Music",
+      "description": "Radio Medved — Dance, Dance Music",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-medved.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "record-minimal",
+      "name": "Record Minimal",
+      "streamUrl": "https://radiorecord.hostingradio.ru/mini96.aacp",
+      "genre": "Minimal, Minimal Tech House",
+      "description": "Record Minimal — Minimal, Minimal Tech House",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/record-minimal.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "101-ru-enigma",
+      "name": "101.ru Enigma",
+      "streamUrl": "https://srv01.gpmradio.ru/stream/pro/aac/64/175",
+      "genre": "Discography",
+      "description": "101.ru Enigma — Discography",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/101-ru-enigma.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "st-21c76ca5",
+      "name": "Алла Пугачева",
+      "streamUrl": "https://stream.pcradio.ru/Alla_Pugacheva-hi",
+      "genre": "Discography, Pop",
+      "description": "Алла Пугачева — Discography, Pop",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/st-21c76ca5.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "motoradio-low-aac-24-kbps",
+      "name": "MOTORADIO, Low AAC 24 kbps",
+      "streamUrl": "https://stream.motoradio.online/low-aac",
+      "genre": "Blues, Classic Rock",
+      "description": "MOTORADIO, Low AAC 24 kbps — Blues, Classic Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/motoradio-low-aac-24-kbps.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "radio-iskatel",
+      "name": "Radio Iskatel",
+      "streamUrl": "https://iskatel.hostingradio.ru:8015/iskatel-128.mp3",
+      "genre": "Russian Rock",
+      "description": "Radio Iskatel — Russian Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-iskatel.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "joe-dassin",
+      "name": "Joe Dassin",
+      "streamUrl": "https://stream.pcradio.ru/Joe_Dassin-hi",
+      "genre": "Discography, French Chansons",
+      "description": "Joe Dassin — Discography, French Chansons",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/joe-dassin.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "get-radio-3",
+      "name": "get.radio — Шансон (Английский)",
+      "streamUrl": "https://get-radio.sipout.ai/stream/chanson-en.mp3",
+      "genre": "Chanson, Sipout.Ai",
+      "description": "get.radio — Шансон (Английский) — Chanson, Sipout.Ai",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/get-radio-3.png",
+      "category": "CHANSON"
+    },
+    {
+      "id": "st-1b885004",
+      "name": "Соловьёв FM",
+      "streamUrl": "http://rfe04.akacast.akamaistream.net/7/509/437762/v1/ibb.akacast.akamaistream.net/rfe04.m3u",
+      "genre": "News, Politics",
+      "description": "Соловьёв FM — News, Politics",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/st-1b885004.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "st-bbdc150f",
+      "name": "Радио МИР",
+      "streamUrl": "https://icecast-mirtv.cdnvideo.ru/radio_mir_256",
+      "genre": "Wapmahka, Новости",
+      "description": "Радио МИР — Wapmahka, Новости",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/st-bbdc150f.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "luxury-lounge-late-night-deep-sleep-meditation",
+      "name": "Luxury Lounge - Late night, Deep sleep & Meditation",
+      "streamUrl": "http://188.40.109.122:8000/ices3",
+      "genre": "Chillout, Lounge",
+      "description": "Luxury Lounge - Late night, Deep sleep & Meditation — Chillout, Lounge",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/luxury-lounge-late-night-deep-sleep-meditation.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "st-56626dde",
+      "name": "ГУСЬ.Дипхаус",
+      "streamUrl": "https://stream.radiogoose.ru/listen/deep/play",
+      "genre": "Chillout, Deep",
+      "description": "ГУСЬ.Дипхаус — Chillout, Deep",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/st-56626dde.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "st-b4844cba",
+      "name": "Радио РБЖ",
+      "streamUrl": "https://rbj.recomedy.ru/online",
+      "genre": "Archive, Comedy",
+      "description": "Радио РБЖ — Archive, Comedy",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/st-b4844cba.png",
+      "category": "SPOKEN"
+    },
+    {
+      "id": "st-f748cf62",
+      "name": "Дигравиль ФМ",
+      "streamUrl": "https://jecarchive.ru/radio.mp3",
+      "genre": "Alternative, Comedy",
+      "description": "Дигравиль ФМ — Alternative, Comedy",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/st-f748cf62.png",
+      "category": "SPOKEN"
     }
   ],
-  "updatedAt": "2026-12-30T07:38:33Z"
+  "updatedAt": "2026-12-30T11:58:54Z"
 }
