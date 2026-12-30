@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "stations": [
     {
       "id": "novoe-radio",
@@ -1602,7 +1602,133 @@
       "description": "????????? ????? radio station (US).",
       "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/russian-bards.png",
       "category": "DIASPORA"
+    },
+    {
+      "id": "st-14456374",
+      "name": "Соня",
+      "streamUrl": "https://rr-sonya.hostingradio.ru/sonya96.aacp",
+      "genre": "Детское",
+      "description": "Соня — Детское",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/st-14456374.png",
+      "category": "KIDS"
+    },
+    {
+      "id": "radio-oldhit",
+      "name": "Radio OldHit",
+      "streamUrl": "https://oldhit.org:8000/",
+      "genre": "1980S, 1990S",
+      "description": "Radio OldHit — 1980S, 1990S",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-oldhit.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "st-d3c7412c",
+      "name": "РАДИО ГУСЬ",
+      "streamUrl": "https://stream.radiogoose.ru/listen/radiogoose/play",
+      "genre": "Bigroom, Dance",
+      "description": "РАДИО ГУСЬ — Bigroom, Dance",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/st-d3c7412c.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "adriano-celentano",
+      "name": "Adriano Celentano",
+      "streamUrl": "https://stream.pcradio.app/Chelentano-med",
+      "genre": "Classic Rock, Discography",
+      "description": "Adriano Celentano — Classic Rock, Discography",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/adriano-celentano.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "get-radio",
+      "name": "get.radio — Шансон (Без вокала)",
+      "streamUrl": "https://get-radio.sipout.ai/stream/chanson-instrumental.mp3",
+      "genre": "Chanson, Sipout.Ai",
+      "description": "get.radio — Шансон (Без вокала) — Chanson, Sipout.Ai",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/get-radio.png",
+      "category": "CHANSON"
+    },
+    {
+      "id": "st-9c194465",
+      "name": "Ночной звонок",
+      "streamUrl": "https://listen7.myradio24.com/74828",
+      "genre": "Шансон",
+      "description": "Ночной звонок — Шансон",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/st-9c194465.png",
+      "category": "CHANSON"
+    },
+    {
+      "id": "get-radio-2",
+      "name": "get.radio — Шансон (Русский)",
+      "streamUrl": "https://get-radio.sipout.ai/stream/chanson-ru.mp3",
+      "genre": "Chanson, Sipout.Ai",
+      "description": "get.radio — Шансон (Русский) — Chanson, Sipout.Ai",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/get-radio-2.png",
+      "category": "CHANSON"
+    },
+    {
+      "id": "disco-magic",
+      "name": "Disco Magic - Новогоднее",
+      "streamUrl": "https://radio.discomagic.ru/mood-novogodnee",
+      "genre": "Christmas, Disco",
+      "description": "Disco Magic - Новогоднее — Christmas, Disco",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/disco-magic.png",
+      "category": "POP"
+    },
+    {
+      "id": "disco-magic-2",
+      "name": "Disco Magic",
+      "streamUrl": "https://radio.discomagic.ru/all",
+      "genre": "Dance, Disco",
+      "description": "Disco Magic — Dance, Disco",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/disco-magic-2.png",
+      "category": "POP"
+    },
+    {
+      "id": "coffee-wave",
+      "name": "Coffee Wave",
+      "streamUrl": "https://coffee-wave.ru:8000/aac",
+      "genre": "Ai, Hits",
+      "description": "Coffee Wave — Ai, Hits",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/coffee-wave.png",
+      "category": "POP"
+    },
+    {
+      "id": "armin-van-buuren-record",
+      "name": "Armin van Buuren (Record)",
+      "streamUrl": "https://radiorecord.hostingradio.ru/armin96.aacp",
+      "genre": "Club Dance Electronic House Trance, Club",
+      "description": "Armin van Buuren (Record) — Club Dance Electronic House Trance, Club House Tranc",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/armin-van-buuren-record.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "101-ru-italo-disco",
+      "name": "101.ru Italo Disco",
+      "streamUrl": "https://srv01.gpmradio.ru/stream/pro/aac/64/161",
+      "genre": "Dance, Euro Disco",
+      "description": "101.ru Italo Disco — Dance, Euro Disco",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/101-ru-italo-disco.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "101-ru-michael-jackson",
+      "name": "101.ru Michael Jackson",
+      "streamUrl": "https://srv01.gpmradio.ru/stream/pro/aac/64/52",
+      "genre": "Discography",
+      "description": "101.ru Michael Jackson — Discography",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/101-ru-michael-jackson.png",
+      "category": "RETRO"
+    },
+    {
+      "id": "bad-boys-blue",
+      "name": "Bad Boys Blue",
+      "streamUrl": "https://stream.pcradio.ru/Bad_Boys_Blue-hi",
+      "genre": "Discography",
+      "description": "Bad Boys Blue — Discography",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/bad-boys-blue.png",
+      "category": "RETRO"
     }
   ],
-  "updatedAt": "2026-12-30T07:11:24Z"
+  "updatedAt": "2026-12-30T07:29:58Z"
 }

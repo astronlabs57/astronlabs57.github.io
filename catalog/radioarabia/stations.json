@@ -6390,8 +6390,148 @@
       "country": "KM",
       "city": "KM",
       "bitrate": 128
+    },
+    {
+      "id": "ae-positively-sleep-kids-om",
+      "name": "Positively Sleep Kids -om",
+      "streamUrl": "https://streaming.positivity.radio/pr/sleepkids/icecast.audio",
+      "genre": "Ambient And Relaxation Music, Kids",
+      "description": "Positively Sleep Kids -om — Ambient And Relaxation Music, Kids",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ae-positively-sleep-kids-om.png",
+      "category": "KIDS",
+      "country": "AE"
+    },
+    {
+      "id": "ma-st-dfd74f60",
+      "name": "صوت الأمل أطفال",
+      "streamUrl": "https://stream.zeno.fm/xk3p6u7rvy8uv.mp3",
+      "genre": "Arabic, Children",
+      "description": "صوت الأمل أطفال — Arabic, Children",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ma-st-dfd74f60.png",
+      "category": "KIDS",
+      "country": "MA"
+    },
+    {
+      "id": "ae-positively-running-om",
+      "name": "Positively Running -om",
+      "streamUrl": "https://streaming.positivity.radio/pr/running/icecast.audio",
+      "genre": "Electronic, Hits",
+      "description": "Positively Running -om — Electronic, Hits",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ae-positively-running-om.png",
+      "category": "SPORTS",
+      "country": "AE"
+    },
+    {
+      "id": "ae-classical-radio-beethoven",
+      "name": "Classical Radio - Beethoven",
+      "streamUrl": "https://drive.uber.radio/uber/crbeethoven/icecast.audio",
+      "genre": "Classical",
+      "description": "Classical Radio - Beethoven — Classical",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ae-classical-radio-beethoven.png",
+      "category": "CULTURE",
+      "country": "AE"
+    },
+    {
+      "id": "ae-classical-radio-vivaldi",
+      "name": "Classical Radio - Vivaldi",
+      "streamUrl": "https://drive.uber.radio/uber/crvivaldi/icecast.audio",
+      "genre": "Classical",
+      "description": "Classical Radio - Vivaldi — Classical",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ae-classical-radio-vivaldi.png",
+      "category": "CULTURE",
+      "country": "AE"
+    },
+    {
+      "id": "ae-classical-radio-chopin",
+      "name": "Classical Radio - Chopin",
+      "streamUrl": "https://drive.uber.radio/uber/crchopin/icecast.audio",
+      "genre": "Classical",
+      "description": "Classical Radio - Chopin — Classical",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ae-classical-radio-chopin.png",
+      "category": "CULTURE",
+      "country": "AE"
+    },
+    {
+      "id": "ae-classical-radio-john-williams-guitarist",
+      "name": "Classical Radio - John Williams (guitarist)",
+      "streamUrl": "https://drive.uber.radio/uber/crjohnwilliamsguitarist/icecast.audio",
+      "genre": "Classical Guitar",
+      "description": "Classical Radio - John Williams (guitarist) — Classical Guitar",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ae-classical-radio-john-williams-guitarist.png",
+      "category": "CULTURE",
+      "country": "AE"
+    },
+    {
+      "id": "lb-wa3-radio-arabica",
+      "name": "Wa3 Radio وع - Arabica",
+      "streamUrl": "https://stream.wa3.live/arabica.mp3",
+      "genre": "Arabic, Arabic Music",
+      "description": "Wa3 Radio وع - Arabica — Arabic, Arabic Music",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-wa3-radio-arabica.png",
+      "category": "POP",
+      "country": "LB"
+    },
+    {
+      "id": "lb-beirut-beats-station",
+      "name": "Beirut Beats Station",
+      "streamUrl": "https://stream.zeno.fm/eepzp860exhvv",
+      "genre": "Arabic, Dance",
+      "description": "Beirut Beats Station — Arabic, Dance",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-beirut-beats-station.png",
+      "category": "POP",
+      "country": "LB"
+    },
+    {
+      "id": "ma-medina-fm-nostalgie-128-kbps",
+      "name": "Medina FM Nostalgie (128 kbps)",
+      "streamUrl": "https://medinanachat.ice.infomaniak.ch/medinanachat-128.mp3",
+      "genre": "Oldies, Pop",
+      "description": "Medina FM Nostalgie (128 kbps) — Oldies, Pop",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ma-medina-fm-nostalgie-128-kbps.png",
+      "category": "POP",
+      "country": "MA"
+    },
+    {
+      "id": "lb-abc-red-fm",
+      "name": "ABC Red FM",
+      "streamUrl": "https://stream.zeno.fm/uq9wmejy9hytv",
+      "genre": "Dance, Pop",
+      "description": "ABC Red FM — Dance, Pop",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-abc-red-fm.png",
+      "category": "POP",
+      "country": "LB"
+    },
+    {
+      "id": "ma-medina-fm-tarab-128-kbps",
+      "name": "Medina FM Tarab (128 kbps)",
+      "streamUrl": "https://medinatarab.ice.infomaniak.ch/medinatarab-128.mp3",
+      "genre": "Nostalgic, Tarab Music",
+      "description": "Medina FM Tarab (128 kbps) — Nostalgic, Tarab Music",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ma-medina-fm-tarab-128-kbps.png",
+      "category": "CLASSICS",
+      "country": "MA"
+    },
+    {
+      "id": "ae-positively-sleep-classical-om",
+      "name": "Positively Sleep Classical -om",
+      "streamUrl": "https://streaming.positivity.radio/pr/sleepclassical/icecast.audio",
+      "genre": "Ambient, Classic",
+      "description": "Positively Sleep Classical -om — Ambient, Classic",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/ae-positively-sleep-classical-om.png",
+      "category": "CLASSICS",
+      "country": "AE"
+    },
+    {
+      "id": "lb-lbi-zaman",
+      "name": "lbi Zaman",
+      "streamUrl": "http://dione.shoutca.st:8165/;",
+      "genre": "Oldies, Tarab",
+      "description": "lbi Zaman — Oldies, Tarab",
+      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-lbi-zaman.png",
+      "category": "CLASSICS",
+      "country": "LB"
     }
   ],
-  "version": 3,
-  "updatedAt": "2026-12-30T07:03:56Z"
+  "version": 4,
+  "updatedAt": "2026-12-30T07:30:35Z"
 }

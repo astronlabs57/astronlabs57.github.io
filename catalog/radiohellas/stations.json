@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "stations": [
     {
       "id": "derti",
@@ -1512,7 +1512,115 @@
       "description": "International radio station (CY).",
       "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/zucca-radio.png",
       "category": "CYPRUS"
+    },
+    {
+      "id": "radio-art-inspire-2",
+      "name": "Radio Art - Inspire",
+      "streamUrl": "http://air.radioart.com/fDisney.mp3",
+      "genre": "Anime, Children",
+      "description": "Radio Art - Inspire — Anime, Children",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-inspire-2.png",
+      "category": "KIDS"
+    },
+    {
+      "id": "1431am-2",
+      "name": "1431AM",
+      "streamUrl": "https://www.1431am.org:8001/1431high",
+      "genre": "Antifa News, Electronic",
+      "description": "1431AM — Antifa News, Electronic",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/1431am-2.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "90s-heaven",
+      "name": "90s Heaven",
+      "streamUrl": "https://sp3.streams.ovh/8070/stream",
+      "genre": "1980S, 1990S",
+      "description": "90s Heaven — 1980S, 1990S",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/90s-heaven.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "5-ellada-sports",
+      "name": "5.ELLADA SPORTS",
+      "streamUrl": "https://tls-chrome.live24.gr/3297?http://stream.ellada943.gr:10198/radio.mp3",
+      "genre": "Sports",
+      "description": "5.ELLADA SPORTS — Sports",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/5-ellada-sports.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "postgame-web-radio",
+      "name": "Postgame Web Radio",
+      "streamUrl": "https://cloudwebradio.com/8336/stream",
+      "genre": "Sports News, Sports Talk",
+      "description": "Postgame Web Radio — Sports News, Sports Talk",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/postgame-web-radio.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "pao-radio",
+      "name": "PAO Radio",
+      "streamUrl": "https://s32.radiolize.com:8010/radio.mp3?t=1794158757424",
+      "genre": "Rock, Sports Talk",
+      "description": "PAO Radio — Rock, Sports Talk",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/pao-radio.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "89-2",
+      "name": "Ρυθμός 89.2",
+      "streamUrl": "http://s4.onweb.gr:8892/stream?type=http&nocache=136101",
+      "genre": "Greek, Mainstream",
+      "description": "Ρυθμός 89.2 — Greek, Mainstream",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/89-2.png",
+      "category": "LAIKA"
+    },
+    {
+      "id": "sfera-94-4",
+      "name": "Sfera 94.4",
+      "streamUrl": "http://netradio.live24.gr/sfera941nauplio",
+      "genre": "Greek, Mainstream",
+      "description": "Sfera 94.4 — Greek, Mainstream",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/sfera-94-4.png",
+      "category": "LAIKA"
+    },
+    {
+      "id": "radio-art-chillout",
+      "name": "Radio Art - Chillout",
+      "streamUrl": "http://air.radioart.com/fChillout.mp3",
+      "genre": "Chillout, Electronic",
+      "description": "Radio Art - Chillout — Chillout, Electronic",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/radio-art-chillout.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "chillout-treepines",
+      "name": "Chillout TreePines",
+      "streamUrl": "https://n07.radiojar.com/n4dzb3znn3quv.mp3?rj-ttl=5&rj-tok=AAABhNTTrbwAVrK_m_qtIxI5pQ",
+      "genre": "Chillout, Downtempo",
+      "description": "Chillout TreePines — Chillout, Downtempo",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/chillout-treepines.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "metal-athens",
+      "name": "Metal Athens",
+      "streamUrl": "https://smartstream.myautodj.com:8090/stream",
+      "genre": "Hardrock, Metal",
+      "description": "Metal Athens — Hardrock, Metal",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/metal-athens.png",
+      "category": "ROCK_ALT"
+    },
+    {
+      "id": "80smania",
+      "name": "80smania",
+      "streamUrl": "http://158.69.114.190:8024/stream",
+      "genre": "1980S, Oldies",
+      "description": "80smania — 1980S, Oldies",
+      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/80smania.png",
+      "category": "ROCK_ALT"
     }
   ],
-  "updatedAt": "2026-12-28T23:10:51Z"
+  "updatedAt": "2026-12-30T07:30:05Z"
 }

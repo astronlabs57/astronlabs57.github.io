@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "stations": [
     {
       "id": "hitfm",
@@ -1107,7 +1107,43 @@
       "description": "Ambient radio station (UA).",
       "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/7-rays-radio.png",
       "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "st-cbe036bd",
+      "name": "Радіо Гомер (Україна)",
+      "streamUrl": "https://radio.homer.in.ua/listen/rh/radio96.aac",
+      "genre": "Accessibility, Assistive Technology",
+      "description": "Радіо Гомер (Україна) — Accessibility, Assistive Technology",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/st-cbe036bd.png",
+      "category": "CULTURE"
+    },
+    {
+      "id": "radoxo-mix",
+      "name": "Radoxo Mix",
+      "streamUrl": "https://stream.zeno.fm/cojfxwtd06otv",
+      "genre": "Dance, Dj Mix",
+      "description": "Radoxo Mix — Dance, Dj Mix",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radoxo-mix.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "megapolis-fm-105-2-kryvyi-rih",
+      "name": "Megapolis FM 105.2 Kryvyi Rih",
+      "streamUrl": "https://cast.megapolis.fm/listen/kryvyi_rih/radio.mp3",
+      "genre": "Pop",
+      "description": "Megapolis FM 105.2 Kryvyi Rih — Pop",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/megapolis-fm-105-2-kryvyi-rih.png",
+      "category": "POP"
+    },
+    {
+      "id": "k-pop-24",
+      "name": "K-Pop 24",
+      "streamUrl": "https://lux.radio.tvstitch.com/k-pop-sd",
+      "genre": "Kpop",
+      "description": "K-Pop 24 — Kpop",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/k-pop-24.png",
+      "category": "POP"
     }
   ],
-  "updatedAt": "2026-12-30T07:02:15Z"
+  "updatedAt": "2026-12-30T07:29:46Z"
 }

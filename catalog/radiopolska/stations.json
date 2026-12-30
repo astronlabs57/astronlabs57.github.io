@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "stations": [
     {
       "id": "pl-rmf-fm",
@@ -3033,7 +3033,43 @@
       "description": "Poland",
       "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-chilli-zet-covers.png",
       "category": "CHILL"
+    },
+    {
+      "id": "radio-mbox-disco-polo",
+      "name": "Radio Mbox - Disco Polo",
+      "streamUrl": "http://s3.slotex.pl:7222/stream",
+      "genre": "Disco, Disco Polo",
+      "description": "Radio Mbox - Disco Polo — Disco, Disco Polo",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/radio-mbox-disco-polo.png",
+      "category": "DISCO_POLO"
+    },
+    {
+      "id": "monty-sounds-radio",
+      "name": "Monty Sounds Radio",
+      "streamUrl": "https://mpc.my-control-panel.eu:8034/stream",
+      "genre": "Ambient, Easy Listening",
+      "description": "Monty Sounds Radio — Ambient, Easy Listening",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/monty-sounds-radio.png",
+      "category": "CHILL"
+    },
+    {
+      "id": "rmf-smooth-jazz",
+      "name": "RMF Smooth Jazz",
+      "streamUrl": "http://31.192.216.8/SJAZZ",
+      "genre": "Smooth Jazz",
+      "description": "RMF Smooth Jazz — Smooth Jazz",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/rmf-smooth-jazz.png",
+      "category": "CHILL"
+    },
+    {
+      "id": "radio-07-fundacja-07",
+      "name": "Radio 07 (Fundacja 07)",
+      "streamUrl": "https://radio.zlot07zglossie.pl/stream/radio-07.mp3",
+      "genre": "Crime, Jazz",
+      "description": "Radio 07 (Fundacja 07) — Crime, Jazz",
+      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/radio-07-fundacja-07.png",
+      "category": "CHILL"
     }
   ],
-  "updatedAt": "2026-12-30T07:02:29Z"
+  "updatedAt": "2026-12-30T07:29:56Z"
 }

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "stations": [
     {
       "id": "rtl-102-5",
@@ -944,7 +944,7 @@
       "genre": "Mediaset",
       "description": "Mediaset broadcaster.",
       "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/virgin-radio-rock-party.png",
-      "category": "POP"
+      "category": "ROCK"
     },
     {
       "id": "lattemiele",
@@ -1584,7 +1584,142 @@
       "description": "Ferrara radio station (IT).",
       "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/sound-italia.png",
       "category": "REGIONAL"
+    },
+    {
+      "id": "ac3x-radio",
+      "name": "AC3X Radio",
+      "streamUrl": "https://ac3xradio.com/liveaac",
+      "genre": "Classical Music",
+      "description": "AC3X Radio — Classical Music",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/ac3x-radio.png",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "popera-radio",
+      "name": "Popera Radio",
+      "streamUrl": "https://listen.nobexradio.com/station_poperaradio?ref=radiobrowser",
+      "genre": "Classical Crossover",
+      "description": "Popera Radio — Classical Crossover",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/popera-radio.png",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "radio-sei",
+      "name": "Radio Sei",
+      "streamUrl": "https://icecast.ithost.it/radiosei.ogg",
+      "genre": "Calcio, Lazio",
+      "description": "Radio Sei — Calcio, Lazio",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-sei.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "gr-news",
+      "name": "GR News",
+      "streamUrl": "https://gr.fluidstream.eu/gr2.mp3",
+      "genre": "International News, Local News",
+      "description": "GR News — International News, Local News",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/gr-news.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "radio-yes",
+      "name": "Radio YES",
+      "streamUrl": "https://stream1.aswifi.it/radioyes/live/index.m3u8",
+      "genre": "News, Sport",
+      "description": "Radio YES — News, Sport",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-yes.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "italo-disco",
+      "name": "Italo Disco",
+      "streamUrl": "https://italo-disco.stream.laut.fm/italo-disco",
+      "genre": "1980S, Dance",
+      "description": "Italo Disco — 1980S, Dance",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/italo-disco.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-dancefloor-90s",
+      "name": "Radio Dancefloor 90s",
+      "streamUrl": "http://streaming.radiodancefloor.it:443/",
+      "genre": "1990S, Dance",
+      "description": "Radio Dancefloor 90s — 1990S, Dance",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-dancefloor-90s.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "blue-radio-groove",
+      "name": "Blue Radio Groove",
+      "streamUrl": "https://stream.blueradio.it/listen/blue_radio/radio.mp3",
+      "genre": "Disco, Funk",
+      "description": "Blue Radio Groove — Disco, Funk",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/blue-radio-groove.png",
+      "category": "DANCE"
+    },
+    {
+      "id": "radio-caf",
+      "name": "Radio Cafè",
+      "streamUrl": "https://geminione.it/proxy/test/;",
+      "genre": "Acid Jazz & Smooth Jazz, Bossa Nova  & E",
+      "description": "Radio Cafè — Acid Jazz & Smooth Jazz, Bossa Nova  & Easy Listening",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-caf.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "milano-lounge",
+      "name": "Milano Lounge",
+      "streamUrl": "https://stream.laut.fm/milanolounge",
+      "genre": "Chillout, Electronic",
+      "description": "Milano Lounge — Chillout, Electronic",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/milano-lounge.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "radio-legends",
+      "name": "Radio Legends",
+      "streamUrl": "https://ssl.audio1.meway.tv/proxy/radiolegends?mp=/stream",
+      "genre": "Italian Music, Jazz",
+      "description": "Radio Legends — Italian Music, Jazz",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-legends.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "rai-news-24",
+      "name": "Rai News 24",
+      "streamUrl": "https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8",
+      "genre": "News",
+      "description": "Rai News 24 — News",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/rai-news-24.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "radio-blackout",
+      "name": "Radio Blackout",
+      "streamUrl": "http://stream.radioblackout.org/blackout.mp3",
+      "genre": "Alternative Rock, Punk",
+      "description": "Radio Blackout — Alternative Rock, Punk",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-blackout.png",
+      "category": "NEWS"
+    },
+    {
+      "id": "virgin-radio-italy",
+      "name": "Virgin Radio Italy",
+      "streamUrl": "https://icy.unitedradio.it/Virgin.mp3",
+      "genre": "Alternative Rock, Classic Rock",
+      "description": "Virgin Radio Italy — Alternative Rock, Classic Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/virgin-radio-italy.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "70-80",
+      "name": "70 80",
+      "streamUrl": "https://onair18.xdevel.com/proxy/7080it?mp=/stream",
+      "genre": "1970S, 1980S",
+      "description": "70 80 — 1970S, 1980S",
+      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/70-80.png",
+      "category": "RETRO"
     }
   ],
-  "updatedAt": "2026-12-28T23:10:51Z"
+  "updatedAt": "2026-12-30T07:29:57Z"
 }

@@ -2672,8 +2672,143 @@
       "description": "Colombia",
       "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/co-radio-viva-fenix-pasto-hjfv-78.png",
       "category": "LATINO"
+    },
+    {
+      "id": "alquimia-del-alma-radio",
+      "name": "Alquimia del Alma Radio",
+      "streamUrl": "https://radio.alquimiadelalma.click/listen/alquimia_del_alma/radio.mp3",
+      "genre": "Ambient, Classical",
+      "description": "Alquimia del Alma Radio — Ambient, Classical",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/alquimia-del-alma-radio.png",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "destella-radio",
+      "name": "Destella Radio",
+      "streamUrl": "https://stream.destellaradio.com/listen/destella/radio.mp3",
+      "genre": "Christian, Classical",
+      "description": "Destella Radio — Christian, Classical",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/destella-radio.png",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "sons-iradio",
+      "name": "SONS iradio",
+      "streamUrl": "https://pl.crystalweb.net:6640/stream",
+      "genre": "Classical Music, Cultural Reports",
+      "description": "SONS iradio — Classical Music, Cultural Reports",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/sons-iradio.png",
+      "category": "CLASSICAL"
+    },
+    {
+      "id": "radio-ipiales-caracol-hjjj-1400-khz-am",
+      "name": "Radio Ipiales Caracol (HJJJ, 1400 kHz AM)",
+      "streamUrl": "http://radiolatina.info:9456/;stream.nsv",
+      "genre": "Culture, Full Service",
+      "description": "Radio Ipiales Caracol (HJJJ, 1400 kHz AM) — Culture, Full Service",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-ipiales-caracol-hjjj-1400-khz-am.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "radio-2-am-1230-rosario",
+      "name": "Radio 2 AM 1230 Rosario",
+      "streamUrl": "https://streaming320tb.locucionar.com/proxy/radio2?mp=/stream/1/",
+      "genre": "News, Sports",
+      "description": "Radio 2 AM 1230 Rosario — News, Sports",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-2-am-1230-rosario.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "radio-viva-fenix-ipiales-hjb29-89-1-mhz-fm",
+      "name": "Radio Viva Fenix Ipiales (HJB29, 89.1 MHz FM)",
+      "streamUrl": "https://radiolatina.info/8170/stream",
+      "genre": "Culture, Ipiales",
+      "description": "Radio Viva Fenix Ipiales (HJB29, 89.1 MHz FM) — Culture, Ipiales",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-viva-fenix-ipiales-hjb29-89-1-mhz-fm.png",
+      "category": "SPORT"
+    },
+    {
+      "id": "f-rmula-classics",
+      "name": "Fórmula Classics",
+      "streamUrl": "https://stream.rubostudio.es/listen/classics/radio.mp3",
+      "genre": "1960S, 1970S",
+      "description": "Fórmula Classics — 1960S, 1970S",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/f-rmula-classics.png",
+      "category": "ESPANOLA"
+    },
+    {
+      "id": "scannerfm",
+      "name": "ScannerFM",
+      "streamUrl": "https://scannerfm.com/directo.mp3",
+      "genre": "Alternative, Indie",
+      "description": "ScannerFM — Alternative, Indie",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/scannerfm.png",
+      "category": "ESPANOLA"
+    },
+    {
+      "id": "plus-93-1-fm",
+      "name": "Plus 93.1 FM",
+      "streamUrl": "http://fmplus.radio.rosario3.com:8006/fmplus",
+      "genre": "1990S, Classic Hits",
+      "description": "Plus 93.1 FM — 1990S, Classic Hits",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/plus-93-1-fm.png",
+      "category": "ESPANOLA"
+    },
+    {
+      "id": "80-hits-barcelona",
+      "name": "80 Hits Barcelona",
+      "streamUrl": "https://80sexitos.stream.laut.fm/80sexitos?t302=2026-11-14_16-05-22&uuid=99b772f6-e878-453b-39dc-8d9a8ef3405a",
+      "genre": "1970S, 1980S",
+      "description": "80 Hits Barcelona — 1970S, 1980S",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/80-hits-barcelona.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "rock-metal",
+      "name": "ROCK & METAL",
+      "streamUrl": "https://cesarradio.realserver.es/listen/rock_y_metal/radio.mp3",
+      "genre": "Hard Rock, Heavy Metal",
+      "description": "ROCK & METAL — Hard Rock, Heavy Metal",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rock-metal.png",
+      "category": "ROCK"
+    },
+    {
+      "id": "neverland",
+      "name": "neverland",
+      "streamUrl": "https://stream-166.zeno.fm/oaqigxpfjzqvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJvYXFpZ3hwZmp6cXZ2IiwiaG9zdCI6InN0cmVhbS0xNjYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjFnRWVwSWpIUXJXVElZSU1pLVlrenciLCJpYXQiOjE3NDgxMzU4OTUsImV4cCI6MTc0ODEzNTk1NX0.b4Llu6iAJk1NPa2U9OhIjm_3CZQyLuRJZWiNecQWBdY",
+      "genre": "Anime, Anime Radio",
+      "description": "neverland — Anime, Anime Radio",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/neverland.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "cool-coffee",
+      "name": "Cool Coffee",
+      "streamUrl": "https://listen.openstream.co/6781/audio",
+      "genre": "Chillout+Lounge, Lounge",
+      "description": "Cool Coffee — Chillout+Lounge, Lounge",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cool-coffee.png",
+      "category": "JAZZ_CHILL"
+    },
+    {
+      "id": "babyradio-cuentos-infantiles",
+      "name": "Babyradio Cuentos Infantiles",
+      "streamUrl": "https://srv6022.dns-lcinternet.com:8049/stream",
+      "genre": "Children, Kids",
+      "description": "Babyradio Cuentos Infantiles — Children, Kids",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/babyradio-cuentos-infantiles.png",
+      "category": "KIDS"
+    },
+    {
+      "id": "babyradio-nanas",
+      "name": "Babyradio Nanas",
+      "streamUrl": "https://srv6022.dns-lcinternet.com:8027/stream",
+      "genre": "Children, Kids",
+      "description": "Babyradio Nanas — Children, Kids",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/babyradio-nanas.png",
+      "category": "KIDS"
     }
   ],
-  "version": 3,
-  "updatedAt": "2026-12-30T07:02:28Z"
+  "version": 4,
+  "updatedAt": "2026-12-30T07:30:13Z"
 }

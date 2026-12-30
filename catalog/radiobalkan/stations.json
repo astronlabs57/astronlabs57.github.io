@@ -9657,8 +9657,168 @@
       "country": "SI",
       "city": "SI",
       "bitrate": 0
+    },
+    {
+      "id": "ro-sport-total-fm-spt-fm-bucure-ti-105-8-fm",
+      "name": "Sport Total FM (SPT FM) -București 105.8 FM",
+      "streamUrl": "https://livesptfm.com/SPTFM/Live/chunklist.m3u8",
+      "genre": "Just Music No Talking, Rock",
+      "description": "Sport Total FM (SPT FM) -București 105.8 FM — Just Music No Talking, Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-sport-total-fm-spt-fm-bucure-ti-105-8-fm.png",
+      "category": "SPORTS",
+      "country": "RO"
+    },
+    {
+      "id": "ro-fmv-fit-radio-high-energy",
+      "name": "FMV FIT Radio High Energy",
+      "streamUrl": "https://radio.webicdp.com/listen/fmvfitradiohighenergy/radio.mp3",
+      "genre": "Cardio, Exercise",
+      "description": "FMV FIT Radio High Energy — Cardio, Exercise",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-fmv-fit-radio-high-energy.png",
+      "category": "SPORTS",
+      "country": "RO"
+    },
+    {
+      "id": "ro-radio-kids",
+      "name": "Radio Kids",
+      "streamUrl": "https://live.radiokids.ro/radio",
+      "genre": "Baby, Copii",
+      "description": "Radio Kids — Baby, Copii",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-kids.png",
+      "category": "KIDS",
+      "country": "RO"
+    },
+    {
+      "id": "ro-clasic-radio-kids-bucure-ti",
+      "name": "Clasic Radio_Kids -București",
+      "streamUrl": "https://live.radioclasic.com/listen/radio_clasic_kids/live.mp3",
+      "genre": "Kids",
+      "description": "Clasic Radio_Kids -București — Kids",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-clasic-radio-kids-bucure-ti.png",
+      "category": "KIDS",
+      "country": "RO"
+    },
+    {
+      "id": "bg-briefley-radio",
+      "name": "Briefley Radio",
+      "streamUrl": "https://listen.radioking.com/radio/772229/stream/839543",
+      "genre": "Children, Kids",
+      "description": "Briefley Radio — Children, Kids",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-briefley-radio.png",
+      "category": "KIDS",
+      "country": "BG"
+    },
+    {
+      "id": "ro-radio-asp-asociatia-paraschiva-arges-retevoie-ti",
+      "name": "Radio ASP (Asociatia Paraschiva Arges) - Retevoiești",
+      "streamUrl": "https://ssl.omegahost.ro/8096/stream",
+      "genre": "Kids, Populară",
+      "description": "Radio ASP (Asociatia Paraschiva Arges) - Retevoiești — Kids, Populară",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-asp-asociatia-paraschiva-arges-retevoie-ti.png",
+      "category": "KIDS",
+      "country": "RO"
+    },
+    {
+      "id": "ro-radiohit24",
+      "name": "radiohit24",
+      "streamUrl": "https://stream.zeno.fm/udoudast0y8vv",
+      "genre": "Disco, Pop",
+      "description": "radiohit24 — Disco, Pop",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radiohit24.png",
+      "category": "HIPHOP",
+      "country": "RO"
+    },
+    {
+      "id": "ro-radio-doza-urban",
+      "name": "Radio Doza Urban",
+      "streamUrl": "https://stream.zeno.fm/cezx5b1nw98uv",
+      "genre": "Hip Hop, Rap",
+      "description": "Radio Doza Urban — Hip Hop, Rap",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-doza-urban.png",
+      "category": "HIPHOP",
+      "country": "RO"
+    },
+    {
+      "id": "ro-radio-g-v-media",
+      "name": "Radio G.V. Media",
+      "streamUrl": "http://a13.asurahosting.com:7210/stream",
+      "genre": "Deep House, General",
+      "description": "Radio G.V. Media — Deep House, General",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-radio-g-v-media.png",
+      "category": "HIPHOP",
+      "country": "RO"
+    },
+    {
+      "id": "ro-romantic-radio",
+      "name": "Romantic Radio",
+      "streamUrl": "https://radio-romantic.ro/stream",
+      "genre": "Golden Oldies, Oldies",
+      "description": "Romantic Radio — Golden Oldies, Oldies",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-romantic-radio.png",
+      "category": "OLDIES",
+      "country": "RO"
+    },
+    {
+      "id": "ro-magic-gold-hits",
+      "name": "Magic Gold Hits",
+      "streamUrl": "https://live.magicfm.ro/magic.gold.hits",
+      "genre": "Classic Hits, Gold",
+      "description": "Magic Gold Hits — Classic Hits, Gold",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-magic-gold-hits.png",
+      "category": "OLDIES",
+      "country": "RO"
+    },
+    {
+      "id": "ro-adjud-fm",
+      "name": "Adjud FM",
+      "streamUrl": "https://live.adjudfm.ro:8000/adjudfm.aac",
+      "genre": "1990S, Dance",
+      "description": "Adjud FM — 1990S, Dance",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-adjud-fm.png",
+      "category": "OLDIES",
+      "country": "RO"
+    },
+    {
+      "id": "ro-forever-young-radio",
+      "name": "Forever Young+ Radio",
+      "streamUrl": "https://stream.fyplus.ro/radio.aac",
+      "genre": "1980S, 1990S",
+      "description": "Forever Young+ Radio — 1980S, 1990S",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-forever-young-radio.png",
+      "category": "OLDIES",
+      "country": "RO"
+    },
+    {
+      "id": "hr-jr-radio",
+      "name": "JR Radio",
+      "streamUrl": "http://stream.zeno.fm/pdkt234k698uv.mp3",
+      "genre": "Blues Rock, Heavy Metal",
+      "description": "JR Radio — Blues Rock, Heavy Metal",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/hr-jr-radio.png",
+      "category": "ROCK",
+      "country": "HR"
+    },
+    {
+      "id": "bg-badrock-90s-rock",
+      "name": "BadRock 90s Rock",
+      "streamUrl": "https://streams.badrockradio.net/90s-rock",
+      "genre": "1990S, Rock",
+      "description": "BadRock 90s Rock — 1990S, Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-badrock-90s-rock.png",
+      "category": "ROCK",
+      "country": "BG"
+    },
+    {
+      "id": "si-radio-rogla",
+      "name": "Radio Rogla",
+      "streamUrl": "http://193.105.67.24:8010/;?type=http&nocache=3804",
+      "genre": "Pop, Rock",
+      "description": "Radio Rogla — Pop, Rock",
+      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-rogla.png",
+      "category": "ROCK",
+      "country": "SI"
     }
   ],
-  "version": 3,
-  "updatedAt": "2026-12-30T07:03:30Z"
+  "version": 4,
+  "updatedAt": "2026-12-30T07:30:32Z"
 }

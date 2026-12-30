@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "stations": [
     {
       "id": "kral_pop",
@@ -1404,7 +1404,70 @@
       "description": "Islamic radio station (TR).",
       "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/akra-fm.png",
       "category": "DINI"
+    },
+    {
+      "id": "karadut-fm",
+      "name": "Karadut Fm",
+      "streamUrl": "https://yayin5.radyohizmeti.com/9982/stream",
+      "genre": "Islamic، Classical",
+      "description": "Karadut Fm — Islamic، Classical",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/karadut-fm.png",
+      "category": "DINI"
+    },
+    {
+      "id": "bar-radyo-104-8",
+      "name": "Barış Radyo 104.8",
+      "streamUrl": "https://yayin2.canliyayin.org:9350/stream?/;stream.mp3",
+      "genre": "Islamic، Classical",
+      "description": "Barış Radyo 104.8 — Islamic، Classical",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/bar-radyo-104-8.png",
+      "category": "DINI"
+    },
+    {
+      "id": "i-hya-fm",
+      "name": "İhya Fm",
+      "streamUrl": "https://radyo.yayin.com.tr:2727/stream",
+      "genre": "Islamic، Classical",
+      "description": "İhya Fm — Islamic، Classical",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/i-hya-fm.png",
+      "category": "DINI"
+    },
+    {
+      "id": "radiotedu-classic-flac",
+      "name": "RadioTEDU Classic FLAC",
+      "streamUrl": "https://stream.radiotedu.com/classic-flac",
+      "genre": "Ankara, Classical",
+      "description": "RadioTEDU Classic FLAC — Ankara, Classical",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radiotedu-classic-flac.png",
+      "category": "SANAT"
+    },
+    {
+      "id": "hedef-radyo",
+      "name": "Hedef Radyo",
+      "streamUrl": "https://ssldyg.radyotvonline.com/live/hedefradyo.stream/playlist.m3u8",
+      "genre": "Islamic، Classical",
+      "description": "Hedef Radyo — Islamic، Classical",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/hedef-radyo.png",
+      "category": "SANAT"
+    },
+    {
+      "id": "radyo-rap",
+      "name": "Radyo RAP",
+      "streamUrl": "https://radyo1.radyo-dinle.tc:7123/stream",
+      "genre": "Radyo Rap, Radyorap",
+      "description": "Radyo RAP — Radyo Rap, Radyorap",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/radyo-rap.png",
+      "category": "HIPHOP"
+    },
+    {
+      "id": "harbi-damar-fm",
+      "name": "Harbi Damar FM",
+      "streamUrl": "https://stream.zeno.fm/0mhfv2bgkf9uv",
+      "genre": "Arabesk, Pop",
+      "description": "Harbi Damar FM — Arabesk, Pop",
+      "logoUrl": "https://astronlabs.dev/catalog/radioturkiye/logos/harbi-damar-fm.png",
+      "category": "ARABESK"
     }
   ],
-  "updatedAt": "2026-12-30T07:02:28Z"
+  "updatedAt": "2026-12-30T07:29:50Z"
 }
