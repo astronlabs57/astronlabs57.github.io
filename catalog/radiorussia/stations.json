@@ -1,6 +1,15 @@
 {
-  "version": 3,
+  "version": 4,
   "stations": [
+    {
+      "id": "novoe-radio",
+      "name": "Новое Радио 98.4 FM",
+      "streamUrl": "https://icecast-newradio.cdnvideo.ru/newradio3",
+      "genre": "Russian Pop / Superhits",
+      "description": "Суперхиты и суперновинки русской поп-музыки (Москва 98.4 FM)",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/novoe-radio.png",
+      "category": "POP"
+    },
     {
       "id": "russkoe-radio",
       "name": "Русское Радио",
@@ -1595,5 +1604,5 @@
       "category": "DIASPORA"
     }
   ],
-  "updatedAt": "2026-12-30T07:02:15Z"
+  "updatedAt": "2026-12-30T07:11:24Z"
 }
