@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "stations": [
     {
       "id": "novoe-radio",
@@ -25,7 +25,7 @@
       "streamUrl": "https://online2.gkvr.ru:8001/europa_eka_64.aac",
       "genre": "Pop / Dance",
       "description": "Популярная музыка и хиты",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/europa-plus.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/europa-plus.png?v=2",
       "category": "POP"
     },
     {
@@ -34,7 +34,7 @@
       "streamUrl": "https://icecast-radiovanya.cdnvideo.ru/radiovanya",
       "genre": "Pop",
       "description": "Народное радио",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-vanya.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-vanya.png?v=2",
       "category": "POP"
     },
     {
@@ -43,7 +43,7 @@
       "streamUrl": "http://listen.rusongs.ru/ru-mp3-128",
       "genre": "Pop",
       "description": "Лучшие русские песни",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/russkie-pesni.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/russkie-pesni.png?v=2",
       "category": "POP"
     },
     {
@@ -61,7 +61,7 @@
       "streamUrl": "https://online2.gkvr.ru:8001/avtoradio_kem_64.aac",
       "genre": "Pop / Rock",
       "description": "Музыка за рулём",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/avtoradio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/avtoradio.png?v=2",
       "category": "POP"
     },
     {
@@ -70,7 +70,7 @@
       "streamUrl": "https://hitfm.hostingradio.ru/hitfm96.aacp",
       "genre": "Pop / Hits",
       "description": "Лучшие мировые хиты",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/hitfm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/hitfm.png?v=2",
       "category": "POP"
     },
     {
@@ -124,7 +124,7 @@
       "streamUrl": "https://retroserver.streamr.ru:8043/retro256.mp3",
       "genre": "Retro / Pop",
       "description": "Лучшие песни прошлых лет",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/retro-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/retro-fm.png?v=2",
       "category": "RETRO"
     },
     {
@@ -160,7 +160,7 @@
       "streamUrl": "https://retro70.hostingradio.ru:8025/retro70-128.mp3",
       "genre": "70s / Retro",
       "description": "Музыка 70-х годов",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/retro-fm-70e.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/retro-fm-70e.png?v=2",
       "category": "RETRO"
     },
     {
@@ -196,7 +196,7 @@
       "streamUrl": "http://nashe.streamr.ru/nashe-128.mp3",
       "genre": "Rock",
       "description": "Русский рок",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/nashe-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/nashe-radio.png?v=2",
       "category": "ROCK"
     },
     {
@@ -214,7 +214,7 @@
       "streamUrl": "http://rock.volna.top/RusRock",
       "genre": "Rock",
       "description": "Лучший русский рок",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/russkiy-rok.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/russkiy-rok.png?v=2",
       "category": "ROCK"
     },
     {
@@ -223,7 +223,7 @@
       "streamUrl": "https://radiont.shansonspb.ru:1045/stream",
       "genre": "Шансон",
       "description": "Для тех, кто понимает",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-shanson.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-shanson.png?v=2",
       "category": "CHANSON"
     },
     {
@@ -250,7 +250,7 @@
       "streamUrl": "http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps",
       "genre": "Talk / Music",
       "description": "Информационно-развлекательное радио",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-mayak.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-mayak.png?v=2",
       "category": "NEWS"
     },
     {
@@ -268,7 +268,7 @@
       "streamUrl": "https://kommersant77.hostingradio.ru:8085/kommersant128.mp3",
       "genre": "News / Finance",
       "description": "Новости экономики и финансов",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/kommersant-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/kommersant-fm.png?v=2",
       "category": "NEWS"
     },
     {
@@ -286,7 +286,7 @@
       "streamUrl": "https://maximum-newrussians.hostingradio.ru/maxnewrussians96.aacp",
       "genre": "Rock / Alternative",
       "description": "Максимум рока",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/maximum.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/maximum.png?v=2",
       "category": "ROCK"
     },
     {
@@ -304,7 +304,7 @@
       "streamUrl": "https://hls-01-gpm.hostingradio.ru/detifm495/128/playlist.m3u8",
       "genre": "Kinder",
       "description": "Радио для детей",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/deti-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/deti-fm.png?v=2",
       "category": "KIDS"
     },
     {
@@ -448,7 +448,7 @@
       "streamUrl": "https://radio7.hostingradio.ru:8040/radio7_happiness64.aacp",
       "genre": "Pop",
       "description": "Позитивная поп-музыка",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-7-happiness.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-7-happiness.png?v=2",
       "category": "POP"
     },
     {
@@ -457,7 +457,7 @@
       "streamUrl": "https://ic1.radiosignal.one/vanya-mp3",
       "genre": "Pop / Folk Pop",
       "description": "Народные хиты",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/dyadya-vanya.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/dyadya-vanya.png?v=2",
       "category": "POP"
     },
     {
@@ -493,7 +493,7 @@
       "streamUrl": "https://retro90.hostingradio.ru:8025/retro90-128.mp3",
       "genre": "90s / Retro",
       "description": "Хиты 90-х",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/retro-fm-90.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/retro-fm-90.png?v=2",
       "category": "RETRO"
     },
     {
@@ -511,7 +511,7 @@
       "streamUrl": "https://rr-sovclass.hostingradio.ru/sovclass96.aacp",
       "genre": "Soviet / Retro",
       "description": "Классика советской эстрады",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/sovetskaya-klassika.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/sovetskaya-klassika.png?v=2",
       "category": "RETRO"
     },
     {
@@ -520,7 +520,7 @@
       "streamUrl": "https://pub0101.101.ru/stream/pro/aac/64/36",
       "genre": "Soviet / VIA",
       "description": "Вокально-инструментальные ансамбли",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/via-sssr.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/via-sssr.png?v=2",
       "category": "RETRO"
     },
     {
@@ -538,7 +538,7 @@
       "streamUrl": "https://sovetskie-pesni.ru:8005/stream",
       "genre": "Soviet",
       "description": "Песни советских лет",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/sovetskie-pesni.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/sovetskie-pesni.png?v=2",
       "category": "RETRO"
     },
     {
@@ -556,7 +556,7 @@
       "streamUrl": "https://listen7.myradio24.com/discovery",
       "genre": "Disco",
       "description": "Disco 80-90",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/disco-80-90.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/disco-80-90.png?v=2",
       "category": "RETRO"
     },
     {
@@ -583,7 +583,7 @@
       "streamUrl": "https://rmg.hostingradio.ru:80/russkijrok96.aacp",
       "genre": "Russian Rock",
       "description": "Русский рок",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/russkii-rok-rusradio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/russkii-rok-rusradio.png?v=2",
       "category": "ROCK"
     },
     {
@@ -592,7 +592,7 @@
       "streamUrl": "http://chanson.hostingradio.ru:8041/chanson128.mp3",
       "genre": "Шансон",
       "description": "Радио Шансон, 128 kbit/s",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/shanson-radio-128.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/shanson-radio-128.png?v=2",
       "category": "CHANSON"
     },
     {
@@ -628,7 +628,7 @@
       "streamUrl": "http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_128kbps",
       "genre": "News / Talk",
       "description": "Общественно-политическое радио",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-rossii.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-rossii.png?v=2",
       "category": "NEWS"
     },
     {
@@ -682,7 +682,7 @@
       "streamUrl": "https://hermitage.hostingradio.ru/hermitage128.mp3",
       "genre": "Jazz / Blues",
       "description": "Джаз и блюз",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-ermitazh.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-ermitazh.png?v=2",
       "category": "JAZZ_CHILL"
     },
     {
@@ -727,7 +727,7 @@
       "streamUrl": "https://icecast-radiofortwo.cdnvideo.ru/radiofortwo",
       "genre": "Romantic",
       "description": "Музыка для двоих",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-dlya-dvoikh.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-dlya-dvoikh.png?v=2",
       "category": "POP"
     },
     {
@@ -754,7 +754,7 @@
       "streamUrl": "https://live.retrofm.lv/retrofmlatvia",
       "genre": "Retro",
       "description": "Ретро FM Латвия",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/retro-fm-riga.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/retro-fm-riga.png?v=2",
       "category": "DIASPORA"
     },
     {
@@ -763,7 +763,7 @@
       "streamUrl": "https://efir.retrofm.md:8000/retro",
       "genre": "Retro",
       "description": "Ретро FM Молдова",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/retro-fm-moldova.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/retro-fm-moldova.png?v=2",
       "category": "DIASPORA"
     },
     {
@@ -772,7 +772,7 @@
       "streamUrl": "https://stream.rusradio.by:8443/live128",
       "genre": "Pop",
       "description": "Русское Радио Беларусь",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/russkoe-radio-minsk.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/russkoe-radio-minsk.png?v=2",
       "category": "DIASPORA"
     },
     {
@@ -799,7 +799,7 @@
       "streamUrl": "https://air.sammit.tv:8443/retro",
       "genre": "Retro",
       "description": "Ретро хиты Беларусь",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/retro-belarus.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/retro-belarus.png?v=2",
       "category": "DIASPORA"
     },
     {
@@ -862,7 +862,7 @@
       "streamUrl": "https://epdop.hostingradio.ru:8033/ep-urban128.mp3",
       "genre": "R&B / Hip-Hop",
       "description": "Урбан, R&B и хип-хоп",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/europa-plus-urban.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/europa-plus-urban.png?v=2",
       "category": "HIPHOP"
     },
     {
@@ -898,7 +898,7 @@
       "streamUrl": "http://23.105.238.4/gpm-comedyradio495.aacp",
       "genre": "Humor / Talk",
       "description": "Самое смешное радио России",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/comedy-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/comedy-radio.png?v=2",
       "category": "SPOKEN"
     },
     {
@@ -988,7 +988,7 @@
       "streamUrl": "http://ep128.streamr.ru/",
       "genre": "Dance",
       "description": "Dance broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/europa-plus-128-kbps.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/europa-plus-128-kbps.png?v=2",
       "category": "POP"
     },
     {
@@ -1015,7 +1015,7 @@
       "streamUrl": "http://icecast-vgtrk.cdnvideo.ru/unost_mp3_192kbps",
       "genre": "70S",
       "description": "70S broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/радио-юность.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/радио-юность.png?v=2",
       "category": "RETRO"
     },
     {
@@ -1069,7 +1069,7 @@
       "streamUrl": "https://radiorecord.hostingradio.ru/summerparty96.aacp",
       "genre": "Dance",
       "description": "Dance broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-record-summer-dance.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-record-summer-dance.png?v=2",
       "category": "DANCE"
     },
     {
@@ -1078,7 +1078,7 @@
       "streamUrl": "https://pub0102.101.ru:8443/stream/personal/aacp/64/1785788",
       "genre": "1970S",
       "description": "1970S broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/abba-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/abba-radio.png?v=2",
       "category": "DANCE"
     },
     {
@@ -1348,7 +1348,7 @@
       "streamUrl": "https://radio.mediacdn.ru/radio/zvezda/zvezda_96",
       "genre": "32 Kbps",
       "description": "32 Kbps broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/звезда-956-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/звезда-956-fm.png?v=2",
       "category": "SPOKEN"
     },
     {
@@ -1447,7 +1447,7 @@
       "streamUrl": "http://pub0101.101.ru:8000/stream/pro/aac/64/104?",
       "genre": "Pop",
       "description": "Pop radio station (RU).",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/101ru-abba.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/101ru-abba.png?v=2",
       "category": "POP"
     },
     {
@@ -1546,7 +1546,7 @@
       "streamUrl": "http://radio.mediacdn.ru/uldash.mp3",
       "genre": "Bashkir",
       "description": "Bashkir radio station (RU).",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/news-175.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/news-175.png?v=2",
       "category": "NEWS"
     },
     {
@@ -1730,5 +1730,5 @@
       "category": "RETRO"
     }
   ],
-  "updatedAt": "2026-12-30T07:29:58Z"
+  "updatedAt": "2026-12-30T07:38:33Z"
 }

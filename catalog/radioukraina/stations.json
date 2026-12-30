@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "stations": [
     {
       "id": "hitfm",
@@ -34,7 +34,7 @@
       "streamUrl": "https://lux.radio.tvstitch.com/kyiv/lux_adv_sd",
       "genre": "Pop",
       "description": "Люкс ФМ — твоє радіо",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/luxfm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/luxfm.png?v=2",
       "category": "POP"
     },
     {
@@ -43,7 +43,7 @@
       "streamUrl": "https://lux.radio.tvstitch.com/suchasni-hiti-sd",
       "genre": "Pop / Charts",
       "description": "Тільки свіжі хіти",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/luxfm-suchasni.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/luxfm-suchasni.png?v=2",
       "category": "POP"
     },
     {
@@ -52,7 +52,7 @@
       "streamUrl": "https://online.melodiafm.ua/MelodiaFM",
       "genre": "Pop / Easy Listening",
       "description": "Красива музика",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/melodia-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/melodia-fm.png?v=2",
       "category": "POP"
     },
     {
@@ -61,7 +61,7 @@
       "streamUrl": "https://online.melodiafm.ua/MelodiaFM_Romantic_Live",
       "genre": "Pop / Love Songs",
       "description": "Романтичні пісні",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/melodia-romantic.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/melodia-romantic.png?v=2",
       "category": "POP"
     },
     {
@@ -70,7 +70,7 @@
       "streamUrl": "https://cast.mediaonline.net.ua/avtoradio",
       "genre": "Pop",
       "description": "Музика за кермом",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/avtoradio-ua.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/avtoradio-ua.png?v=2",
       "category": "POP"
     },
     {
@@ -79,7 +79,7 @@
       "streamUrl": "https://cast.brg.ua/powerfm_main_public_mp3_hq",
       "genre": "Pop / Top 40",
       "description": "Енергія хітів",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/powerfm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/powerfm.png?v=2",
       "category": "POP"
     },
     {
@@ -151,7 +151,7 @@
       "streamUrl": "https://stream320.galychyna.fm/WebSite",
       "genre": "Pop / Rock",
       "description": "Радіо Галичини",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/galychyna.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/galychyna.png?v=2",
       "category": "UKRAINIAN"
     },
     {
@@ -160,7 +160,7 @@
       "streamUrl": "https://radio.ukr.radio/ur2-mp3",
       "genre": "Pop / Українська",
       "description": "Музичне радіо Суспільного",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/promin.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/promin.png?v=2",
       "category": "UKRAINIAN"
     },
     {
@@ -169,7 +169,7 @@
       "streamUrl": "https://lux.radio.tvstitch.com/ukrayinski-hiti-sd",
       "genre": "Pop / Українська",
       "description": "Лише українська музика",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/luxfm-ukr.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/luxfm-ukr.png?v=2",
       "category": "UKRAINIAN"
     },
     {
@@ -205,7 +205,7 @@
       "streamUrl": "https://online.radioplayer.ua/RadioIndieUA",
       "genre": "Indie / Українська",
       "description": "Українська інді-сцена",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-indie-ua.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-indie-ua.png?v=2",
       "category": "UKRAINIAN"
     },
     {
@@ -214,7 +214,7 @@
       "streamUrl": "https://radiostream.nakypilo.ua/full",
       "genre": "Indie / Українська",
       "description": "Незалежне радіо з Харкова",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/nakypilo.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/nakypilo.png?v=2",
       "category": "UKRAINIAN"
     },
     {
@@ -250,7 +250,7 @@
       "streamUrl": "https://cast.mediaonline.net.ua/nrj320",
       "genre": "Dance / Pop",
       "description": "Hit Music Only",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/nrj-ukraine.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/nrj-ukraine.png?v=2",
       "category": "DANCE"
     },
     {
@@ -268,7 +268,7 @@
       "streamUrl": "https://radio.zfm.com.ua:8443/zfm",
       "genre": "Dance / EDM",
       "description": "Танцювальне радіо Заходу",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/zfm-plus.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/zfm-plus.png?v=2",
       "category": "DANCE"
     },
     {
@@ -313,7 +313,7 @@
       "streamUrl": "https://online.radioroks.ua/RadioROKS_NewRock_HD",
       "genre": "Alternative / Modern Rock",
       "description": "Сучасний рок",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/roks-newrock.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/roks-newrock.png?v=2",
       "category": "ROCK"
     },
     {
@@ -322,7 +322,7 @@
       "streamUrl": "https://lux.radio.tvstitch.com/kyiv/max_adv_sd",
       "genre": "Rock / Alternative",
       "description": "Максимум музики",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-maximum-ua.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-maximum-ua.png?v=2",
       "category": "ROCK"
     },
     {
@@ -385,7 +385,7 @@
       "streamUrl": "https://lux.radio.tvstitch.com/zoloti-hiti-sd",
       "genre": "Retro / Oldies",
       "description": "Золоті хіти минулих десятиліть",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/luxfm-zoloti.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/luxfm-zoloti.png?v=2",
       "category": "RETRO"
     },
     {
@@ -403,7 +403,7 @@
       "streamUrl": "https://radio.ukr.radio/ur5-mp3",
       "genre": "Retro",
       "description": "Ретро-радіо Суспільного",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radiotochka.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radiotochka.png?v=2",
       "category": "RETRO"
     },
     {
@@ -412,7 +412,7 @@
       "streamUrl": "https://online.radioplayer.ua/RadioGold",
       "genre": "Retro / 70s–90s",
       "description": "Золота класика поп-музики",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-gold-ua.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-gold-ua.png?v=2",
       "category": "RETRO"
     },
     {
@@ -421,7 +421,7 @@
       "streamUrl": "https://online.melodiafm.ua/MelodiaFM_Disco",
       "genre": "Disco",
       "description": "Диско-хіти",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/melodia-disco.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/melodia-disco.png?v=2",
       "category": "RETRO"
     },
     {
@@ -466,7 +466,7 @@
       "streamUrl": "https://radio.ukr.radio/ur1-mp3",
       "genre": "News / Talk",
       "description": "Перший канал Суспільного радіо",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/ukrainske-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/ukrainske-radio.png?v=2",
       "category": "NEWS"
     },
     {
@@ -475,7 +475,7 @@
       "streamUrl": "https://hromadske.radio/radio_https_upstream",
       "genre": "News / Talk",
       "description": "Незалежне громадське радіо",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/hromadske-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/hromadske-radio.png?v=2",
       "category": "NEWS"
     },
     {
@@ -511,7 +511,7 @@
       "streamUrl": "https://stream85.polskieradio.pl/radio_ukraina/ukraina.stream/playlist.m3u8",
       "genre": "News",
       "description": "Новини українською з Варшави",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/polskie-radio-ua.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/polskie-radio-ua.png?v=2",
       "category": "NEWS"
     },
     {
@@ -520,7 +520,7 @@
       "streamUrl": "https://radio.ukr.radio/ur3-mp3",
       "genre": "Culture / Talk",
       "description": "Культурне радіо Суспільного",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-kultura.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-kultura.png?v=2",
       "category": "CULTURE"
     },
     {
@@ -529,7 +529,7 @@
       "streamUrl": "https://online.classicradio.ua/ClassicRadio",
       "genre": "Classical",
       "description": "Класична музика",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/classic-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/classic-radio.png?v=2",
       "category": "CULTURE"
     },
     {
@@ -538,7 +538,7 @@
       "streamUrl": "https://garmonia-stream.fakel.com.ua/1",
       "genre": "Classical / Smooth",
       "description": "Класика та спокійна музика",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/garmonia-mira.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/garmonia-mira.png?v=2",
       "category": "CULTURE"
     },
     {
@@ -547,7 +547,7 @@
       "streamUrl": "https://cast.mediaonline.net.ua/loungefm320",
       "genre": "Chillout / Lounge",
       "description": "Музика для відпочинку",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/lounge-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/lounge-fm.png?v=2",
       "category": "JAZZ_CHILL"
     },
     {
@@ -556,7 +556,7 @@
       "streamUrl": "https://cast.mediaonline.net.ua/acoustic320",
       "genre": "Acoustic / Lounge",
       "description": "Акустична музика",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/lounge-acoustic.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/lounge-acoustic.png?v=2",
       "category": "JAZZ_CHILL"
     },
     {
@@ -565,7 +565,7 @@
       "streamUrl": "https://cast.mediaonline.net.ua/terrace320",
       "genre": "Lounge / Relax",
       "description": "Музика для тераси",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/lounge-terrace.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/lounge-terrace.png?v=2",
       "category": "JAZZ_CHILL"
     },
     {
@@ -574,7 +574,7 @@
       "streamUrl": "https://online.radiojazz.ua/RadioJazz_Cover_HD",
       "genre": "Jazz",
       "description": "Джаз 24/7",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-jazz.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-jazz.png?v=2",
       "category": "JAZZ_CHILL"
     },
     {
@@ -583,7 +583,7 @@
       "streamUrl": "https://online.radiojazz.ua/RadioJazz_Gold",
       "genre": "Classic Jazz",
       "description": "Класичний джаз",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-jazz-gold.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-jazz-gold.png?v=2",
       "category": "JAZZ_CHILL"
     },
     {
@@ -592,7 +592,7 @@
       "streamUrl": "https://online.radiorelax.ua/RadioRelax",
       "genre": "Easy Listening",
       "description": "Розслаблююча музика",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-relax.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-relax.png?v=2",
       "category": "JAZZ_CHILL"
     },
     {
@@ -601,7 +601,7 @@
       "streamUrl": "https://online.radiorelax.ua/RadioRelax_Instrumental_HD",
       "genre": "Instrumental",
       "description": "Інструментальна музика",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-relax-instrumental.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-relax-instrumental.png?v=2",
       "category": "JAZZ_CHILL"
     },
     {
@@ -610,7 +610,7 @@
       "streamUrl": "https://lux.radio.tvstitch.com/chill-sd",
       "genre": "Chillout",
       "description": "Чілаут та релакс",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/luxfm-chill.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/luxfm-chill.png?v=2",
       "category": "JAZZ_CHILL"
     },
     {
@@ -637,7 +637,7 @@
       "streamUrl": "https://air.radioart.com/fMusic_for_kids.mp3",
       "genre": "Kids",
       "description": "Музика для дітей",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-art-kids.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-art-kids.png?v=2",
       "category": "KIDS"
     },
     {
@@ -646,7 +646,7 @@
       "streamUrl": "https://air.radioart.com/fDisney.mp3",
       "genre": "Kids / Disney",
       "description": "Улюблені пісні з мультфільмів",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-art-disney.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-art-disney.png?v=2",
       "category": "KIDS"
     },
     {
@@ -655,7 +655,7 @@
       "streamUrl": "https://tavr.tvstitch.com/RadioBlack",
       "genre": "Hip-Hop / R&B",
       "description": "Урбан, хіп-хоп та R&B",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-black.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-black.png?v=2",
       "category": "HIPHOP"
     },
     {
@@ -664,7 +664,7 @@
       "streamUrl": "https://online.radiobayraktar.ua/RadioBayraktar_HD",
       "genre": "Ukrainian Pop",
       "description": "Музика української перемоги",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-bayraktar.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-bayraktar.png?v=2",
       "category": "UKRAINIAN"
     },
     {
@@ -898,7 +898,7 @@
       "streamUrl": "http://lux.radio.tvstitch.com/kyiv/max_adv_sd",
       "genre": "Music",
       "description": "Music broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-24.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-24.png?v=2",
       "category": "NEWS"
     },
     {
@@ -1024,7 +1024,7 @@
       "streamUrl": "https://c40.radioboss.fm:8092/stream",
       "genre": "60S",
       "description": "60S radio station (UA).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-fragly.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/radio-fragly.png?v=2",
       "category": "UKRAINIAN"
     },
     {
@@ -1051,7 +1051,7 @@
       "streamUrl": "https://myradio24.org/beats",
       "genre": "Beats",
       "description": "Beats radio station (UA).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/safjem-beats.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/safjem-beats.png?v=2",
       "category": "HIPHOP"
     },
     {
@@ -1087,7 +1087,7 @@
       "streamUrl": "https://globalic.stream:1810/stream",
       "genre": "Information",
       "description": "Information radio station (UA).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/news-124.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/news-124.png?v=2",
       "category": "NEWS"
     },
     {
@@ -1145,5 +1145,5 @@
       "category": "POP"
     }
   ],
-  "updatedAt": "2026-12-30T07:29:46Z"
+  "updatedAt": "2026-12-30T07:38:36Z"
 }

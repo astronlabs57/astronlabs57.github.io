@@ -1240,7 +1240,7 @@
       "genre": "Club & Electro House",
       "description": "Música house electrónica non-stop desde las mejores pistas de baile.",
       "category": "DANCE",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/house-radio-spain.png"
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/house-radio-spain.png?v=2"
     },
     {
       "id": "fiesta-fm-dance",
@@ -1392,7 +1392,7 @@
       "streamUrl": "https://stream.zeno.fm/aq899a53rs8uv",
       "genre": "Pop",
       "description": "Pop station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/kiss-music-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/kiss-music-fm.png?v=2",
       "category": "POP"
     },
     {
@@ -1473,7 +1473,7 @@
       "streamUrl": "https://axarquia.emisiononline.es/radio/8020/radio.mp3",
       "genre": "50S",
       "description": "50S station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/energía-flamenca.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/energía-flamenca.png?v=2",
       "category": "ESPANOLA"
     },
     {
@@ -1482,7 +1482,7 @@
       "streamUrl": "http://srv0435.lcinternet.com:9522/stream",
       "genre": "Flamenco",
       "description": "Flamenco station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-unión-catalunya.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-unión-catalunya.png?v=2",
       "category": "ESPANOLA"
     },
     {
@@ -1509,7 +1509,7 @@
       "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC",
       "genre": "Dance",
       "description": "Dance station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/los-40-dance.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/los-40-dance.png?v=2",
       "category": "DANCE"
     },
     {
@@ -1653,7 +1653,7 @@
       "streamUrl": "https://stream-280.surfernetwork.com/7ywx2u45vv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3eXd4MnU0NXZ2OHV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im5lV0ktREoyUk5LT2Rpa3hXRG1CLXciLCJpYXQiOjE3OTQ4OTA4MzQsImV4cCI6MTc5NDg5MDg5NH0.maTiy00TtY1KkpyR9QVFdLZ7F3JLTxX96fmI_8XG5kY",
       "genre": "Información",
       "description": "Información station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-españa.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-españa.png?v=2",
       "category": "NEWS"
     },
     {
@@ -1671,7 +1671,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_MES_1.mp3",
       "genre": "Cultural",
       "description": "Cultural station from Spain.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rac1-1.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/rac1-1.png?v=2",
       "category": "NEWS"
     },
     {
@@ -1851,7 +1851,7 @@
       "streamUrl": "https://live.radiovoz.es/mp3/stream_santiago.mp3?source=web&JSESSIONID=B2F48ECDF937FC52DF9C6620C5562234&station=7&dial=Santiago_de_Compostela",
       "genre": "Galicia",
       "description": "Galicia broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-voz-compostela.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-voz-compostela.png?v=2",
       "category": "REGIONAL"
     },
     {
@@ -1869,7 +1869,7 @@
       "streamUrl": "https://crtvg-songalicia-hls.flumotion.cloud/chunklist_b300000.m3u8",
       "genre": "Galicia",
       "description": "Galicia broadcaster.",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/son-galicia-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/son-galicia-radio.png?v=2",
       "category": "REGIONAL"
     },
     {
@@ -1941,7 +1941,7 @@
       "streamUrl": "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/632cb48f613bac0856b931ab",
       "genre": "Entretenimiento",
       "description": "Entretenimiento radio station (CO).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/la-mega-medelln-929-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/la-mega-medelln-929-fm.png?v=2",
       "category": "LATINO"
     },
     {
@@ -1950,7 +1950,7 @@
       "streamUrl": "https://stream.tunerplay.com/radio/8040/radio.mp3",
       "genre": "Merengue Bachata",
       "description": "Merengue Bachata radio station (CO).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mix-medelln-899-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mix-medelln-899-fm.png?v=2",
       "category": "LATINO"
     },
     {
@@ -2058,7 +2058,7 @@
       "streamUrl": "https://alziraradiomob.streaming-pro.com:6172/alziraradio.mp3",
       "genre": "Deportes",
       "description": "Deportes radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/alzira-rdio-1079-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/alzira-rdio-1079-fm.png?v=2",
       "category": "SPORT"
     },
     {
@@ -2103,7 +2103,7 @@
       "streamUrl": "https://server8.emitironline.com:18520/stream",
       "genre": "Galicia",
       "description": "Galicia radio station (ES).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-lder-santiago.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-lder-santiago.png?v=2",
       "category": "REGIONAL"
     },
     {
@@ -2130,7 +2130,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA_ADP.aac",
       "genre": "Kids",
       "description": "Kids radio station (AR).",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-disney-argentina-fm-94.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/radio-disney-argentina-fm-94.png?v=2",
       "category": "KIDS"
     },
     {
@@ -2184,7 +2184,7 @@
       "streamUrl": "https://laotrafm.makrodigital.com/stream/laotrafmquito",
       "genre": "Latino",
       "description": "Ecuador",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ec-radio-la-otra-91-3-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ec-radio-la-otra-91-3-fm.png?v=2",
       "category": "LATINO"
     },
     {
@@ -2220,7 +2220,7 @@
       "streamUrl": "https://mdstrm.com/audio/6598b62dded1380470f4e539/icecast.audio",
       "genre": "90s salsa,latin salsa,salsa",
       "description": "Peru",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-radio-panamericana.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-radio-panamericana.png?v=2",
       "category": "LATINO"
     },
     {
@@ -2229,7 +2229,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIOAAC.aac",
       "genre": "100.9 fm,810 am,am,bogotá,caracol radio,",
       "description": "Colombia",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/co-caracol-radio-bogot-100-9-fm-8.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/co-caracol-radio-bogot-100-9-fm-8.png?v=2",
       "category": "LATINO"
     },
     {
@@ -2301,7 +2301,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ADNAAC.aac",
       "genre": "deportes,entretenimiento,noticias,notici",
       "description": "Chile",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cl-adn-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cl-adn-radio.png?v=2",
       "category": "LATINO"
     },
     {
@@ -2319,7 +2319,7 @@
       "streamUrl": "https://laradiossl.online:9226/;",
       "genre": "music,música en español e inglés,música ",
       "description": "Bolivarian Republic Of Venezuela",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ve-dj-shaggy-venezuela-radio.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ve-dj-shaggy-venezuela-radio.png?v=2",
       "category": "LATINO"
     },
     {
@@ -2337,7 +2337,7 @@
       "streamUrl": "https://host.gometri.com/proxy/lanoventera/stream/",
       "genre": "90s,classic rock,música del recuerdo,pop",
       "description": "Peru",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-la-noventera.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-la-noventera.png?v=2",
       "category": "LATINO"
     },
     {
@@ -2373,7 +2373,7 @@
       "streamUrl": "https://stream.zeno.fm/c1skkw28pfeuv",
       "genre": "afro-latin music,salsa",
       "description": "Peru",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-la-salsa-maestra.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-la-salsa-maestra.png?v=2",
       "category": "LATINO"
     },
     {
@@ -2418,7 +2418,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHFO_FMAAC.aac",
       "genre": "88.1 fm,adult contemporary,adult hits,am",
       "description": "Mexico",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-88-1-universal-cdmx-88-1-fm-xh.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-88-1-universal-cdmx-88-1-fm-xh.png?v=2",
       "category": "LATINO"
     },
     {
@@ -2472,7 +2472,7 @@
       "streamUrl": "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio/5942a3a05fa68cca2efb4264/5d9d019112cbbb45d6a50960/chunks.m3u8",
       "genre": "Latino",
       "description": "Argentina",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ar-futurock-fm.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ar-futurock-fm.png?v=2",
       "category": "LATINO"
     },
     {
@@ -2499,7 +2499,7 @@
       "streamUrl": "https://stream.zeno.fm/3n0n8dqkq18uv",
       "genre": "pe,peru,south-america",
       "description": "Peru",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-radio-flashback.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-radio-flashback.png?v=2",
       "category": "LATINO"
     },
     {
@@ -2508,7 +2508,7 @@
       "streamUrl": "https://stream.zeno.fm/z7re4u64gd0uv",
       "genre": "baladas en español,contemporary,latin mu",
       "description": "Peru",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-radio-del-amor.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/pe-radio-del-amor.png?v=2",
       "category": "LATINO"
     },
     {
@@ -2544,7 +2544,7 @@
       "streamUrl": "https://stream.zeno.fm/fttnyrzpujjtv",
       "genre": "south-america,ve,venezuela",
       "description": "Bolivarian Republic Of Venezuela",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ve-mastermix-eurodance-90s.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/ve-mastermix-eurodance-90s.png?v=2",
       "category": "LATINO"
     },
     {
@@ -2652,7 +2652,7 @@
       "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHFAJ_FMAAC.aac",
       "genre": "91.3 fm,alfa,américa,cdmx,ciudad de méxi",
       "description": "Mexico",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-91-3-alfa-cdmx-91-3-fm-xhfaj-f.png",
+      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/mx-91-3-alfa-cdmx-91-3-fm-xhfaj-f.png?v=2",
       "category": "LATINO"
     },
     {
@@ -2809,6 +2809,6 @@
       "category": "KIDS"
     }
   ],
-  "version": 4,
-  "updatedAt": "2026-12-30T07:30:13Z"
+  "version": 5,
+  "updatedAt": "2026-12-30T07:38:41Z"
 }
