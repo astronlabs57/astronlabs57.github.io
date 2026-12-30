@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "stations": [
     {
       "id": "pl-rmf-fm",
@@ -1802,15 +1802,6 @@
       "category": "POP"
     },
     {
-      "id": "pl-radi-u",
-      "name": "radi/u/",
-      "streamUrl": "https://radio.dangeru.us:8000/stream.ogg",
-      "genre": "electronica",
-      "description": "Poland",
-      "logoUrl": "https://astronlabs.dev/catalog/radiopolska/logos/pl-radi-u.png",
-      "category": "DANCE"
-    },
-    {
       "id": "pl-radio-ram",
       "name": "Radio RAM",
       "streamUrl": "https://stream2.prw.pl:8001/radioram",
@@ -3044,5 +3035,5 @@
       "category": "CHILL"
     }
   ],
-  "updatedAt": "2026-12-28T23:11:21Z"
+  "updatedAt": "2026-12-30T07:02:29Z"
 }

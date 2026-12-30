@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "stations": [
     {
       "id": "russkoe-radio",
@@ -539,15 +539,6 @@
       "genre": "Retro / Pop",
       "description": "Золотые хиты",
       "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/retro-hit.png",
-      "category": "RETRO"
-    },
-    {
-      "id": "zabytaya-kasseta",
-      "name": "Забытая Кассета",
-      "streamUrl": "https://casseta-disco.ru:6275/stream",
-      "genre": "80s / 90s",
-      "description": "Хиты 80-х и 90-х",
-      "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/zabytaya-kasseta.png",
       "category": "RETRO"
     },
     {
@@ -1604,5 +1595,5 @@
       "category": "DIASPORA"
     }
   ],
-  "updatedAt": "2026-12-28T23:11:01Z"
+  "updatedAt": "2026-12-30T07:02:15Z"
 }

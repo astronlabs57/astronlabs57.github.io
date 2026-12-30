@@ -991,17 +991,6 @@
       "bitrate": 64
     },
     {
-      "id": "rs-dah-provincije",
-      "name": "Dah provincije",
-      "streamUrl": "https://stream.iradio.pro/proxy/radioforca?mp=/stream",
-      "logo": "logos/rs-dah-provincije.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/rs-dah-provincije.png",
-      "category": "POP",
-      "country": "RS",
-      "city": "RS",
-      "bitrate": 128
-    },
-    {
       "id": "rs-radio-s-cafe",
       "name": "Radio S Cafe",
       "streamUrl": "https://53be5ef2d13aa.streamlock.net/asmedia/radio_s_cafe/playlist.m3u8",
@@ -2232,17 +2221,6 @@
       "country": "BA",
       "city": "Republika Srpska",
       "bitrate": 96
-    },
-    {
-      "id": "ba-radio-usk-2",
-      "name": "Radio USK 2",
-      "streamUrl": "https://radiousk2.radioca.st/;",
-      "logo": "logos/ba-radio-usk-2.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-usk-2.png",
-      "category": "POP",
-      "country": "BA",
-      "city": "BA",
-      "bitrate": 128
     },
     {
       "id": "ba-radio-m-plus",
@@ -3972,17 +3950,6 @@
       "bitrate": 320
     },
     {
-      "id": "mk-radio-105-bombarder",
-      "name": "Radio 105 Bombarder",
-      "streamUrl": "https://radio105bombarder.com:21010/",
-      "logo": "logos/mk-radio-105-bombarder.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/mk-radio-105-bombarder.png",
-      "category": "POP",
-      "country": "MK",
-      "city": "MK",
-      "bitrate": 128
-    },
-    {
       "id": "mk-samo-mk",
       "name": "Samo MK",
       "streamUrl": "https://radiostream.neotel.mk/samomk",
@@ -4577,17 +4544,6 @@
       "bitrate": 128
     },
     {
-      "id": "me-bru-kin",
-      "name": "Bruškin",
-      "streamUrl": "https://player.radiobruskin.me/proxy/radiobruskin/stream",
-      "logo": "logos/me-bru-kin.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-bru-kin.png",
-      "category": "ROCK",
-      "country": "ME",
-      "city": "ME",
-      "bitrate": 128
-    },
-    {
       "id": "me-el-radio-podgorica",
       "name": "El Radio Podgorica",
       "streamUrl": "https://radio.elmag.me/el.mp3",
@@ -4696,17 +4652,6 @@
       "country": "ME",
       "city": "ME",
       "bitrate": 128
-    },
-    {
-      "id": "me-radio-kr-podgorica",
-      "name": "Radio Krš Podgorica",
-      "streamUrl": "https://stream.radiokrs.me:8443/lq.mp3",
-      "logo": "logos/me-radio-kr-podgorica.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/me-radio-kr-podgorica.png",
-      "category": "ROCK",
-      "country": "ME",
-      "city": "ME",
-      "bitrate": 320
     },
     {
       "id": "me-radio-budva",
@@ -7272,17 +7217,6 @@
       "bitrate": 320
     },
     {
-      "id": "ba-radio-zenit-caffe",
-      "name": "Radio Zenit - caffe",
-      "streamUrl": "http://5.189.168.133:8020/stream/2/;",
-      "logo": "logos/ba-radio-zenit-caffe.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-zenit-caffe.png",
-      "category": "CHILL",
-      "country": "BA",
-      "city": "BA",
-      "bitrate": 128
-    },
-    {
       "id": "ba-radio-da-extra",
       "name": "Radio Daš Extra",
       "streamUrl": "http://cast2.name.ba:8085/stream",
@@ -7311,17 +7245,6 @@
       "logo": "logos/ba-day-dee-eurodance-radio.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-day-dee-eurodance-radio.png",
       "category": "DANCE",
-      "country": "BA",
-      "city": "BA",
-      "bitrate": 128
-    },
-    {
-      "id": "ba-radio-zenit",
-      "name": "RADIO ZENIT",
-      "streamUrl": "http://5.189.168.133:8020/1",
-      "logo": "logos/ba-radio-zenit.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ba-radio-zenit.png",
-      "category": "OLDIES",
       "country": "BA",
       "city": "BA",
       "bitrate": 128
@@ -9021,17 +8944,6 @@
       "bitrate": 320
     },
     {
-      "id": "ro-orion-fm-fete-ti-91-7-fm",
-      "name": "Orion FM -Fetești 91,7 FM",
-      "streamUrl": "https://sonic2-rbx.cloud-center.ro/8070/stream",
-      "logo": "logos/ro-orion-fm-fete-ti-91-7-fm.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-orion-fm-fete-ti-91-7-fm.png",
-      "category": "HIPHOP",
-      "country": "RO",
-      "city": "RO",
-      "bitrate": 128
-    },
-    {
       "id": "ro-radio-space-90",
       "name": "Radio Space '90",
       "streamUrl": "https://stream.radiospace90.com:8000/stream",
@@ -9195,17 +9107,6 @@
       "country": "RO",
       "city": "RO",
       "bitrate": 64
-    },
-    {
-      "id": "bg-radio-rashi-online",
-      "name": "Radio Rashi online",
-      "streamUrl": "https://s2.free-shoutcast.com/stream/18214",
-      "logo": "logos/bg-radio-rashi-online.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/bg-radio-rashi-online.png",
-      "category": "HIPHOP",
-      "country": "BG",
-      "city": "BG",
-      "bitrate": 128
     },
     {
       "id": "rs-play-radio-balkan",
@@ -9758,6 +9659,6 @@
       "bitrate": 0
     }
   ],
-  "version": 2,
-  "updatedAt": "2026-12-28T23:11:32Z"
+  "version": 3,
+  "updatedAt": "2026-12-30T07:03:30Z"
 }

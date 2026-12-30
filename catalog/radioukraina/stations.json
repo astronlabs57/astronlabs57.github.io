@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "stations": [
     {
       "id": "hitfm",
@@ -251,15 +251,6 @@
       "genre": "Dance / Pop",
       "description": "Hit Music Only",
       "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/nrj-ukraine.png",
-      "category": "DANCE"
-    },
-    {
-      "id": "mfm-station",
-      "name": "MFM Station",
-      "streamUrl": "https://radio.mfm.ua/online128",
-      "genre": "Dance / Pop",
-      "description": "Танцювальне радіо",
-      "logoUrl": "https://astronlabs.dev/catalog/radioukraina/logos/mfm-station.png",
       "category": "DANCE"
     },
     {
@@ -1118,5 +1109,5 @@
       "category": "JAZZ_CHILL"
     }
   ],
-  "updatedAt": "2026-12-28T23:11:02Z"
+  "updatedAt": "2026-12-30T07:02:15Z"
 }

@@ -1596,17 +1596,6 @@
       "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/jo-yaqeen-fm-103-7.png"
     },
     {
-      "id": "jo-fusha-fm-102-9-jordan-academy",
-      "name": "Fusha FM 102.9 - Jordan Academy of Arabic",
-      "streamUrl": "https://eu9.fastcast4u.com/proxy/arabicla?mp=/1",
-      "logo": "logos/jo-fusha-fm-102-9-jordan-academy.png",
-      "category": "NEWS",
-      "country": "JO",
-      "city": "Al ‘A̅şimah",
-      "bitrate": 32,
-      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/jo-fusha-fm-102-9-jordan-academy.png"
-    },
-    {
       "id": "jo-radio-fann-fm-104-2",
       "name": "Radio Fann FM 104.2",
       "streamUrl": "http://45.63.116.205:8000/stream2",
@@ -3312,17 +3301,6 @@
       "bitrate": 128
     },
     {
-      "id": "eg-rebel-radio-online",
-      "name": "Rebel Radio Online",
-      "streamUrl": "https://azuracast-nuremberg.myautodj.com/listen/station_660_1777579648/radio.mp3",
-      "logo": "logos/eg-rebel-radio-online.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/eg-rebel-radio-online.png",
-      "category": "OTHER",
-      "country": "EG",
-      "city": "Al Qāhirah",
-      "bitrate": 256
-    },
-    {
       "id": "eg-omniradio-sheikh-abdulbasit-ab",
       "name": "OmniRadio - Sheikh Abdulbasit Abdulsamad (الشيخ عبد الباسط عبد الصمد)",
       "streamUrl": "https://radio.xecod.com/station/abdulbasit",
@@ -3956,17 +3934,6 @@
       "logo": "logos/lb-sawt-el-ghad-fm-96-7.png",
       "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-sawt-el-ghad-fm-96-7.png",
       "category": "OTHER",
-      "country": "LB",
-      "city": "LB",
-      "bitrate": 128
-    },
-    {
-      "id": "lb-anghamy",
-      "name": "Anghamy",
-      "streamUrl": "https://radio.avazfarsi.com:8010/radio.mp3",
-      "logo": "logos/lb-anghamy.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-anghamy.png",
-      "category": "POP",
       "country": "LB",
       "city": "LB",
       "bitrate": 128
@@ -5710,17 +5677,6 @@
       "bitrate": 320
     },
     {
-      "id": "tn-mfm-tunisie",
-      "name": "MFM Tunisie",
-      "streamUrl": "https://mfmtunisie.toutech.net/mfmlive",
-      "logo": "logos/tn-mfm-tunisie.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/tn-mfm-tunisie.png",
-      "category": "OTHER",
-      "country": "TN",
-      "city": "TN",
-      "bitrate": 128
-    },
-    {
       "id": "tn-irada-fm-102-9",
       "name": "Irada FM 102.9",
       "streamUrl": "https://stream.zeno.fm/kr2zu0uqtkutv",
@@ -6016,17 +5972,6 @@
       "country": "LB",
       "city": "LB",
       "bitrate": 128
-    },
-    {
-      "id": "lb-matrix-fm-103-5-lebanon",
-      "name": "Matrix FM 103.5 Lebanon",
-      "streamUrl": "https://play.matrixfmlebanon.com:8003/;stream.mp3",
-      "logo": "logos/lb-matrix-fm-103-5-lebanon.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radioarabia/logos/lb-matrix-fm-103-5-lebanon.png",
-      "category": "POP",
-      "country": "LB",
-      "city": "LB",
-      "bitrate": 192
     },
     {
       "id": "lb-radio-enooma",
@@ -6447,6 +6392,6 @@
       "bitrate": 128
     }
   ],
-  "version": 2,
-  "updatedAt": "2026-12-28T23:11:43Z"
+  "version": 3,
+  "updatedAt": "2026-12-30T07:03:56Z"
 }

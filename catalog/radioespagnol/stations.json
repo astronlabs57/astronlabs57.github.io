@@ -901,15 +901,6 @@
       "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/cadena-ser-madrid.png"
     },
     {
-      "id": "spektra-fm-valencia",
-      "name": "Spektra FM Valencia",
-      "streamUrl": "http://stm1.emiteonline.com:8008/spektrafm",
-      "genre": "Música & Cultura Valenciana",
-      "description": "La radio de la música en Valencia",
-      "category": "REGIONAL",
-      "logoUrl": "https://astronlabs.dev/catalog/radioespagnol/logos/spektra-fm-valencia.png"
-    },
-    {
       "id": "radio-popular-bilbao",
       "name": "Radio Almaina",
       "streamUrl": "http://s.streampunk.cc/almaina.ogg",
@@ -2683,6 +2674,6 @@
       "category": "LATINO"
     }
   ],
-  "version": 2,
-  "updatedAt": "2026-12-28T23:11:10Z"
+  "version": 3,
+  "updatedAt": "2026-12-30T07:02:28Z"
 }
