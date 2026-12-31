@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "stations": [
     {
       "id": "novoe-radio",
@@ -274,7 +274,7 @@
     {
       "id": "radio-7",
       "name": "Радио 7",
-      "streamUrl": "https://radio7server.streamr.ru:8040/radio7256.mp3",
+      "streamUrl": "https://emgregion.hostingradio.ru:8064/moscow.radio7.mp3",
       "genre": "Soft Pop / Easy Listening",
       "description": "На семи холмах",
       "logoUrl": "https://astronlabs.dev/catalog/radiorussia/logos/radio-7.png",
@@ -1892,5 +1892,5 @@
       "category": "SPOKEN"
     }
   ],
-  "updatedAt": "2026-12-30T11:58:54Z"
+  "updatedAt": "2026-12-31T11:23:53Z"
 }

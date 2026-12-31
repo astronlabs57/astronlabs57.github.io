@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 8,
   "stations": [
     {
       "id": "rtl-102-5",
@@ -1604,15 +1604,6 @@
       "category": "SPORT"
     },
     {
-      "id": "radio-yes",
-      "name": "Radio YES",
-      "streamUrl": "https://stream1.aswifi.it/radioyes/live/index.m3u8",
-      "genre": "News, Sport",
-      "description": "Radio YES — News, Sport",
-      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-yes.png",
-      "category": "SPORT"
-    },
-    {
       "id": "italo-disco",
       "name": "Italo Disco",
       "streamUrl": "https://italo-disco.stream.laut.fm/italo-disco",
@@ -1665,15 +1656,6 @@
       "description": "Radio Legends — Italian Music, Jazz",
       "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/radio-legends.png",
       "category": "JAZZ_CHILL"
-    },
-    {
-      "id": "rai-news-24",
-      "name": "Rai News 24",
-      "streamUrl": "https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8",
-      "genre": "News",
-      "description": "Rai News 24 — News",
-      "logoUrl": "https://astronlabs.dev/catalog/radioitalia/logos/rai-news-24.png?v=2",
-      "category": "NEWS"
     },
     {
       "id": "radio-blackout",
@@ -1847,5 +1829,5 @@
       "category": "REGIONAL"
     }
   ],
-  "updatedAt": "2026-12-30T12:02:48Z"
+  "updatedAt": "2026-12-31T11:23:56Z"
 }

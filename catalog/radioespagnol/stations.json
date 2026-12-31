@@ -12,7 +12,7 @@
     {
       "id": "cadena-dial",
       "name": "Cadena Dial",
-      "streamUrl": "https://radiotvzafra.es/cadenadial",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3",
       "genre": "Pop en español",
       "description": "Lo mejor de nuestra música en español",
       "category": "POP",
@@ -2962,6 +2962,6 @@
       "category": "JAZZ_CHILL"
     }
   ],
-  "version": 7,
-  "updatedAt": "2026-12-30T12:03:14Z"
+  "version": 8,
+  "updatedAt": "2026-12-31T11:23:55Z"
 }

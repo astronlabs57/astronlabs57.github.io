@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "stations": [
     {
       "id": "derti",
@@ -1451,15 +1451,6 @@
       "category": "NEWS"
     },
     {
-      "id": "8libero-1074-fm",
-      "name": "8.Libero 107.4 FM",
-      "streamUrl": "https://radio.libero.fm:10770/live?178383342258",
-      "genre": "Sports News",
-      "description": "Sports News radio station (GR).",
-      "logoUrl": "https://astronlabs.dev/catalog/radiohellas/logos/8libero-1074-fm.png",
-      "category": "SPORT"
-    },
-    {
       "id": "radio-1048",
       "name": "ΑΕΛ Radio 104.8",
       "streamUrl": "https://sp1.32bit.gr/8006/stream",
@@ -1757,5 +1748,5 @@
       "category": "JAZZ_CHILL"
     }
   ],
-  "updatedAt": "2026-12-30T11:58:49Z"
+  "updatedAt": "2026-12-31T11:23:55Z"
 }

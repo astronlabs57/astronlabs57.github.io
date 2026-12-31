@@ -2938,17 +2938,6 @@
       "bitrate": 256
     },
     {
-      "id": "al-sophie-caffe-radio",
-      "name": "Sophie Caffe Radio",
-      "streamUrl": "https://sophiecafferadio.live/sophie.mp3",
-      "logo": "logos/al-sophie-caffe-radio.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/al-sophie-caffe-radio.png?v=2",
-      "category": "CHILL",
-      "country": "AL",
-      "city": "AL",
-      "bitrate": 0
-    },
-    {
       "id": "al-energy-radio",
       "name": "ENERGY Radio",
       "streamUrl": "https://stream.louderhost.com/nrgal",
@@ -3241,17 +3230,6 @@
       "logo": "logos/si-radio-antena-105-2mhz.png",
       "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-radio-antena-105-2mhz.png",
       "category": "ROCK",
-      "country": "SI",
-      "city": "SI",
-      "bitrate": 0
-    },
-    {
-      "id": "si-toti-radio",
-      "name": "Toti Radio",
-      "streamUrl": "https://live.radio.si/Toti",
-      "logo": "logos/si-toti-radio.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/si-toti-radio.png",
-      "category": "SPORTS",
       "country": "SI",
       "city": "SI",
       "bitrate": 0
@@ -9065,17 +9043,6 @@
       "bitrate": 128
     },
     {
-      "id": "ro-center-deejay-bra-ov-dj-radio",
-      "name": "Center Deejay Brașov -DJ Radio Romania",
-      "streamUrl": "https://djradio.ro/stream",
-      "logo": "logos/ro-center-deejay-bra-ov-dj-radio.png",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-center-deejay-bra-ov-dj-radio.png",
-      "category": "DANCE",
-      "country": "RO",
-      "city": "RO",
-      "bitrate": 64
-    },
-    {
       "id": "rs-play-radio-balkan",
       "name": "Play Radio Balkan",
       "streamUrl": "https://stream.playradio.rs:8443/balkan.mp3",
@@ -9705,16 +9672,6 @@
       "country": "RO"
     },
     {
-      "id": "ro-romantic-radio",
-      "name": "Romantic Radio",
-      "streamUrl": "https://radio-romantic.ro/stream",
-      "genre": "Golden Oldies, Oldies",
-      "description": "Romantic Radio — Golden Oldies, Oldies",
-      "logoUrl": "https://astronlabs.dev/catalog/radiobalkan/logos/ro-romantic-radio.png",
-      "category": "OLDIES",
-      "country": "RO"
-    },
-    {
       "id": "ro-magic-gold-hits",
       "name": "Magic Gold Hits",
       "streamUrl": "https://live.magicfm.ro/magic.gold.hits",
@@ -10005,6 +9962,6 @@
       "country": "RS"
     }
   ],
-  "version": 7,
-  "updatedAt": "2026-12-30T12:04:09Z"
+  "version": 11,
+  "updatedAt": "2026-12-31T11:24:17Z"
 }
