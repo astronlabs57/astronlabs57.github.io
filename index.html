@@ -218,6 +218,9 @@
         html[data-theme="dark"] .theme-btn .icon-moon{display:none}
         html[data-theme="dark"] .theme-btn .icon-sun{display:block}
 
+        .ai-sparkle{display:inline-block;vertical-align:-.12em;width:1em;height:1em;color:#F59E0B;filter:drop-shadow(0 0 6px rgba(245,158,11,.35))}
+        .pill-ai{border-color:color-mix(in srgb,var(--c) 35%,var(--border));background:color-mix(in srgb,var(--c) 9%,var(--bg-alt));color:var(--text)}
+        html[data-theme="dark"] .ai-sparkle{color:#FBBF24}
     </style>
 </head>
 <body>
@@ -233,7 +236,7 @@
             </a>
             <ul class="nav-links">
                 <li><a href="#apps">Apps</a></li>
-                <li><a href="/ai.html">AI</a></li>
+                <li><a href="/ai.html"><svg class="ai-sparkle" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.1 6.9L21 11l-6.9 2.1L12 20l-2.1-6.9L3 11l6.9-2.1L12 2z"/></svg> AI</a></li>
                 <li class="hide-sm"><a href="#about">About</a></li>
                 <li><a href="/privacy.html">Privacy</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -284,7 +287,7 @@
                         </div>
                         <div class="pills" aria-label="YummyKids highlights">
                             <span class="pill">1,070+ Recipes</span>
-                            <span class="pill">On-Device AI</span>
+                            <span class="pill pill-ai"><svg class="ai-sparkle" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.1 6.9L21 11l-6.9 2.1L12 20l-2.1-6.9L3 11l6.9-2.1L12 2z"/></svg> On-Device AI</span>
                             <span class="pill">10 Languages</span>
                         </div>
                         <div class="app-foot">
@@ -304,7 +307,7 @@
                         <div class="pills" aria-label="Airfryer Buddy highlights">
                             <span class="pill">730+ Recipes</span>
                             <span class="pill">430+ Guides</span>
-                            <span class="pill">On-Device AI</span>
+                            <span class="pill pill-ai"><svg class="ai-sparkle" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.1 6.9L21 11l-6.9 2.1L12 20l-2.1-6.9L3 11l6.9-2.1L12 2z"/></svg> On-Device AI</span>
                         </div>
                         <div class="app-foot">
                             <a class="store" href="https://play.google.com/store/apps/details?id=com.astronlabs.airfryerbuddy" target="_blank" rel="noopener">View on Google Play <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -550,7 +553,7 @@
         <section id="ai" aria-labelledby="ai-title">
             <div class="wrap">
                 <div class="section-head">
-                    <span class="kicker">AI &amp; Architecture</span>
+                    <span class="kicker"><svg class="ai-sparkle" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.1 6.9L21 11l-6.9 2.1L12 20l-2.1-6.9L3 11l6.9-2.1L12 2z"/></svg> AI &amp; Architecture</span>
                     <h2 id="ai-title">On-device AI meets automated backends</h2>
                     <p>Local inference where privacy matters, paired with serverless AI backends, agents, and data pipelines on GCP and Cloudflare.</p>
                 </div>
@@ -572,7 +575,7 @@
                     </div>
                 </div>
                 <div style="text-align:center;margin-top:2rem">
-                    <a class="btn btn-ghost" href="/ai.html">Explore AI &amp; Architecture &rarr;</a>
+                    <a class="btn btn-ghost" href="/ai.html"><svg class="ai-sparkle" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.1 6.9L21 11l-6.9 2.1L12 20l-2.1-6.9L3 11l6.9-2.1L12 2z"/></svg> Explore AI, MCP &amp; Live Playground &rarr;</a>
                 </div>
             </div>
         </section>

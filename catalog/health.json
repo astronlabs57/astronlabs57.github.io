@@ -1,0 +1,378 @@
+{
+  "last_run": "2027-01-01T22:29:07Z",
+  "total_stations": 3104,
+  "online_stations": 3058,
+  "uptime_percent": 98.5,
+  "dead_count": 46,
+  "catalogs": {
+    "radioarabia": {
+      "total": 613,
+      "online": 601,
+      "uptime_percent": 98.0
+    },
+    "radiobalkan": {
+      "total": 909,
+      "online": 891,
+      "uptime_percent": 98.0
+    },
+    "radioespagnol": {
+      "total": 329,
+      "online": 323,
+      "uptime_percent": 98.2
+    },
+    "radiohellas": {
+      "total": 194,
+      "online": 193,
+      "uptime_percent": 99.5
+    },
+    "radioitalia": {
+      "total": 203,
+      "online": 203,
+      "uptime_percent": 100.0
+    },
+    "radiopolska": {
+      "total": 341,
+      "online": 340,
+      "uptime_percent": 99.7
+    },
+    "radiorussia": {
+      "total": 210,
+      "online": 206,
+      "uptime_percent": 98.1
+    },
+    "radioturkiye": {
+      "total": 176,
+      "online": 173,
+      "uptime_percent": 98.3
+    },
+    "radioukraina": {
+      "total": 129,
+      "online": 128,
+      "uptime_percent": 99.2
+    }
+  },
+  "dead_streams": [
+    {
+      "catalog": "radioarabia",
+      "id": "bh-panorama-fm",
+      "name": "Panorama FM",
+      "streamUrl": "https://shls-panoramafm-prod-dub.shahid.net/out/v1/66262e420d824475aaae794dc2d69f14/index.m3u8",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radioarabia",
+      "id": "om-shabiba-fm",
+      "name": "Shabiba FM",
+      "streamUrl": "https://stream.shabiba.fm:9010/shabiba",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radioarabia",
+      "id": "sy-syria-tv",
+      "name": "Syria TV - راديو تلفزيون سوريا",
+      "streamUrl": "https://stream2.syria.fm/syriatv1live/syriatv_audio/icecast.audio",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radioarabia",
+      "id": "ps-raya-fm",
+      "name": "Raya FM",
+      "streamUrl": "https://rstream.hadara.ps/proxy/raya/stream",
+      "status": "502"
+    },
+    {
+      "catalog": "radioarabia",
+      "id": "ma-radio-plus-agadir-fm-92-4",
+      "name": "Radio Plus Agadir FM 92.4",
+      "streamUrl": "https://stream-158.zeno.fm/bqdbb6hd0neuv",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radioarabia",
+      "id": "ma-radio-atbir",
+      "name": "Radio Atbir",
+      "streamUrl": "https://stream-156.zeno.fm/bqdbb6hd0neuv?zs=VGAZo-zKSX-08bLa8RiUVg",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radioarabia",
+      "id": "om-t-fm",
+      "name": "T FM",
+      "streamUrl": "https://stream.timesofoman.fm:9018/tfm",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radioarabia",
+      "id": "ma-radio-aswat",
+      "name": "Radio Aswat",
+      "streamUrl": "http://broadcast.ice.infomaniak.ch/aswat-high.mp3?.mp3",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radioarabia",
+      "id": "ma-aswat-fm",
+      "name": "Aswat FM",
+      "streamUrl": "https://broadcast.ice.infomaniak.ch/aswat-high.mp3",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radioarabia",
+      "id": "ly-105-7-fm",
+      "name": "إذاعة نور الإيمان المسموعة 105.7 FM",
+      "streamUrl": "https://stream.zeno.fm/r6eprdta6nhvv",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radioarabia",
+      "id": "ma-yabiladi-radio",
+      "name": "Yabiladi Radio",
+      "streamUrl": "https://radio.yabiladi.com:8002/;stream.mp3",
+      "status": "TimeoutError"
+    },
+    {
+      "catalog": "radioarabia",
+      "id": "ae-positively-good-morning-om",
+      "name": "Positively Good Morning -om",
+      "streamUrl": "https://streaming.positivity.radio/pr/goodmorning/icecast.audio",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "rs-radio-s-cafe",
+      "name": "Radio S Cafe",
+      "streamUrl": "https://53be5ef2d13aa.streamlock.net/asmedia/radio_s_cafe/playlist.m3u8",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "ro-radio-noise-manele",
+      "name": "Radio Noise Manele",
+      "streamUrl": "https://manelelive.radionoise.ro:9162/stream",
+      "status": "404"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "bg-radio-big-boss",
+      "name": "Radio Big Boss",
+      "streamUrl": "https://141.147.25.113:8000/radio.mp3",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "hr-radio-glas-podravine",
+      "name": "Radio Glas Podravine",
+      "streamUrl": "https://sonic.brziserver.com/8002/stream",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "ba-radio-postaja-odzak",
+      "name": "Radio Postaja Odzak",
+      "streamUrl": "https://stream.rcast.net/70602",
+      "status": "403"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "si-radio-celje",
+      "name": "Radio Celje",
+      "streamUrl": "https://stream.rgl.si/Celje",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "mk-time-fm-gevgelija",
+      "name": "Time FM Gevgelija",
+      "streamUrl": "https://s2.free-shoutcast.com/stream/18058",
+      "status": "401"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "rs-radio-s3",
+      "name": "Radio S3",
+      "streamUrl": "https://53be5ef2d13aa.streamlock.net/asmedia/pingvin/playlist.m3u8",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "rs-radio-s2",
+      "name": "Radio S2",
+      "streamUrl": "https://53be5ef2d13aa.streamlock.net/asmedia/index/playlist.m3u8",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "ro-dj-radio-romania",
+      "name": "DJ Radio Romania",
+      "streamUrl": "https://stream.djradio.ro/radio/8000/stream.mp3",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "rs-nas-radio-97-8",
+      "name": "NAS Radio 97.8",
+      "streamUrl": "https://radio.dukahosting.com:7045/;",
+      "status": "503"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "bg-braille-fm",
+      "name": "Braille FM",
+      "streamUrl": "https://radio.jump.bg:7181/live",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "rs-radio-istocnik",
+      "name": "Radio Istocnik",
+      "streamUrl": "https://streaming.shoutcast.com/radioistocnik-",
+      "status": "404"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "hr-tambura-ki-radio",
+      "name": "Tamburaški radio",
+      "streamUrl": "https://listen.radioking.com/radio/552965/stream/612287",
+      "status": "401"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "rs-radio-s",
+      "name": "Radio S",
+      "streamUrl": "https://53be5ef2d13aa.streamlock.net/asmedia/radios/playlist.m3u8",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "ro-pescobar-radio",
+      "name": "Pescobar Radio",
+      "streamUrl": "https://listen.radioking.com/radio/701141/stream/766385",
+      "status": "401"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "ro-radio-noise-hip-hop",
+      "name": "Radio Noise Hip-Hop",
+      "streamUrl": "https://radio.sonicpanel.ro:9110/stream",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radiobalkan",
+      "id": "mk-play-radio",
+      "name": "Play Radio",
+      "streamUrl": "https://live.playfm.mk:8046/live",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radioespagnol",
+      "id": "radio-campillos",
+      "name": "Radio Campillos",
+      "streamUrl": "https://srv7031.dns-lcinternet.com:8074/stream",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radioespagnol",
+      "id": "los40-chile",
+      "name": "LOS40 Chile",
+      "streamUrl": "http://24503.live.streamtheworld.com/LOS40_CHILE_SC",
+      "status": "TimeoutError"
+    },
+    {
+      "catalog": "radioespagnol",
+      "id": "radio-rivadavia",
+      "name": "Radio Rivadavia (Argentina)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RIVADAVIA.mp3",
+      "status": "TimeoutError"
+    },
+    {
+      "catalog": "radioespagnol",
+      "id": "rock-and-pop-argentina",
+      "name": "Rock & Pop (Argentina)",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOPAAC.aac",
+      "status": "TimeoutError"
+    },
+    {
+      "catalog": "radioespagnol",
+      "id": "fm-dos-chile",
+      "name": "FM Dos Chile",
+      "streamUrl": "http://27423.live.streamtheworld.com:3690/FMDOSAAC_SC",
+      "status": "TimeoutError"
+    },
+    {
+      "catalog": "radioespagnol",
+      "id": "mx-91-3-alfa-cdmx-91-3-fm-xhfaj-f",
+      "name": "91.3 Alfa (CDMX) - 91.3 FM - XHFAJ-FM - Grupo Radio Centro - Ciudad de México",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHFAJ_FMAAC.aac",
+      "status": "TimeoutError"
+    },
+    {
+      "catalog": "radiohellas",
+      "id": "ellada-sports-943-fm",
+      "name": "Ellada Sports 94.3 FM",
+      "streamUrl": "https://stream.ellada943.gr:10308/live.ogg",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radiopolska",
+      "id": "monty-sounds-radio",
+      "name": "Monty Sounds Radio",
+      "streamUrl": "https://mpc.my-control-panel.eu:8034/stream",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radiorussia",
+      "id": "retro-fm-riga",
+      "name": "Ретро FM Рига",
+      "streamUrl": "https://live.retrofm.lv/retrofmlatvia",
+      "status": "404"
+    },
+    {
+      "catalog": "radiorussia",
+      "id": "радио-ретроклуб",
+      "name": "Радио Ретроклуб",
+      "streamUrl": "http://retroclub.hostingradio.ru/retroclub128.aacp",
+      "status": "404"
+    },
+    {
+      "catalog": "radiorussia",
+      "id": "897-fm",
+      "name": "Радио Шансон Казань 89.7 FM",
+      "streamUrl": "http://online2.gkvr.ru:8000/chanson_kaz_64.aac",
+      "status": "404"
+    },
+    {
+      "catalog": "radiorussia",
+      "id": "детское-радио-ярославль-1070-f",
+      "name": "Детское радио Ярославль 107.0 FM",
+      "streamUrl": "http://s0.radioheart.ru:8000/detifm76",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radioturkiye",
+      "id": "firat-fm",
+      "name": "Fırat FM",
+      "streamUrl": "https://anadolu.liderhost.com.tr:10912/;",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radioturkiye",
+      "id": "93-0-igdir-fm",
+      "name": "(93.0) IGDIR FM",
+      "streamUrl": "https://yayin.yayindakiler.com:4158/;",
+      "status": "URLError"
+    },
+    {
+      "catalog": "radioturkiye",
+      "id": "energy-2000",
+      "name": "Energy 2000",
+      "streamUrl": "https://free.rcast.net/73238",
+      "status": "403"
+    },
+    {
+      "catalog": "radioukraina",
+      "id": "garmonia-mira",
+      "name": "Гармонія світу",
+      "streamUrl": "https://garmonia-stream.fakel.com.ua/1",
+      "status": "URLError"
+    }
+  ]
+}
