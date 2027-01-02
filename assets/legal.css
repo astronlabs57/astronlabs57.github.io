@@ -81,8 +81,9 @@ footer{padding:2.5rem 0;border-top:1px solid var(--border);color:var(--subtle);f
 .foot a:hover{color:var(--brand-strong)}
 
 @media (max-width:640px){
-    main{padding:2rem 0 3rem}
-    .doc{padding:1.75rem 1.35rem;border-radius:18px}
+    .wrap{padding:0 1rem}
+    main{padding:1.75rem 0 2.75rem}
+    .doc{padding:1.5rem 1.1rem;border-radius:18px}
     .toc ol{columns:1}
     .foot{flex-direction:column;text-align:center}
 }
